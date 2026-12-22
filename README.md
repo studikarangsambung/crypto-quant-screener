@@ -12,11 +12,13 @@ Pure technical and market-structure quantitative screener for liquid spot `*_USD
 flowchart LR
     A[GitHub Actions\nEvery 6 Hours] --> B[Gate.io Spot API v4\nTickers + 1H/4H/1D OHLCV]
     A --> C[CoinGecko Markets API\nOptional Market Cap]
+    A --> N[Google News RSS\nMarket & Asset Headlines]
     B --> D[Technical Indicator Engine\nEMA · RSI · BB · MACD · ATR · ADX · RVOL]
     C --> D
     D --> E[4-Pillar Scorer\n0-100 Transparent Rubric]
     E --> F[ATR Risk Plan &\nCausal Walk-Forward Backtest]
     F --> G[Static JSON / CSV / Charts\ndocs/data/]
+    N --> G
     G --> H[GitHub Pages\nLight Quant Dashboard]
 ```
 
@@ -57,6 +59,12 @@ python -m src.pipeline --max-scan 90 --top 20 --out docs/data
 # Preview dashboard locally
 python -m http.server 8080 --directory docs
 ```
+
+## Google News Feed (Informational)
+
+- Fetches recent crypto market headlines and per-asset headlines from **Google News RSS** (`src/news_feed.py`) with SEO-spam filtering and deduplication.
+- Displayed inside the selected asset detail panel and in the dedicated **Google News** tab with symbol filtering.
+- Strictly informational: headlines do **not** modify the 0–100 quantitative score.
 
 ## Disclaimer
 

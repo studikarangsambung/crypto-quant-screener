@@ -4,6 +4,7 @@
   const state = {
     payload: null,
     rows: [],
+    benchmarks: [],
     filtered: [],
     sortKey: "score",
     sortDir: "desc",
@@ -114,6 +115,7 @@
   function renderBenchmarks(payload) {
     const strip = el("bench-strip");
     const items = Array.isArray(payload.benchmarks) ? payload.benchmarks : [];
+    state.benchmarks = items;
     if (!items.length) {
       strip.innerHTML = "";
       return;
@@ -373,12 +375,113 @@
     chart.timeScale().fitContent();
   }
 
-  function renderDetailCards(item) {
+  function renderDetailNews(newsArr) {
+    const list = el("detail-news-list");
+    const cnt = el("detail-news-count");
+    const items = Array.isArray(newsArr) ? newsArr : [];
+    cnt.textContent = String(items.length);
+    if (!items.length) {
+      list.innerHTML = '<div class="muted" style="font-size:12px;">No recent Google News headlines matched for this asset.</div>';
+      return;
+    }
+    list.innerHTML = items
+      .map((n) => {
+        const tsLabel = n.published_wib || n.published_utc || "";
+        return `
+          <div class="news-item">
+            <a class="news-link" href="${safeHtml(n.url)}" target="_blank" rel="noopener noreferrer">${safeHtml(n.title)}</a>
+            <div class="news-meta">
+              <span class="news-source">${safeHtml(n.source || "Google News")}</span>
+              ${tsLabel ? `<span class="mono">${safeHtml(tsLabel)}</span>` : ""}
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  function renderNewsTab(payload) {
+    const mGrid = el("market-news-grid");
+    const mCount = el("market-news-count");
+    const mNews = Array.isArray(payload.market_news) ? payload.market_news : [];
+    mCount.textContent = mNews.length + " headlines";
+    if (!mNews.length) {
+      mGrid.innerHTML = '<div class="news-card muted">No recent market headlines available.</div>';
+    } else {
+      mGrid.innerHTML = mNews
+        .map((n) => `
+          <article class="news-card">
+            <a class="news-link" href="${safeHtml(n.url)}" target="_blank" rel="noopener noreferrer">${safeHtml(n.title)}</a>
+            <div class="news-meta">
+              <span class="news-source">${safeHtml(n.source || "Google News")}</span>
+              <span class="mono">${safeHtml(n.published_wib || n.published_utc || "")}</span>
+            </div>
+          </article>
+        `)
+        .join("");
+    }
+
+    const symSelect = el("news-symbol-filter");
+    const allAssets = [];
+    const seenSym = new Set();
+    [...(state.rows || []), ...(state.benchmarks || [])].forEach((row) => {
+      if (row && row.symbol && !seenSym.has(row.symbol)) {
+        seenSym.add(row.symbol);
+        allAssets.push(row);
+      }
+    });
+    const currentVal = symSelect.value || "ALL";
+    const opts = ['<option value="ALL">All Symbols</option>'];
+    allAssets.forEach((a) => {
+      if (Array.isArray(a.news) && a.news.length > 0) {
+        opts.push(`<option value="${safeHtml(a.symbol)}">${safeHtml(a.symbol)}/USDT (${a.news.length})</option>`);
+      }
+    });
+    symSelect.innerHTML = opts.join("");
+    if ([...symSelect.options].some((o) => o.value === currentVal)) {
+      symSelect.value = currentVal;
+    }
+
+    renderAssetNewsFeed(allAssets, symSelect.value || "ALL");
+    symSelect.onchange = () => renderAssetNewsFeed(allAssets, symSelect.value || "ALL");
+  }
+
+  function renderAssetNewsFeed(allAssets, selectedSym) {
+    const aGrid = el("asset-news-grid");
+    const flat = [];
+    allAssets.forEach((a) => {
+      if (selectedSym !== "ALL" && a.symbol !== selectedSym) return;
+      (Array.isArray(a.news) ? a.news : []).forEach((n) => {
+        flat.push({ ...n, symbol: a.symbol });
+      });
+    });
+    flat.sort((a, b) => Number(b.published_ts || 0) - Number(a.published_ts || 0));
+    if (!flat.length) {
+      aGrid.innerHTML = '<div class="news-card muted">No asset-specific Google News headlines matched.</div>';
+      return;
+    }
+    aGrid.innerHTML = flat
+      .slice(0, 40)
+      .map((n) => `
+        <article class="news-card">
+          <a class="news-link" href="${safeHtml(n.url)}" target="_blank" rel="noopener noreferrer">${safeHtml(n.title)}</a>
+          <div class="news-meta">
+            <span class="news-sym-tag mono">${safeHtml(n.symbol)}</span>
+            <span class="news-source">${safeHtml(n.source || "Google News")}</span>
+            <span class="mono">${safeHtml(n.published_wib || n.published_utc || "")}</span>
+          </div>
+        </article>
+      `)
+      .join("");
+  }
+
+  function renderDetailCards(item, fallbackBench) {
     if (!item) {
       el("detail-score-total").textContent = "Benchmark";
       el("pillars-grid").innerHTML = '<div class="muted" style="grid-column:1/-1;font-size:12px;">Benchmark asset outside top 20 table — chart and ATR levels displayed above.</div>';
       el("plan-list").innerHTML = "";
       el("backtest-list").innerHTML = "";
+      renderDetailNews(fallbackBench && fallbackBench.news);
       return;
     }
 
@@ -421,6 +524,7 @@
       <dt>Total Return</dt><dd class="${ret >= 0 ? "pos" : "neg"}">${fmtPct(ret)}</dd>
       <dt>Max Drawdown</dt><dd class="neg">-${bt.max_drawdown_pct ?? 0}%</dd>
     `;
+    renderDetailNews(item.news);
   }
 
   async function loadChart(sym) {
@@ -436,6 +540,7 @@
     state.selectedSymbol = sym;
     if (highlightRow) renderTable();
     const item = state.rows.find((r) => r.symbol === sym) || null;
+    const bench = state.benchmarks.find((b) => b.symbol === sym) || null;
     el("detail-symbol").textContent = `${sym}/USDT`;
     if (item) {
       el("detail-grade").textContent = "Grade " + (item.grade || "C");
@@ -448,11 +553,16 @@
       el("detail-structure").className = "struct-badge";
       el("detail-price-line").textContent = "Gate.io Spot USDT";
     }
-    renderDetailCards(item);
+    renderDetailCards(item, bench);
 
     try {
       const data = await loadChart(sym);
-      if (state.selectedSymbol === sym) applyChartData(data);
+      if (state.selectedSymbol === sym) {
+        applyChartData(data);
+        if ((!item || !Array.isArray(item.news) || !item.news.length) && Array.isArray(data.news) && data.news.length) {
+          renderDetailNews(data.news);
+        }
+      }
     } catch (err) {
       el("chart-hud").textContent = "Chart unavailable";
       console.error(err);
@@ -515,6 +625,7 @@
       }));
       renderBreadth(payload);
       renderBenchmarks(payload);
+      renderNewsTab(payload);
       applyFilters();
       if (state.rows.length > 0) {
         await selectSymbol(state.rows[0].symbol, true);

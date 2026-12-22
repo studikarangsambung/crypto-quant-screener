@@ -22,6 +22,7 @@
 
       <nav class="tabs" role="tablist">
         <button class="tab-btn active" data-tab="screener" role="tab" aria-selected="true">Quant Screener</button>
+        <button class="tab-btn" data-tab="news" role="tab" aria-selected="false">Google News</button>
         <button class="tab-btn" data-tab="methodology" role="tab" aria-selected="false">Methodology &amp; Architecture</button>
       </nav>
 
@@ -169,11 +170,47 @@
               <dl class="kv-list mono" id="backtest-list"></dl>
             </div>
           </div>
+
+          <!-- Latest Google News -->
+          <div class="sub-card">
+            <h3>Latest Google News <span id="detail-news-count" class="mono">0</span></h3>
+            <div class="news-list" id="detail-news-list"></div>
+          </div>
         </aside>
       </div>
     </section>
 
-    <!-- TAB 2: METHODOLOGY & ARCHITECTURE -->
+    <!-- TAB 2: GOOGLE NEWS -->
+    <section id="tab-news" class="tab-panel">
+      <div class="news-section">
+        <div class="news-section-head">
+          <div>
+            <h2>Market Headlines</h2>
+            <p class="muted">Recent crypto market headlines from Google News RSS (informational only — not included in scoring).</p>
+          </div>
+          <span id="market-news-count" class="meta-pill">0 headlines</span>
+        </div>
+        <div class="news-grid" id="market-news-grid"></div>
+      </div>
+
+      <div class="news-section" style="margin-top: 20px;">
+        <div class="news-section-head">
+          <div>
+            <h2>Asset Headlines</h2>
+            <p class="muted">Google News RSS articles matched to the top-ranked USDT spot pairs and benchmarks.</p>
+          </div>
+          <div class="control-group">
+            <label for="news-symbol-filter">Symbol</label>
+            <select id="news-symbol-filter">
+              <option value="ALL">All Symbols</option>
+            </select>
+          </div>
+        </div>
+        <div class="news-grid" id="asset-news-grid"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: METHODOLOGY & ARCHITECTURE -->
     <section id="tab-methodology" class="tab-panel">
       <div class="meth-grid">
         <div class="card meth-card">
@@ -184,6 +221,7 @@
             <div class="pipe-step"><span class="step-num">02</span><div><strong>Multi-TF OHLCV Ingestion</strong><p>Parallel fetch of <code>1H</code> (180 bars), <code>4H</code> (130 bars), and <code>1D</code> (130 bars) candlesticks plus optional market-cap enrichment from CoinGecko.</p></div></div>
             <div class="pipe-step"><span class="step-num">03</span><div><strong>Indicator &amp; Structure Engine</strong><p>Computes EMA-20/50/200, Wilder RSI-14, Bollinger Bands (20, 2.0), MACD (12, 26, 9), Wilder ATR-14, ADX-14, RVOL, and Volume Z-score.</p></div></div>
             <div class="pipe-step"><span class="step-num">04</span><div><strong>ATR Plan &amp; Causal Backtest</strong><p>Calculates non-chasing entry bands, volatility-adjusted Stop Loss (1.8&times; ATR), TP1–TP3 R-multiples, and runs a causal bar-by-bar simulation (SL checked before TP).</p></div></div>
+            <div class="pipe-step"><span class="step-num">05</span><div><strong>Google News RSS Feed</strong><p>Fetches deduplicated market and per-asset headlines via public Google News RSS strictly as informational context—never alters the 0–100 technical score.</p></div></div>
           </div>
         </div>
 
@@ -209,7 +247,7 @@
 
         <div class="card meth-card">
           <h2>Scope &amp; Disclaimer</h2>
-          <p class="muted">This screener strictly analyzes exchange price, volume, spread, and technical market structure on public spot USDT markets. It intentionally excludes subjective qualitative factors and serves purely as an analytical research tool—not financial advice.</p>
+          <p class="muted">The 0–100 ranking strictly evaluates exchange price, volume, spread, and technical market structure on public spot USDT markets. Google News RSS headlines are attached solely as reading context and serve purely for analytical research—not financial advice.</p>
           <p class="muted" id="meth-source">Source: Gate.io Spot API v4</p>
         </div>
       </div>

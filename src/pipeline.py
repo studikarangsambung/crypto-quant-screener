@@ -17,6 +17,7 @@ from .market_feed import (
     fetch_gateio_klines,
     fetch_gateio_usdt_universe,
 )
+from .news_feed import fetch_coin_google_news, fetch_market_google_news
 from .screener import _round_price, evaluate_asset
 
 WIB = timezone(timedelta(hours=7))
@@ -212,6 +213,29 @@ def run_pipeline(max_scan: int = 90, top_n: int = 20, out_dir: str = "docs/data"
                 chart_targets.append(found)
                 seen_chart.add(b_sym)
 
+    # Prune stale chart files from prior runs
+    for fname in os.listdir(charts_dir):
+        if fname.endswith(".json") and fname[:-5] not in seen_chart:
+            try:
+                os.remove(os.path.join(charts_dir, fname))
+            except OSError:
+                pass
+
+    # Fetch informational Google News RSS headlines (decoupled from scoring)
+    market_news = fetch_market_google_news(limit=10, days=3)
+    coin_news_map: Dict[str, List[Dict[str, object]]] = {}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+        news_futures = {
+            pool.submit(fetch_coin_google_news, item["symbol"], 4, 7): item["symbol"]
+            for item in chart_targets
+        }
+        for fut in concurrent.futures.as_completed(news_futures):
+            sym = news_futures[fut]
+            try:
+                coin_news_map[sym] = fut.result() or []
+            except Exception:
+                coin_news_map[sym] = []
+
     # Export per-symbol chart JSONs
     for item in chart_targets:
         raw_bars = item.get("_bars") or {}
@@ -221,6 +245,7 @@ def run_pipeline(max_scan: int = 90, top_n: int = 20, out_dir: str = "docs/data"
             "price": item["price"],
             "structure": item["structure"],
             "levels": item["plan"],
+            "news": coin_news_map.get(item["symbol"], []),
             "tfs": {
                 tf: _serialize_tf_chart(raw_bars.get(tf) or [])
                 for tf in ("1h", "4h", "1d")
@@ -230,7 +255,12 @@ def run_pipeline(max_scan: int = 90, top_n: int = 20, out_dir: str = "docs/data"
             json.dump(chart_payload, cf, separators=(",", ":"))
 
     # Strip raw bars before writing summary JSON
-    public_results = [{k: v for k, v in item.items() if k != "_bars"} for item in top_items]
+    public_results = []
+    for item in top_items:
+        row = {k: v for k, v in item.items() if k != "_bars"}
+        row["news"] = coin_news_map.get(item["symbol"], [])
+        public_results.append(row)
+
     bench_summary = [
         {
             "symbol": x["symbol"],
@@ -238,6 +268,7 @@ def run_pipeline(max_scan: int = 90, top_n: int = 20, out_dir: str = "docs/data"
             "change_24h_pct": x["change_24h_pct"],
             "rsi14": x["metrics"]["rsi14"],
             "structure": x["structure"],
+            "news": coin_news_map.get(x["symbol"], []),
         }
         for x in evaluated
         if x["symbol"] in benchmarks
@@ -250,9 +281,10 @@ def run_pipeline(max_scan: int = 90, top_n: int = 20, out_dir: str = "docs/data"
     payload = {
         "updated_utc": now_utc.strftime("%Y-%m-%d %H:%M UTC"),
         "updated_wib": now_wib.strftime("%Y-%m-%d %H:%M WIB"),
-        "data_source": "Gate.io Spot API v4 (USDT pairs) + CoinGecko Market Cap",
+        "data_source": "Gate.io Spot API v4 (USDT) + CoinGecko Market Cap + Google News RSS",
         "breadth": breadth,
         "benchmarks": bench_summary,
+        "market_news": market_news,
         "results": public_results,
     }
 
