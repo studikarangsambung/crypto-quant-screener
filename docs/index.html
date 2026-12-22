@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spot Quant Screener — Technical Market Desk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">Q</span>
+        <div>
+          <h1>Spot Quant Screener</h1>
+          <p class="subtitle">Pure Technical &amp; Market Structure Desk · USDT Liquid Universe</p>
+        </div>
+      </div>
+
+      <nav class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="screener" role="tab" aria-selected="true">Quant Screener</button>
+        <button class="tab-btn" data-tab="methodology" role="tab" aria-selected="false">Methodology &amp; Architecture</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span id="updated-badge" class="meta-pill">Loading...</span>
+        <a class="btn-outline" href="./data/screener_latest.csv" download>Download CSV</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: QUANT SCREENER -->
+    <section id="tab-screener" class="tab-panel active">
+      <!-- Market Breadth Strip -->
+      <div class="breadth-grid" id="breadth-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">Universe Scanned</span>
+          <strong class="kpi-value mono" id="kpi-scanned">—</strong>
+          <span class="kpi-sub">Liquid Spot USDT Pairs</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">% Above EMA-50</span>
+          <strong class="kpi-value mono" id="kpi-ema50">—</strong>
+          <span class="kpi-sub">1H Trend Breadth</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Median RSI-14</span>
+          <strong class="kpi-value mono" id="kpi-rsi">—</strong>
+          <span class="kpi-sub">Momentum Center</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">BB Squeezes</span>
+          <strong class="kpi-value mono" id="kpi-squeeze">—</strong>
+          <span class="kpi-sub">Bottom 25% Bandwidth</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Breakouts</span>
+          <strong class="kpi-value mono" id="kpi-breakout">—</strong>
+          <span class="kpi-sub">Volume-Confirmed 20H High</span>
+        </div>
+        <div class="kpi-card">
+          <span class="kpi-label">Avg 24H Change</span>
+          <strong class="kpi-value mono" id="kpi-avgchg">—</strong>
+          <span class="kpi-sub">Equal-Weight Universe</span>
+        </div>
+      </div>
+
+      <!-- Benchmark Strip -->
+      <div class="bench-strip" id="bench-strip"></div>
+
+      <!-- Filter Controls -->
+      <div class="controls-bar">
+        <div class="control-group search-group">
+          <input id="search-input" type="search" placeholder="Search symbol (e.g. BTC, SOL, SUI)..." autocomplete="off">
+        </div>
+        <div class="control-group">
+          <label for="structure-filter">Structure</label>
+          <select id="structure-filter">
+            <option value="ALL">All Structures</option>
+            <option value="BREAKOUT_EXPANSION">Breakout Expansion</option>
+            <option value="SQUEEZE_CONSOLIDATION">Squeeze Consolidation</option>
+            <option value="EMA_PULLBACK">EMA Pullback</option>
+            <option value="TREND_CONTINUATION">Trend Continuation</option>
+            <option value="OVERSOLD_BOUNCE">Oversold Bounce</option>
+            <option value="RANGE_BOUND">Range Bound</option>
+          </select>
+        </div>
+        <div class="control-group slider-group">
+          <label for="min-score">Min Score: <span id="min-score-val" class="mono">0</span></label>
+          <input id="min-score" type="range" min="0" max="90" step="5" value="0">
+        </div>
+        <div class="control-group">
+          <span id="row-count" class="meta-pill">0 pairs</span>
+        </div>
+      </div>
+
+      <!-- Split Desk Layout -->
+      <div class="desk-layout">
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table id="screener-table">
+              <thead>
+                <tr>
+                  <th data-sort="rank">#</th>
+                  <th data-sort="symbol">Pair</th>
+                  <th data-sort="price" class="num">Price</th>
+                  <th data-sort="change_24h_pct" class="num">24H %</th>
+                  <th data-sort="quote_volume_24h" class="num">Vol 24H</th>
+                  <th data-sort="score" class="num">Score</th>
+                  <th data-sort="structure">Structure</th>
+                  <th data-sort="rsi14" class="num">RSI</th>
+                  <th data-sort="adx14" class="num">ADX</th>
+                  <th data-sort="rvol" class="num">RVOL</th>
+                  <th data-sort="risk_pct" class="num">ATR Risk</th>
+                </tr>
+              </thead>
+              <tbody id="table-body">
+                <tr><td colspan="11" class="empty-cell">Loading screener dataset...</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Detail Chart & Risk Panel -->
+        <aside class="card detail-card" id="detail-panel">
+          <div class="detail-head">
+            <div>
+              <div class="detail-title-row">
+                <h2 id="detail-symbol">—</h2>
+                <span id="detail-grade" class="grade-badge">—</span>
+                <span id="detail-structure" class="struct-badge">—</span>
+              </div>
+              <p class="detail-sub mono" id="detail-price-line">—</p>
+            </div>
+            <div class="tf-group" id="tf-group">
+              <button class="tf-btn active" data-tf="1h">1H</button>
+              <button class="tf-btn" data-tf="4h">4H</button>
+              <button class="tf-btn" data-tf="1d">1D</button>
+            </div>
+          </div>
+
+          <div class="overlay-toggles">
+            <label class="toggle-chip"><input type="checkbox" id="ov-ema"> EMA 20/50</label>
+            <label class="toggle-chip"><input type="checkbox" id="ov-bb"> Bollinger Bands</label>
+            <label class="toggle-chip"><input type="checkbox" id="ov-levels" checked> ATR Entry / SL / TP</label>
+            <span id="chart-hud" class="chart-hud mono"></span>
+          </div>
+
+          <div id="chart-container" class="chart-box"></div>
+
+          <!-- 4-Pillar Score Breakdown -->
+          <div class="sub-card">
+            <h3>4-Pillar Quantitative Score <span id="detail-score-total" class="mono">—/100</span></h3>
+            <div class="pillars-grid" id="pillars-grid"></div>
+          </div>
+
+          <!-- ATR Execution Plan & Mini Backtest -->
+          <div class="dual-sub">
+            <div class="sub-card">
+              <h3>ATR Execution Plan</h3>
+              <dl class="kv-list mono" id="plan-list"></dl>
+            </div>
+            <div class="sub-card">
+              <h3>1H Walk-Forward Backtest</h3>
+              <dl class="kv-list mono" id="backtest-list"></dl>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 2: METHODOLOGY & ARCHITECTURE -->
+    <section id="tab-methodology" class="tab-panel">
+      <div class="meth-grid">
+        <div class="card meth-card">
+          <h2>Data Pipeline Architecture</h2>
+          <p class="muted">Zero external Python dependencies. Executes every 6 hours on Ubuntu via GitHub Actions and publishes static JSON/CSV artifacts directly to GitHub Pages.</p>
+          <div class="pipeline-steps">
+            <div class="pipe-step"><span class="step-num">01</span><div><strong>Universe Filter</strong><p>Fetches Gate.io v4 Spot <code>*_USDT</code> tickers, removes stablecoins &amp; leveraged ETF tokens, enforces &ge; $1M 24H quote volume, and selects up to 90 liquid pairs.</p></div></div>
+            <div class="pipe-step"><span class="step-num">02</span><div><strong>Multi-TF OHLCV Ingestion</strong><p>Parallel fetch of <code>1H</code> (180 bars), <code>4H</code> (130 bars), and <code>1D</code> (130 bars) candlesticks plus optional market-cap enrichment from CoinGecko.</p></div></div>
+            <div class="pipe-step"><span class="step-num">03</span><div><strong>Indicator &amp; Structure Engine</strong><p>Computes EMA-20/50/200, Wilder RSI-14, Bollinger Bands (20, 2.0), MACD (12, 26, 9), Wilder ATR-14, ADX-14, RVOL, and Volume Z-score.</p></div></div>
+            <div class="pipe-step"><span class="step-num">04</span><div><strong>ATR Plan &amp; Causal Backtest</strong><p>Calculates non-chasing entry bands, volatility-adjusted Stop Loss (1.8&times; ATR), TP1–TP3 R-multiples, and runs a causal bar-by-bar simulation (SL checked before TP).</p></div></div>
+          </div>
+        </div>
+
+        <div class="card meth-card">
+          <h2>Four-Pillar Scoring Rubric (0–100)</h2>
+          <div class="rubric-list">
+            <div class="rubric-item"><strong>Trend (0–25 pts)</strong><p>EMA-20 / EMA-50 / EMA-200 stacking on 1H, 4H trend confirmation, and ADX-14 directional strength with +DI &ge; -DI.</p></div>
+            <div class="rubric-item"><strong>Momentum (0–25 pts)</strong><p>RSI-14 sweet spot (50–66 optimal; overbought &gt;76 and falling-knife &lt;30 penalized), MACD histogram positivity, slope, and bullish crossovers.</p></div>
+            <div class="rubric-item"><strong>Volatility (0–25 pts)</strong><p>Bollinger Band squeeze detection (bottom 25th percentile over 60 bars, &ge;0.8% bandwidth floor), %B positioning, and tradable ATR% range (1%–5.5%).</p></div>
+            <div class="rubric-item"><strong>Liquidity (0–25 pts)</strong><p>24H quote volume tier, relative volume (RVOL) expansion, Volume Z-score spike, and tight bid-ask spread percentage.</p></div>
+          </div>
+        </div>
+
+        <div class="card meth-card">
+          <h2>ATR Risk Model</h2>
+          <ul class="clean-list">
+            <li><strong>Entry Anchor:</strong> Pullback zone around <code>min(close, EMA20) - 0.55 &times; ATR</code> up to <code>close + 0.08 &times; ATR</code> (capped near live close to avoid chasing).</li>
+            <li><strong>Stop Loss:</strong> <code>Entry Mid - 1.8 &times; ATR(14)</code>, bounded between 2.5% and 12.0% risk distance.</li>
+            <li><strong>Targets:</strong> TP1 = <code>1.8R</code>, TP2 = <code>3.0R</code>, TP3 = <code>4.5R</code>.</li>
+            <li><strong>Backtest Discipline:</strong> Signals evaluated on close of bar <em>t</em>, filled at open of bar <em>t+1</em>, with 0.2% round-trip fee and conservative intra-bar stop-before-target ordering.</li>
+          </ul>
+        </div>
+
+        <div class="card meth-card">
+          <h2>Scope &amp; Disclaimer</h2>
+          <p class="muted">This screener strictly analyzes exchange price, volume, spread, and technical market structure on public spot USDT markets. It intentionally excludes subjective qualitative factors and serves purely as an analytical research tool—not financial advice.</p>
+          <p class="muted" id="meth-source">Source: Gate.io Spot API v4</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Spot Quant Screener · Quantitative Price &amp; Structure Analytics</span>
+    <span id="footer-meta">Data updates every 6 hours</span>
+  </footer>
+
+  <script src="./assets/vendor/lightweight-charts.standalone.production.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

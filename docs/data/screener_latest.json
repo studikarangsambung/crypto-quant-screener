@@ -1,0 +1,1078 @@
+{
+  "updated_utc": "2026-12-22 14:25 UTC",
+  "updated_wib": "2026-12-22 21:25 WIB",
+  "data_source": "Gate.io Spot API v4 (USDT pairs) + CoinGecko Market Cap",
+  "breadth": {
+    "scanned_count": 77,
+    "above_ema50_pct": 24.7,
+    "median_rsi14": 44.2,
+    "avg_change_24h_pct": -1.61,
+    "squeeze_count": 18,
+    "breakout_count": 1
+  },
+  "benchmarks": [
+    {
+      "symbol": "BTC",
+      "price": 45343.0,
+      "change_24h_pct": 0.65,
+      "rsi14": 50.4,
+      "structure": "RANGE_BOUND"
+    },
+    {
+      "symbol": "ETH",
+      "price": 1473.4,
+      "change_24h_pct": -0.69,
+      "rsi14": 46.3,
+      "structure": "RANGE_BOUND"
+    },
+    {
+      "symbol": "SOL",
+      "price": 57.42,
+      "change_24h_pct": -0.38,
+      "rsi14": 46.7,
+      "structure": "SQUEEZE_CONSOLIDATION"
+    }
+  ],
+  "results": [
+    {
+      "symbol": "ZEUS",
+      "pair": "ZEUS_USDT",
+      "price": 0.003921,
+      "change_24h_pct": -6.54,
+      "quote_volume_24h": 1007269.75,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.7161,
+      "score": 78.5,
+      "grade": "B+",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 25.0,
+        "volatility": 21.5,
+        "liquidity": 7.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.0038736,
+        "ema50": 0.0038514,
+        "rsi14": 54.6,
+        "adx14": 52.42,
+        "macd_hist": 4e-08,
+        "atr_pct": 3.68,
+        "bb_width_pct": 4.14,
+        "bb_squeeze": false,
+        "rvol": 0.47,
+        "vol_zscore": -0.43
+      },
+      "plan": {
+        "entry_low": 0.0037943,
+        "entry_high": 0.0039288,
+        "entry_mid": 0.0038616,
+        "stop_loss": 0.003602,
+        "tp1": 0.0043287,
+        "tp2": 0.0046402,
+        "tp3": 0.0050295,
+        "risk_pct": 6.72,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 1,
+        "losses": 1,
+        "win_rate_pct": 50.0,
+        "profit_factor": 1.53,
+        "total_return_pct": 2.91,
+        "max_drawdown_pct": 6.77,
+        "avg_trade_pct": 1.8
+      }
+    },
+    {
+      "symbol": "LTC",
+      "pair": "LTC_USDT",
+      "price": 42.19,
+      "change_24h_pct": 1.19,
+      "quote_volume_24h": 4446247.69,
+      "market_cap_usd": 3286072041.0,
+      "spread_pct": 0.0474,
+      "score": 77.5,
+      "grade": "B+",
+      "pillars": {
+        "trend": 18.0,
+        "momentum": 23.0,
+        "volatility": 25.0,
+        "liquidity": 11.5
+      },
+      "structure": "SQUEEZE_CONSOLIDATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 41.901,
+        "ema50": 42.109,
+        "rsi14": 54.9,
+        "adx14": 18.45,
+        "macd_hist": 0.10387983,
+        "atr_pct": 1.01,
+        "bb_width_pct": 2.8,
+        "bb_squeeze": true,
+        "rvol": 0.62,
+        "vol_zscore": -0.61
+      },
+      "plan": {
+        "entry_low": 41.667,
+        "entry_high": 42.224,
+        "entry_mid": 41.945,
+        "stop_loss": 40.897,
+        "tp1": 43.833,
+        "tp2": 45.091,
+        "tp3": 46.664,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate_pct": 33.3,
+        "profit_factor": 1.14,
+        "total_return_pct": 0.44,
+        "max_drawdown_pct": 4.39,
+        "avg_trade_pct": 0.2
+      }
+    },
+    {
+      "symbol": "POWER",
+      "pair": "POWER_USDT",
+      "price": 0.14978,
+      "change_24h_pct": 19.84,
+      "quote_volume_24h": 1444467.02,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.1336,
+      "score": 71.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 10.0
+      },
+      "structure": "TREND_CONTINUATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.14311,
+        "ema50": 0.13641,
+        "rsi14": 60.3,
+        "adx14": 27.94,
+        "macd_hist": 0.00040425,
+        "atr_pct": 5.01,
+        "bb_width_pct": 27.29,
+        "bb_squeeze": false,
+        "rvol": 0.5,
+        "vol_zscore": -0.45
+      },
+      "plan": {
+        "entry_low": 0.14566,
+        "entry_high": 0.15008,
+        "entry_mid": 0.14787,
+        "stop_loss": 0.13437,
+        "tp1": 0.17217,
+        "tp2": 0.18837,
+        "tp3": 0.20862,
+        "risk_pct": 9.13,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 4,
+        "wins": 1,
+        "losses": 3,
+        "win_rate_pct": 25.0,
+        "profit_factor": 0.22,
+        "total_return_pct": -24.01,
+        "max_drawdown_pct": 29.13,
+        "avg_trade_pct": -6.31
+      }
+    },
+    {
+      "symbol": "TRUST",
+      "pair": "TRUST_USDT",
+      "price": 0.08702,
+      "change_24h_pct": -4.44,
+      "quote_volume_24h": 1039183.57,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.1496,
+      "score": 70.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 19.0,
+        "volatility": 16.0,
+        "liquidity": 10.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.08631,
+        "ema50": 0.0852,
+        "rsi14": 51.6,
+        "adx14": 25.25,
+        "macd_hist": -0.00025879,
+        "atr_pct": 3.44,
+        "bb_width_pct": 21.45,
+        "bb_squeeze": false,
+        "rvol": 0.15,
+        "vol_zscore": -2.04
+      },
+      "plan": {
+        "entry_low": 0.08466,
+        "entry_high": 0.08719,
+        "entry_mid": 0.08593,
+        "stop_loss": 0.08053,
+        "tp1": 0.09564,
+        "tp2": 0.10211,
+        "tp3": 0.1102,
+        "risk_pct": 6.28,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 1,
+        "wins": 1,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "profit_factor": 9.99,
+        "total_return_pct": 13.16,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 13.16
+      }
+    },
+    {
+      "symbol": "MSFTG",
+      "pair": "MSFTG_USDT",
+      "price": 461.52,
+      "change_24h_pct": -0.03,
+      "quote_volume_24h": 3128841.14,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.0867,
+      "score": 69.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 23.0,
+        "momentum": 19.0,
+        "volatility": 17.5,
+        "liquidity": 10.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 461.205,
+        "ema50": 459.196,
+        "rsi14": 53.7,
+        "adx14": 20.94,
+        "macd_hist": -0.24338812,
+        "atr_pct": 0.32,
+        "bb_width_pct": 0.77,
+        "bb_squeeze": false,
+        "rvol": 0.63,
+        "vol_zscore": -1.73
+      },
+      "plan": {
+        "entry_low": 460.399,
+        "entry_high": 461.637,
+        "entry_mid": 461.018,
+        "stop_loss": 449.493,
+        "tp1": 481.763,
+        "tp2": 495.593,
+        "tp3": 512.881,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "profit_factor": 9.99,
+        "total_return_pct": 4.44,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 2.2
+      }
+    },
+    {
+      "symbol": "ARIA",
+      "pair": "ARIA_USDT",
+      "price": 0.1667,
+      "change_24h_pct": 4.91,
+      "quote_volume_24h": 1003420.87,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.06,
+      "score": 69.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 14.0,
+        "momentum": 20.0,
+        "volatility": 15.5,
+        "liquidity": 20.0
+      },
+      "structure": "BREAKOUT_EXPANSION",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 0.16123,
+        "ema50": 0.16189,
+        "rsi14": 67.8,
+        "adx14": 23.46,
+        "macd_hist": 0.00064188,
+        "atr_pct": 1.51,
+        "bb_width_pct": 4.23,
+        "bb_squeeze": false,
+        "rvol": 2.26,
+        "vol_zscore": 1.24
+      },
+      "plan": {
+        "entry_low": 0.16532,
+        "entry_high": 0.1669,
+        "entry_mid": 0.16611,
+        "stop_loss": 0.16159,
+        "tp1": 0.17425,
+        "tp2": 0.17967,
+        "tp3": 0.18645,
+        "risk_pct": 2.72,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 0,
+        "wins": 0,
+        "losses": 0,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": 0.0,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 0.0
+      }
+    },
+    {
+      "symbol": "IDOL",
+      "pair": "IDOL_USDT",
+      "price": 0.0256,
+      "change_24h_pct": 8.73,
+      "quote_volume_24h": 1002305.82,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.1291,
+      "score": 69.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 18.0,
+        "momentum": 25.0,
+        "volatility": 16.0,
+        "liquidity": 10.0
+      },
+      "structure": "RANGE_BOUND",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.02518,
+        "ema50": 0.0254,
+        "rsi14": 53.2,
+        "adx14": 19.34,
+        "macd_hist": 1.682e-05,
+        "atr_pct": 3.52,
+        "bb_width_pct": 8.74,
+        "bb_squeeze": false,
+        "rvol": 0.39,
+        "vol_zscore": -0.76
+      },
+      "plan": {
+        "entry_low": 0.02468,
+        "entry_high": 0.02565,
+        "entry_mid": 0.02516,
+        "stop_loss": 0.02354,
+        "tp1": 0.02809,
+        "tp2": 0.03004,
+        "tp3": 0.03248,
+        "risk_pct": 6.46,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -5.85,
+        "max_drawdown_pct": 5.85,
+        "avg_trade_pct": -5.85
+      }
+    },
+    {
+      "symbol": "SOL",
+      "pair": "SOL_USDT",
+      "price": 57.42,
+      "change_24h_pct": -0.38,
+      "quote_volume_24h": 72996819.5,
+      "market_cap_usd": 34183521043.0,
+      "spread_pct": 0.0174,
+      "score": 68.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 6.0,
+        "momentum": 20.0,
+        "volatility": 23.0,
+        "liquidity": 19.5
+      },
+      "structure": "SQUEEZE_CONSOLIDATION",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 57.536,
+        "ema50": 58.032,
+        "rsi14": 46.7,
+        "adx14": 23.57,
+        "macd_hist": 0.04737395,
+        "atr_pct": 0.97,
+        "bb_width_pct": 2.9,
+        "bb_squeeze": true,
+        "rvol": 1.3,
+        "vol_zscore": 0.99
+      },
+      "plan": {
+        "entry_low": 57.115,
+        "entry_high": 57.464,
+        "entry_mid": 57.29,
+        "stop_loss": 55.857,
+        "tp1": 59.868,
+        "tp2": 61.587,
+        "tp3": 63.736,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate_pct": 33.3,
+        "profit_factor": 1.06,
+        "total_return_pct": 0.12,
+        "max_drawdown_pct": 2.23,
+        "avg_trade_pct": 0.09
+      }
+    },
+    {
+      "symbol": "SKYAI",
+      "pair": "SKYAI_USDT",
+      "price": 0.10833,
+      "change_24h_pct": 30.91,
+      "quote_volume_24h": 25244091.04,
+      "market_cap_usd": 108053619.0,
+      "spread_pct": 0.0922,
+      "score": 68.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 23.0,
+        "momentum": 20.0,
+        "volatility": 12.0,
+        "liquidity": 13.5
+      },
+      "structure": "TREND_CONTINUATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.08889,
+        "ema50": 0.08458,
+        "rsi14": 66.0,
+        "adx14": 22.55,
+        "macd_hist": 0.00447979,
+        "atr_pct": 8.71,
+        "bb_width_pct": 100.93,
+        "bb_squeeze": false,
+        "rvol": 0.55,
+        "vol_zscore": -1.11
+      },
+      "plan": {
+        "entry_low": 0.10314,
+        "entry_high": 0.10855,
+        "entry_mid": 0.10584,
+        "stop_loss": 0.09314,
+        "tp1": 0.12871,
+        "tp2": 0.14396,
+        "tp3": 0.16302,
+        "risk_pct": 12.0,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "profit_factor": 9.99,
+        "total_return_pct": 19.45,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 9.29
+      }
+    },
+    {
+      "symbol": "HYPE",
+      "pair": "HYPE_USDT",
+      "price": 65.87,
+      "change_24h_pct": -0.58,
+      "quote_volume_24h": 16497858.38,
+      "market_cap_usd": 15428151046.0,
+      "spread_pct": 0.0304,
+      "score": 68.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 16.0,
+        "momentum": 23.0,
+        "volatility": 16.0,
+        "liquidity": 13.5
+      },
+      "structure": "RANGE_BOUND",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 65.36,
+        "ema50": 65.626,
+        "rsi14": 53.9,
+        "adx14": 14.58,
+        "macd_hist": 0.17381148,
+        "atr_pct": 1.16,
+        "bb_width_pct": 3.92,
+        "bb_squeeze": false,
+        "rvol": 0.68,
+        "vol_zscore": -1.16
+      },
+      "plan": {
+        "entry_low": 64.939,
+        "entry_high": 65.931,
+        "entry_mid": 65.435,
+        "stop_loss": 63.799,
+        "tp1": 68.38,
+        "tp2": 70.343,
+        "tp3": 72.797,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 0,
+        "losses": 3,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -7.82,
+        "max_drawdown_pct": 7.82,
+        "avg_trade_pct": -2.68
+      }
+    },
+    {
+      "symbol": "VVV",
+      "pair": "VVV_USDT",
+      "price": 29.275,
+      "change_24h_pct": -1.9,
+      "quote_volume_24h": 3030511.71,
+      "market_cap_usd": 1451091009.0,
+      "spread_pct": 0.0547,
+      "score": 68.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 13.5,
+        "momentum": 22.5,
+        "volatility": 21.0,
+        "liquidity": 11.5
+      },
+      "structure": "SQUEEZE_CONSOLIDATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 29.401,
+        "ema50": 29.541,
+        "rsi14": 46.8,
+        "adx14": 19.37,
+        "macd_hist": 0.0028989,
+        "atr_pct": 1.8,
+        "bb_width_pct": 3.83,
+        "bb_squeeze": true,
+        "rvol": 0.79,
+        "vol_zscore": -0.35
+      },
+      "plan": {
+        "entry_low": 28.984,
+        "entry_high": 29.317,
+        "entry_mid": 29.151,
+        "stop_loss": 28.199,
+        "tp1": 30.863,
+        "tp2": 32.005,
+        "tp3": 33.432,
+        "risk_pct": 3.26,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 4,
+        "wins": 2,
+        "losses": 2,
+        "win_rate_pct": 50.0,
+        "profit_factor": 1.89,
+        "total_return_pct": 6.99,
+        "max_drawdown_pct": 8.34,
+        "avg_trade_pct": 1.89
+      }
+    },
+    {
+      "symbol": "ALGO",
+      "pair": "ALGO_USDT",
+      "price": 0.1024,
+      "change_24h_pct": 1.86,
+      "quote_volume_24h": 1565567.31,
+      "market_cap_usd": 929905577.0,
+      "spread_pct": 0.0293,
+      "score": 67.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 20.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 11.5
+      },
+      "structure": "RANGE_BOUND",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.10008,
+        "ema50": 0.10134,
+        "rsi14": 59.5,
+        "adx14": 31.72,
+        "macd_hist": 0.00091807,
+        "atr_pct": 2.01,
+        "bb_width_pct": 10.01,
+        "bb_squeeze": false,
+        "rvol": 0.19,
+        "vol_zscore": -1.56
+      },
+      "plan": {
+        "entry_low": 0.09895,
+        "entry_high": 0.10256,
+        "entry_mid": 0.10075,
+        "stop_loss": 0.09705,
+        "tp1": 0.10742,
+        "tp2": 0.11187,
+        "tp3": 0.11743,
+        "risk_pct": 3.68,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 5,
+        "wins": 2,
+        "losses": 3,
+        "win_rate_pct": 40.0,
+        "profit_factor": 1.07,
+        "total_return_pct": 0.25,
+        "max_drawdown_pct": 6.91,
+        "avg_trade_pct": 0.16
+      }
+    },
+    {
+      "symbol": "W",
+      "pair": "W_USDT",
+      "price": 0.006133,
+      "change_24h_pct": 2.9,
+      "quote_volume_24h": 1160659.05,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.0163,
+      "score": 67.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 10.5,
+        "momentum": 20.0,
+        "volatility": 25.0,
+        "liquidity": 11.5
+      },
+      "structure": "SQUEEZE_CONSOLIDATION",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 0.0061082,
+        "ema50": 0.0061951,
+        "rsi14": 51.4,
+        "adx14": 20.62,
+        "macd_hist": 1.823e-05,
+        "atr_pct": 1.43,
+        "bb_width_pct": 4.02,
+        "bb_squeeze": true,
+        "rvol": 0.49,
+        "vol_zscore": -0.92
+      },
+      "plan": {
+        "entry_low": 0.0060599,
+        "entry_high": 0.00614,
+        "entry_mid": 0.0060999,
+        "stop_loss": 0.0059416,
+        "tp1": 0.006385,
+        "tp2": 0.006575,
+        "tp3": 0.0068125,
+        "risk_pct": 2.6,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate_pct": 33.3,
+        "profit_factor": 0.78,
+        "total_return_pct": -1.45,
+        "max_drawdown_pct": 5.64,
+        "avg_trade_pct": -0.43
+      }
+    },
+    {
+      "symbol": "WLD",
+      "pair": "WLD_USDT",
+      "price": 0.24367,
+      "change_24h_pct": 4.18,
+      "quote_volume_24h": 7653117.02,
+      "market_cap_usd": 936238152.0,
+      "spread_pct": 0.1354,
+      "score": 66.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 20.5,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 10.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.24398,
+        "ema50": 0.24261,
+        "rsi14": 50.5,
+        "adx14": 26.31,
+        "macd_hist": 0.00051859,
+        "atr_pct": 2.63,
+        "bb_width_pct": 13.72,
+        "bb_squeeze": false,
+        "rvol": 0.65,
+        "vol_zscore": -0.52
+      },
+      "plan": {
+        "entry_low": 0.24015,
+        "entry_high": 0.24416,
+        "entry_mid": 0.24216,
+        "stop_loss": 0.23063,
+        "tp1": 0.2629,
+        "tp2": 0.27673,
+        "tp3": 0.29402,
+        "risk_pct": 4.76,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 4,
+        "wins": 2,
+        "losses": 2,
+        "win_rate_pct": 50.0,
+        "profit_factor": 2.56,
+        "total_return_pct": 10.53,
+        "max_drawdown_pct": 6.9,
+        "avg_trade_pct": 2.73
+      }
+    },
+    {
+      "symbol": "ELIZAOS",
+      "pair": "ELIZAOS_USDT",
+      "price": 0.0002178,
+      "change_24h_pct": -1.0,
+      "quote_volume_24h": 2545493.87,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.5051,
+      "score": 66.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 14.0,
+        "liquidity": 7.0
+      },
+      "structure": "TREND_CONTINUATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.0002103,
+        "ema50": 0.0002044,
+        "rsi14": 56.2,
+        "adx14": 58.57,
+        "macd_hist": 6.1e-07,
+        "atr_pct": 6.59,
+        "bb_width_pct": 17.84,
+        "bb_squeeze": false,
+        "rvol": 0.6,
+        "vol_zscore": -0.44
+      },
+      "plan": {
+        "entry_low": 0.0002099,
+        "entry_high": 0.0002182,
+        "entry_mid": 0.000214,
+        "stop_loss": 0.0001884,
+        "tp1": 0.0002602,
+        "tp2": 0.000291,
+        "tp3": 0.0003295,
+        "risk_pct": 11.98,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate_pct": 33.3,
+        "profit_factor": 0.09,
+        "total_return_pct": -12.94,
+        "max_drawdown_pct": 14.04,
+        "avg_trade_pct": -4.38
+      }
+    },
+    {
+      "symbol": "DOGE",
+      "pair": "DOGE_USDT",
+      "price": 0.04758,
+      "change_24h_pct": -0.43,
+      "quote_volume_24h": 10091675.94,
+      "market_cap_usd": 7462568870.0,
+      "spread_pct": 0.042,
+      "score": 65.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 6.0,
+        "momentum": 20.0,
+        "volatility": 21.5,
+        "liquidity": 18.0
+      },
+      "structure": "RANGE_BOUND",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 0.0476,
+        "ema50": 0.04798,
+        "rsi14": 48.3,
+        "adx14": 23.16,
+        "macd_hist": 3.641e-05,
+        "atr_pct": 1.0,
+        "bb_width_pct": 2.66,
+        "bb_squeeze": false,
+        "rvol": 1.67,
+        "vol_zscore": 0.91
+      },
+      "plan": {
+        "entry_low": 0.04732,
+        "entry_high": 0.04762,
+        "entry_mid": 0.04747,
+        "stop_loss": 0.04628,
+        "tp1": 0.04961,
+        "tp2": 0.05104,
+        "tp3": 0.05282,
+        "risk_pct": 2.51,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 5,
+        "wins": 2,
+        "losses": 3,
+        "win_rate_pct": 40.0,
+        "profit_factor": 1.34,
+        "total_return_pct": 1.93,
+        "max_drawdown_pct": 4.02,
+        "avg_trade_pct": 0.43
+      }
+    },
+    {
+      "symbol": "AMZNG",
+      "pair": "AMZNG_USDT",
+      "price": 269.54,
+      "change_24h_pct": -0.04,
+      "quote_volume_24h": 3072697.6,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.0965,
+      "score": 65.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 23.0,
+        "momentum": 19.0,
+        "volatility": 13.5,
+        "liquidity": 10.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 269.46,
+        "ema50": 268.357,
+        "rsi14": 52.7,
+        "adx14": 31.47,
+        "macd_hist": -0.20352449,
+        "atr_pct": 0.33,
+        "bb_width_pct": 0.87,
+        "bb_squeeze": false,
+        "rvol": 0.53,
+        "vol_zscore": -2.03
+      },
+      "plan": {
+        "entry_low": 268.972,
+        "entry_high": 269.611,
+        "entry_mid": 269.291,
+        "stop_loss": 262.559,
+        "tp1": 281.41,
+        "tp2": 289.489,
+        "tp3": 299.588,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "profit_factor": 9.99,
+        "total_return_pct": 3.72,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 1.85
+      }
+    },
+    {
+      "symbol": "TSLAG",
+      "pair": "TSLAG_USDT",
+      "price": 391.0,
+      "change_24h_pct": -2.27,
+      "quote_volume_24h": 2526021.99,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.0333,
+      "score": 65.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 14.0,
+        "momentum": 22.5,
+        "volatility": 17.5,
+        "liquidity": 11.5
+      },
+      "structure": "RANGE_BOUND",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 390.229,
+        "ema50": 392.075,
+        "rsi14": 49.8,
+        "adx14": 22.41,
+        "macd_hist": 0.18763037,
+        "atr_pct": 0.51,
+        "bb_width_pct": 2.62,
+        "bb_squeeze": false,
+        "rvol": 0.38,
+        "vol_zscore": -1.21
+      },
+      "plan": {
+        "entry_low": 389.125,
+        "entry_high": 391.161,
+        "entry_mid": 390.143,
+        "stop_loss": 380.389,
+        "tp1": 407.7,
+        "tp2": 419.405,
+        "tp3": 434.036,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 1,
+        "losses": 1,
+        "win_rate_pct": 50.0,
+        "profit_factor": 1.82,
+        "total_return_pct": 1.35,
+        "max_drawdown_pct": 1.7,
+        "avg_trade_pct": 0.7
+      }
+    },
+    {
+      "symbol": "DGAI",
+      "pair": "DGAI_USDT",
+      "price": 0.7304,
+      "change_24h_pct": 4.98,
+      "quote_volume_24h": 4685116.84,
+      "market_cap_usd": 121311925.0,
+      "spread_pct": 0.0137,
+      "score": 65.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 17.5,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 11.5
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 0.72488,
+        "ema50": 0.72355,
+        "rsi14": 56.5,
+        "adx14": 31.44,
+        "macd_hist": 0.00130632,
+        "atr_pct": 1.13,
+        "bb_width_pct": 7.6,
+        "bb_squeeze": false,
+        "rvol": 0.4,
+        "vol_zscore": -8.12
+      },
+      "plan": {
+        "entry_low": 0.72033,
+        "entry_high": 0.73106,
+        "entry_mid": 0.72569,
+        "stop_loss": 0.70755,
+        "tp1": 0.75836,
+        "tp2": 0.78013,
+        "tp3": 0.80735,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 0,
+        "losses": 2,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -3.43,
+        "max_drawdown_pct": 3.43,
+        "avg_trade_pct": -1.73
+      }
+    },
+    {
+      "symbol": "AAPLG",
+      "pair": "AAPLG_USDT",
+      "price": 343.99,
+      "change_24h_pct": 1.51,
+      "quote_volume_24h": 3721318.72,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.0494,
+      "score": 64.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 16.0,
+        "volatility": 12.0,
+        "liquidity": 11.5
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 343.274,
+        "ema50": 341.41,
+        "rsi14": 60.8,
+        "adx14": 40.43,
+        "macd_hist": -0.13411495,
+        "atr_pct": 0.28,
+        "bb_width_pct": 1.14,
+        "bb_squeeze": false,
+        "rvol": 0.54,
+        "vol_zscore": -1.5
+      },
+      "plan": {
+        "entry_low": 342.739,
+        "entry_high": 344.068,
+        "entry_mid": 343.404,
+        "stop_loss": 334.818,
+        "tp1": 358.857,
+        "tp2": 369.16,
+        "tp3": 382.038,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "profit_factor": 9.99,
+        "total_return_pct": 4.43,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 2.19
+      }
+    }
+  ]
+}
