@@ -1,520 +1,262 @@
 {
-  "updated_utc": "2026-12-22 22:59 UTC",
-  "updated_wib": "2026-12-23 05:59 WIB",
+  "updated_utc": "2026-12-23 05:53 UTC",
+  "updated_wib": "2026-12-23 12:53 WIB",
   "data_source": "Gate.io Spot API v4 (USDT) + CoinGecko Market Cap + Google News RSS",
   "breadth": {
-    "scanned_count": 76,
-    "above_ema50_pct": 76.3,
-    "median_rsi14": 62.9,
-    "avg_change_24h_pct": 4.91,
-    "squeeze_count": 0,
-    "breakout_count": 34
+    "scanned_count": 77,
+    "above_ema50_pct": 42.9,
+    "median_rsi14": 48.9,
+    "avg_change_24h_pct": 2.22,
+    "squeeze_count": 10,
+    "breakout_count": 1
   },
   "benchmarks": [
     {
       "symbol": "BTC",
-      "price": 48814.0,
-      "change_24h_pct": 8.22,
-      "rsi14": 79.1,
-      "structure": "BREAKOUT_EXPANSION",
+      "price": 47123.6,
+      "change_24h_pct": 5.27,
+      "rsi14": 57.0,
+      "structure": "EMA_PULLBACK",
       "news": [
         {
-          "title": "Bitcoin rises 6% to $47,580",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
-          "published_utc": "2026-12-22 22:11 UTC",
-          "published_wib": "2026-12-23 05:11 WIB",
-          "published_ts": 1797977503
-        },
-        {
-          "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude\u2019s crypto notes on quantum threat",
+          "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
           "source": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977069
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
+          "published_utc": "2026-12-23 05:21 UTC",
+          "published_wib": "2026-12-23 12:21 WIB",
+          "published_ts": 1798003299
         },
         {
-          "title": "BTC price range on Dec 22, 2026 at 6pm EST Crypto Prediction Market",
+          "title": "BTC price range on Dec 23, 2026 at 12am EST Crypto Prediction Market",
           "source": "Robinhood",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWnpheDIwc3dpOXlTVFZkXzFDNkVRRWJnMDN0X3VpQWV4aU5MUmtuamp5YUdCT3lFOHRZbDNvTW51dXBueWJoRzRkamNyOXFCeXk4TWFKeXZmbEl5NEV1VjhPMEFOQWpMUThmZ2JybXIydG82MDhKcVRBMXo5eWNkZE50ODRXQi1wRjFLX0ZmaWh3c3p5ZW44S2tPQlhGcV92eDJmMGJ5MHA3Q0x2Ty0zYmNPckhuZw?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977052
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjRzRUpLYi1GbUhfcFZpaVF4M0RKQW9ETHFLT1NjdURQdkM5WTY4bjQzQy1aUVdYNmxIVERrenRLbkdDdV9JMFpoY0RpN080OE1wRjlyUER4Tks1Mkg4N3dFQVBKdlFLVk8xWGtqWjJnYnZ1MFlMUVZfc1lSVmE4UGhySDctR0FFS2F6aUN5Q2ZOWFZYV29abDY5cnluakJNaGJ1ckg2S1lKZEd1MFBYeEZYUW9Oa2s?oc=5",
+          "published_utc": "2026-12-23 04:04 UTC",
+          "published_wib": "2026-12-23 11:04 WIB",
+          "published_ts": 1797998669
         },
         {
-          "title": "Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
-          "source": "Forbes",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWF0UGJtc21IRzRaVkNvTTZVOTRjd2lad3ZyTWFMMWhIQTJpd0xnWlBpQmExMmVjWF9YOXBKT09pWEFqeTBTd2xuWDFBTmNkajFoa2dPMUZPaHdZbkV0ZWs4SS12MGgxRkg2UG1lTE54QzdIU053NVF3VDJOSXJkWG5HNGhWRmcyUEUwWlBYSGdpT3ZRX0xqaGh4T2tsdnRjSF8yeTZ4TUZoU0VwdzNHWXRSRnMxUjF6c3l3ZC1JZUJRRkk2VHlkcHhGcTNqUVZxYV9VOFZFYm8zbS16UUtz?oc=5",
-          "published_utc": "2026-12-22 21:57 UTC",
-          "published_wib": "2026-12-23 04:57 WIB",
-          "published_ts": 1797976646
+          "title": "Claude\u2019s Crypto Notes Send Bitcoin Past $48,000",
+          "source": "www.trendingtopics.eu",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EWnBiY01KcWN1eC1Hb196VGpRd3F5UnJaaWpoNVV2VGVlVklxakF5U0dfVmJrZm0wNjlvRnBDSVFaemxyT0NBay14YnNBaVBtZW01Z2J6UGV6ZVlabG5lTVFqUUNIM2xsN0g3S3Z5SVkzOEFuUXBLWEE2dVE?oc=5",
+          "published_utc": "2026-12-23 02:54 UTC",
+          "published_wib": "2026-12-23 09:54 WIB",
+          "published_ts": 1797994466
+        },
+        {
+          "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzh6TUxNQURDaEd1VW1KbUVYSGJDOUFDczZ2YVhnN1ZEa01vM25pUWJFQjc2Qjd6eWxHZEdtZ0hPM0xLUjFGT1cxeVVLTFpxWXducVJXSjBoZWhKNXZSalhZOGNXNGgyd3k4OTRNZGh0eTFwbG5WQUFqR3BtQjVCSDNpeXJTWGxpOHdhSDhvTVRWRERYM0E?oc=5",
+          "published_utc": "2026-12-22 23:55 UTC",
+          "published_wib": "2026-12-23 06:55 WIB",
+          "published_ts": 1797983703
         }
       ]
     },
     {
       "symbol": "ETH",
-      "price": 1567.25,
-      "change_24h_pct": 5.57,
-      "rsi14": 73.6,
-      "structure": "BREAKOUT_EXPANSION",
+      "price": 1521.95,
+      "change_24h_pct": 4.32,
+      "rsi14": 55.6,
+      "structure": "EMA_PULLBACK",
       "news": [
         {
-          "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude\u2019s crypto notes on quantum threat",
-          "source": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977069
-        },
-        {
-          "title": "ETH price range on Dec 22, 2026 at 6pm EST Crypto Prediction Market",
+          "title": "ETH price range on Dec 23, 2026 at 1am EST Crypto Prediction Market",
           "source": "Robinhood",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObTdEQ1VVT2V5NmZjMWdwMjRRcW5qNFEyZ2pqN1lHYUpIclV0clZnLUpneTVTck5adzNUb2VpcVFIRV9DZ0lXczQ0MjVoeUVWMVBGaG5UWFA3WHpzX0Z4NmNPTW8tZGZxdmF4R1NQQ1IxRG4zNkV2WldiVVo0Z1lGeG5malh0b1hVMXNCenFiQWdVT25SWW1FcXRBR2wtNkw2QXBITUdqWndtbndhMFJ2a2RpdGk3Zw?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977052
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3JBY21TWHlxaUgxUlIzU3BwYlVZaDNoSXI0OHUtemIxemhDZTAtcXJiNk13b2JmN0pQUnpuVzdkOFJNMmo1QnN3a0NFaFh0TmFiSTE3ZEZxOGlGWWNvaWdYTGNQM09meW5EbnR5VklrUWhTZkVpU2Izc2d4aTE0VmhUNDRpQVozM0NKRVpyQmJTVllHZzlJcUZES3JqcEFOV1p6NE9HRzFxOTVNTFVrOUNsX2M3dw?oc=5",
+          "published_utc": "2026-12-23 05:02 UTC",
+          "published_wib": "2026-12-23 12:02 WIB",
+          "published_ts": 1798002167
         },
         {
-          "title": "ETH price at 6 PM EST on Dec 22, 2026",
+          "title": "ETH price at 11 PM EST on Dec 22, 2026",
           "source": "Robinhood",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VKZU9CR05UQTUzWWlsaUZJVWRNdVZvT2IwaEdUekpjRHAxSGZIQUVGLTJjSDNQVk5EY3BIRVZMekJiQngtcU5LaV9kUGNHSmZ4N2k1OXNkLTQzd1FsTHAzQWpEZmItanVpTW5XdGtZcUp1RjVabnl1dndBb0lXU2ZxTkNYU2FFSl9GZWtDUExTLTZYVFJBbnMwUWdHTDNOUnVGNENiNkx2RjdSZmpB?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977052
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1ByNV9pczNXemNod0dnLUxmLUhJQTlEY3dxOUExZUFNMFJ0V3ZaazB1eC1vVk94cXBMc2p3QzctMk1CdGNzTGhiTV9BNHJzQzE5dEVVRlpXYU9HRDlSRVhvR2txQ052UE1Oa2lqRjdNVURUZE44THF1VTBUN2pHOVowSUFzT0oyTDJFVlVzNVZKajZQblRJZVBNMzhtVjNyOTc3TnBPNEpJNVo5VkcwVQ?oc=5",
+          "published_utc": "2026-12-23 03:05 UTC",
+          "published_wib": "2026-12-23 10:05 WIB",
+          "published_ts": 1797995149
         },
         {
-          "title": "Ethereum Loses Another Layer 2 as Eclipse Shuts Down Its Network",
-          "source": "BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1IZGl5R1pUcG5JR2pfQTRWVndIQkNjS09XbmkwYjVYcWhUdUVoTWtQOFZBN3UxOTY1dXhScVhXUXlCYlhZeFFaZHgtc0ZGUmRyZGRCSXU5d1VRN0hxdmpZS1R4eUVobGY1Y3hRZ1F4NjJnalE?oc=5",
-          "published_utc": "2026-12-22 20:57 UTC",
-          "published_wib": "2026-12-23 03:57 WIB",
-          "published_ts": 1797973050
+          "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects \u2018Brand New\u2019 Bull Market in 2027: Scaramucci Sa",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
+          "published_utc": "2026-12-23 02:03 UTC",
+          "published_wib": "2026-12-23 09:03 WIB",
+          "published_ts": 1797991419
+        },
+        {
+          "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally",
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWFzajFNdlVITFZiYXlmT0JZRDgxWUsxcUNSU0ZfY2Z3ZUdPV09pZ0R2RjRTTEVQZXZqeHYwMldJRUREWXVKc2JBLXVOdW1ia190b19zdDA0U3UyNFJ1Um1oQ0tzc2VfQ2tVWUF3WHhyUzJjUnV0b1poYkVRNmlGc09kUG9Rb3U2YjAzeHFxZlVBR2Vhb2IwMWxaODdtZTktaDMydnF5UlhEVS1DZUdMRw?oc=5",
+          "published_utc": "2026-12-22 23:59 UTC",
+          "published_wib": "2026-12-23 06:59 WIB",
+          "published_ts": 1797983991
         }
       ]
     },
     {
       "symbol": "SOL",
-      "price": 61.85,
-      "change_24h_pct": 6.62,
-      "rsi14": 76.8,
-      "structure": "BREAKOUT_EXPANSION",
+      "price": 58.42,
+      "change_24h_pct": 3.06,
+      "rsi14": 48.9,
+      "structure": "EMA_PULLBACK",
       "news": [
         {
-          "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally",
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRlNzBwRlVwbVoybFFVdmdTelktdHJzZTFobGcxaWUwck5QN1NNN2xyczVEQWtuNGZuN2JPeE5QeUVyV3ZkcnZDS0EzTmhxZ3NWT3Y1Ykp1ODNZNlpQY2s5OTh3MTZaS0o5WE9EcDJ6cjVCZWRON3A5aDF2ZkJjcFFCSkliWFF2NWFCRE1fbTR5WHl1MVFZNnZaQXYxQmJsejZJ?oc=5",
-          "published_utc": "2026-12-22 22:51 UTC",
-          "published_wib": "2026-12-23 05:51 WIB",
-          "published_ts": 1797979870
-        },
-        {
-          "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude\u2019s crypto notes on quantum threat",
+          "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
           "source": "CoinDesk",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977069
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
+          "published_utc": "2026-12-23 05:21 UTC",
+          "published_wib": "2026-12-23 12:21 WIB",
+          "published_ts": 1798003299
         },
         {
-          "title": "SOL price on Dec 22, 2026 at 6pm EST Crypto Prediction Market",
-          "source": "Robinhood",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYlhZUXFGR0RKcEN6QXpoMm1rYXNiRHBqZGdxV003Ty1JbmlTY2lWZk93Q3ZaMTh0ak9MLTJnb2FQYVRybGtFcWkyblRZTDVQZ09rd3pZaEhpMk9iNXJ6LXhLMEE0ZXNqNE5rdVlTekNZc2VFS3ZEMUctdl9IRnhuNDFzdTF4c2ZsclZFR1V2SGQ4cUlsdGsxSm50c3VJQWFidllITnR6TldLaHdXNHc?oc=5",
-          "published_utc": "2026-12-22 22:04 UTC",
-          "published_wib": "2026-12-23 05:04 WIB",
-          "published_ts": 1797977054
+          "title": "SOL Strategies drops to 302,000 SOL after third sale this month",
+          "source": "Cryptopolitan",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjbDhnUWw5elljUG9nSmoza3k0dzNPMVNlRHNhV0gybVp3NFlJSl9QbDhaM0g3ZlRFeWZfT0xydmFXM1RlR1FDNDl6a29PbHB4ZDdhSENBVzg1c1JQdmNRN2tpNmMyX2o0Uk0wWUpxNUVnWnFWSFE?oc=5",
+          "published_utc": "2026-12-23 02:53 UTC",
+          "published_wib": "2026-12-23 09:53 WIB",
+          "published_ts": 1797994387
         },
         {
-          "title": "SOL price on Dec 22, 2026 at 4pm EST Crypto Prediction Market",
-          "source": "Robinhood",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVHZ6ZGp3V0pnTVhud202S3MxV1Y4cmxseEYzNnJVLUpoRXV1czU5Nk9CMnBxZ0JqSEJ4YURHOWt3OU5McGRHcGdxcFB1ODhDQkNVcXRjNjlCRkdvNTF0MkotOWMyMEYxbVI4eWZ5UEhtT1o5QnRTaS1LR2xiNE5CQlJ1b0NrdDlIVXFlTGFfeHdxaTB0TjVYMVZtVEZTTVhlWUtOaHpTZjFCcFRESVE?oc=5",
-          "published_utc": "2026-12-22 20:03 UTC",
-          "published_wib": "2026-12-23 03:03 WIB",
-          "published_ts": 1797969813
+          "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally",
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWFzajFNdlVITFZiYXlmT0JZRDgxWUsxcUNSU0ZfY2Z3ZUdPV09pZ0R2RjRTTEVQZXZqeHYwMldJRUREWXVKc2JBLXVOdW1ia190b19zdDA0U3UyNFJ1Um1oQ0tzc2VfQ2tVWUF3WHhyUzJjUnV0b1poYkVRNmlGc09kUG9Rb3U2YjAzeHFxZlVBR2Vhb2IwMWxaODdtZTktaDMydnF5UlhEVS1DZUdMRw?oc=5",
+          "published_utc": "2026-12-22 23:59 UTC",
+          "published_wib": "2026-12-23 06:59 WIB",
+          "published_ts": 1797983991
+        },
+        {
+          "title": "Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUDJnN09lbzQybjJiT0poZ1BtR0F1c3gwc25pX0xEVUh1dW9VU0IwdVVLTHQxbDdvSTZZTURXaFdDQnVBQ0ZkREpKLXBncE9qZG5rZFFfTTBvWnZ4RkJDTWNFMjIwbmxvWjljVFlYd3d5RjV4ejNWbEpZWTdvZDAtREpLemhoVGk4aThlMzRXMzdPMmtCejVzZVpjRnhCc3V0TU9uV1hibTdEM2VTWThPOTdlbWFpRnpvd2RMLW1rOA?oc=5",
+          "published_utc": "2026-12-22 23:09 UTC",
+          "published_wib": "2026-12-23 06:09 WIB",
+          "published_ts": 1797980940
         }
       ]
     }
   ],
   "market_news": [
     {
-      "title": "Bitcoin Tops $49,000 Before Giving Up Part of Its Rally",
-      "source": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTBZLTVNQkFQdFBJZFJua2c0RkluYnRaWnpxQTBDMk9tazNCVk05R0xzZlRmSnRXYVNaNl96Z1lxckVYQlRRT3NiTF9DOUQ2UVlXck4tSC1SVlhOa2FVYU1PZnFMX2czNGNpTXlpaVF0dVNqQXRCRGs3bzdhM09VMV9ndGxzb3VVVXJhS3RoZzhILUE?oc=5",
-      "published_utc": "2026-12-22 22:55 UTC",
-      "published_wib": "2026-12-23 05:55 WIB",
-      "published_ts": 1797980127
+      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+      "source": "CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
+      "published_utc": "2026-12-23 05:21 UTC",
+      "published_wib": "2026-12-23 12:21 WIB",
+      "published_ts": 1798003299
+    },
+    {
+      "title": "'Bitcoin Doesn't Break Under Pressure..It hardens': Anthony Scaramucci Says BTC Developers Are Uniting to",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWFRPa2ZNSllfNUwyLUNCWFdGYTk3SWlZZGZzeDBtRjdhcFhVUVF2WnU3cTFLUTVsQm5qSnIxVl9OcFNaZGxIZ0RSRzNmbzFGSnc0RHlvWWRKVmV0d2ItcUdrVG1wRmgxeVFwaGZCc2d6SWc3QzlWbmlmVVBSRDlzTzdZX3cxdmdZWVg3bGRoaElHSUhNV2FPMkxRNjljTXlEVE1wN3BubkU4dXJFcTRqM2YzeFdpVzdGbGU1bnB0cVN5ejF1OVoxbjBWSm5VdDdIV3lzVThMd245Zw?oc=5",
+      "published_utc": "2026-12-23 04:44 UTC",
+      "published_wib": "2026-12-23 11:44 WIB",
+      "published_ts": 1798001087
+    },
+    {
+      "title": "On the Chain: Bitcoin surges past US$49,000 as traders brace for US$10 billion Christmas expiry",
+      "source": "Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXFfYmlxNEVHd0Nqd2EwWUZKd2REaHdnbFNONEdrYkVid010OG1vSVJvQ3BBSjczaDFqanVxejBGbVlZc3JpUHcyMndrNzNwdG8weTFoME9jbWJxdk5saThuSjhmZFlRVFZYUGJpQzNqb1Q2ZmtqY3FES1djRmxBN0hncw?oc=5",
+      "published_utc": "2026-12-23 03:40 UTC",
+      "published_wib": "2026-12-23 10:40 WIB",
+      "published_ts": 1797997200
+    },
+    {
+      "title": "'As Hard as Brute Force': Anthropic's Claude Finds Bitcoin's Post-Quantum Key Upgrade Tough to Crack",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTlRka3dYbVJEVHRTbWN0cEhFRXZDdmczTTVFQndmT21sYzBuTkpOZ1kwLWlGYTVRUmQ0R0Q0Wkoxa2R0aVFxaEQzUURYYjFhOGI4NWVaekRldHFkN184SFRvLVdORE5PWDVNbERMS1diWFNGMXJUbHNiaTNZOHJMMExIaEIxeG16cVlFWnptYTNUSnI0UE9MM05seGtfOE5SRWw1azJwekk3c0E0RmpkSHhSeDlWWVBseE42MG1LdVluYVh5SVBaU0VKLXIxams?oc=5",
+      "published_utc": "2026-12-23 03:38 UTC",
+      "published_wib": "2026-12-23 10:38 WIB",
+      "published_ts": 1797997116
     },
     {
       "title": "Anthropic\u2019s Claude Ignites Bitcoin and Zcash Rally With Quantum Research",
       "source": "Bitcoin News",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc3poN1BXVkJkRUZ1WWNnb1ZoSFNtbU1UeVZvS1ZadktMYmhGTnhTWVBJWHNqZ3lGODVsVkdBV1cxNlpzRzJnX0FYRVlteDZiOWE2ZE5zSzFRa0s5Wkc1Z1lSUUZodi1Obkpua3lCVXdMbkFJRzNidUt3QktVNjRaS2FtaWplNVBUSTN0SHoxQzhCdTJ3ZWxybFFKR3gtY3lHRlZuQ29hdk9iaHMzTG5qeXV3?oc=5",
-      "published_utc": "2026-12-22 22:40 UTC",
-      "published_wib": "2026-12-23 05:40 WIB",
-      "published_ts": 1797979203
+      "published_utc": "2026-12-23 03:30 UTC",
+      "published_wib": "2026-12-23 10:30 WIB",
+      "published_ts": 1797996613
     },
     {
-      "title": "2027 Bitcoin Outlook: AI Security Narrative Set to Weigh Throughout Q1?",
-      "source": "Forex.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlJHcG82QWltMjkwX2EyZVdWVXpITWFWWlkxd1FoVjYxV0JmNkF3TzZvaEx0QTlmc2NVaGhlWEZuME9QVk5Na1l2RHBzQ1o3Qmx5Q1RFNnMwYkhySWdjdUdxNTVZVk1IYjItLTZFQmVPZVBoMmkwZTlsWXM4c3kxVGpfUmhaY0E2MVVBXy1TZVdURkhfR0Z6NmZMbW52bU91eGw1NFJNZUU0Wm9FRS1rWE5GaHRnaFU?oc=5",
-      "published_utc": "2026-12-22 22:32 UTC",
-      "published_wib": "2026-12-23 05:32 WIB",
-      "published_ts": 1797978768
+      "title": "Anthropic Publishes Notes on Bitcoin\u2019s Potential Cryptography Upgrade and Zcash Praise",
+      "source": "Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRGVnYzlYMkJmX1dyczNuTWNLSkk5cnBCYnRtRkdhVWw3VElsekdEaFoxN1hwSDhjVk5PS0hMR2pTcXI4Q1R3SGRBemdNbmZQaGZramZybk5ySkxES0V2eUJ5N3lwNHRkTWJQRS1IcExjSDFXejF1SmlBZUtRUkRxc0RqWHVSLTBiTTF6NjFIZTVmZzlyakgwVV9KYi12N29iQ0JoeTF5MkNaR1NNMXQ3V2xseEFIbWs?oc=5",
+      "published_utc": "2026-12-23 03:17 UTC",
+      "published_wib": "2026-12-23 10:17 WIB",
+      "published_ts": 1797995835
     },
     {
-      "title": "Bitcoin News Today: BTC Surges 7% After Anthropic Publishes Quantum Research",
-      "source": "Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkJvUUJYeVY2UXc3ZkdxSmdRTm1UWWJYUnNoeWZLRGt2TEtCblVKTnM4OHVYNExqaEVhLW1pZnhSRW44ZzA1OU12Rk80Rm1CNDR4bWxhMnlUc1JNc2h1LU9YZE4zeVVHNFkyeGZta3IzMll4dlQ4VlpvN3hXSWJKS3hhMk9JNlpHdjBSakp2QTNGREh6SEpzX1d6MkdVeDRNZjhnSw?oc=5",
-      "published_utc": "2026-12-22 22:25 UTC",
-      "published_wib": "2026-12-23 05:25 WIB",
-      "published_ts": 1797978345
+      "title": "Bitcoin (BTC) Price Today | Quotes & News",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQbEFDX1J1blU2VXlBdF9rdDhpTDRjUGYzMUN3b0NIelU2bE5NMDF1cklGU0ZtT3poREZOZnJwNkx6UnkxRkNyN1VldlVUcVNBZWsyemhPNzdhZ2FqNXJHcVpmSjR4ZG1DRGtnMkJiX1FvZ1ZZZ1Q3eTkxWm0tMG0zQkpMSjVSVXVYOFM3M09lNkFraVpTazY0cUV4OEJfV0syQ3pVUG1DeXUteVRlMlhFLWpXX1Y3amI1YVdMT2ktRmdQcHdySFRYdFF1aTNLa0c5eHFmMk9fSFQyTTA1NWMxZ2hEU2k3ZHhzU2NsOV9wbVZUaUVvNlZFQkItZWlZd19FSUpUWDRqMGo4QVJvcHFrNEs5V2l5bXluWVJQdUcweUpCTndRRVV5Vw?oc=5",
+      "published_utc": "2026-12-23 03:05 UTC",
+      "published_wib": "2026-12-23 10:05 WIB",
+      "published_ts": 1797995110
     },
     {
-      "title": "Bitcoin rises 6% to $47,580",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
-      "published_utc": "2026-12-22 22:11 UTC",
-      "published_wib": "2026-12-23 05:11 WIB",
-      "published_ts": 1797977503
+      "title": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' \u2013 Saylor Is Buying Back Preferred Shares",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9ERWQzX1RoXzBpZDA0XzNZeDNuRlpXcll3NkRRaUkyanR5aE0zQl9QbkZETzdpYjBYQjhTekRtNzFVVXZNS0xqdDNYMWlXM0JoWVItbERUMWdEOFc3VEYzNlhfMjRXeU1heGp6Tlp2TDlNTUN0S2JtaFhvdl9xNXNNaDRyYkZ0TjVzWnFTSUEyX1J2c2U3SUhyNkc?oc=5",
+      "published_utc": "2026-12-23 02:57 UTC",
+      "published_wib": "2026-12-23 09:57 WIB",
+      "published_ts": 1797994620
     },
     {
-      "title": "Bitcoin Price Soars Past $48,000 as Traders Point to Anthropic\u2019s Claude Notes on Quantum Defenses",
-      "source": "Bitcoin Magazine",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neHZMT0E1d1NIQWZNNmwyVTBjME9fM2V5QXlVUXJKRkRhVkdXa2p1Z0J3RnN2a3ZYMDlROGZiajRFOXZqU2tUa1pfZVE2b2tITUNsMkYxelpVd0U5TkVidUR5VXBBckE5WV96c29tbGpKZUg4?oc=5",
-      "published_utc": "2026-12-22 22:11 UTC",
-      "published_wib": "2026-12-23 05:11 WIB",
-      "published_ts": 1797977475
+      "title": "Claude\u2019s Crypto Notes Send Bitcoin Past $48,000",
+      "source": "www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EWnBiY01KcWN1eC1Hb196VGpRd3F5UnJaaWpoNVV2VGVlVklxakF5U0dfVmJrZm0wNjlvRnBDSVFaemxyT0NBay14YnNBaVBtZW01Z2J6UGV6ZVlabG5lTVFqUUNIM2xsN0g3S3Z5SVkzOEFuUXBLWEE2dVE?oc=5",
+      "published_utc": "2026-12-23 02:54 UTC",
+      "published_wib": "2026-12-23 09:54 WIB",
+      "published_ts": 1797994466
     },
     {
-      "title": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude\u2019s crypto notes on quantum threat",
-      "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
-      "published_utc": "2026-12-22 22:04 UTC",
-      "published_wib": "2026-12-23 05:04 WIB",
-      "published_ts": 1797977069
-    },
-    {
-      "title": "Zcash jumps 25% and Bitcoin reclaims $47,500 after Anthropic publishes Claude's post-quantum research notes",
-      "source": "PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT2tzWXpBYk1kdnNuVjIzUGcyWGNTQzJnMDlpWnN6MGZVY19xcjdUWGp0eDN6cU53Z1N0bXRCWF9wdThNWXFUZl83QW8xQno1YWtrZXBWXzRjdGxDZXhqOUdtMkJzMmM4NGpCLUtrMjlnU0hOUkZ5aU9Zak5Zclc0ZUFCR1h4SVdBU2RrOFl1by1jb0daSjRlWFBkaGgtQ1RmZVM1UDA4aEFTVGc?oc=5",
-      "published_utc": "2026-12-22 22:02 UTC",
-      "published_wib": "2026-12-23 05:02 WIB",
-      "published_ts": 1797976948
-    },
-    {
-      "title": "Anthropic Reveals Bitcoin Game-Changer As Price Suddenly Soars Along With Tiny Rival Zcash",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRWF0UGJtc21IRzRaVkNvTTZVOTRjd2lad3ZyTWFMMWhIQTJpd0xnWlBpQmExMmVjWF9YOXBKT09pWEFqeTBTd2xuWDFBTmNkajFoa2dPMUZPaHdZbkV0ZWs4SS12MGgxRkg2UG1lTE54QzdIU053NVF3VDJOSXJkWG5HNGhWRmcyUEUwWlBYSGdpT3ZRX0xqaGh4T2tsdnRjSF8yeTZ4TUZoU0VwdzNHWXRSRnMxUjF6c3l3ZC1JZUJRRkk2VHlkcHhGcTNqUVZxYV9VOFZFYm8zbS16UUtz?oc=5",
-      "published_utc": "2026-12-22 21:57 UTC",
-      "published_wib": "2026-12-23 04:57 WIB",
-      "published_ts": 1797976646
-    },
-    {
-      "title": "Bitcoin's quantum worries ease? Anthropic's research sparks 6% surge",
-      "source": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNENPdmtyS1JpZUswTG0yeVBZMWNkdWhzQ29qdzVib3hhcTY1eW11Y1BpLVljcUhlTFI1SUotN3hmVGtYSVYzOVl2RGs4RnRoSjRCZHQ4UzNUMXlEUzNrbkFHZWRLMjJvdTNpMEFaTDFpT2VYaV9pN3NoQ1E5ZGxTWHBXUlJwU09fUERxRHpxR1czakVBV1ZFLWVJYjJNd2JRVjRyYw?oc=5",
-      "published_utc": "2026-12-22 21:52 UTC",
-      "published_wib": "2026-12-23 04:52 WIB",
-      "published_ts": 1797976345
+      "title": "$Bitcoin (BTC.CC)$",
+      "source": "Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOa0VHdDEzTk1jMUpnTXdzM0ZRZHVsRGdUSU0xZWVEWmQtRms3WHpFUUlDVlJLUGR0ODBqZF9SOEYtNW5lWXpfdnJqRTlsY1RYN25heVNZNkU5RHBQNHRPODUzalpqdWFGX3d0bHBhTHlFU2dpWUpKZVJFNDNmekdSV1Q1T0l6WUJfMEM3TmZ2aGxPeVhBQ2FoSG9xUVNLcDJQMjEzaDBPUllyMEd4d3RFY3lCSkc2d2Z4RWNKSnlBT1lYcHJHUENfb1lNelFjdzBjVXFfTGotWGxNTEU5QW81UlJJeFhSbXk5bDVIa0FUWW4wRFd0cmVvVGZtN0xIVE9YMkg5c3ppd1NldVVhd1MtWklZeE5ZS0JmYWI2bkI2Mng1WDdKRm8zZWs3OEFiV05hWjlIYk1YU01kd1hpM2F2YW9UaW9xektKeGlNRUZ5QVJqZUVfNDlXSQ?oc=5",
+      "published_utc": "2026-12-23 02:43 UTC",
+      "published_wib": "2026-12-23 09:43 WIB",
+      "published_ts": 1797993787
     }
   ],
   "results": [
     {
-      "symbol": "WLD",
-      "pair": "WLD_USDT",
-      "price": 0.25541,
-      "change_24h_pct": 7.65,
-      "quote_volume_24h": 8970655.84,
-      "market_cap_usd": 979485344.0,
-      "spread_pct": 0.0862,
-      "score": 82.5,
-      "grade": "A",
-      "pillars": {
-        "trend": 23.0,
-        "momentum": 25.0,
-        "volatility": 16.0,
-        "liquidity": 18.5
-      },
-      "structure": "TREND_CONTINUATION",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 0.24322,
-        "ema50": 0.24239,
-        "rsi14": 63.1,
-        "adx14": 20.95,
-        "macd_hist": 0.00062072,
-        "atr_pct": 2.4,
-        "bb_width_pct": 12.5,
-        "bb_squeeze": false,
-        "rvol": 1.84,
-        "vol_zscore": 1.68
-      },
-      "plan": {
-        "entry_low": 0.25204,
-        "entry_high": 0.2559,
-        "entry_mid": 0.25397,
-        "stop_loss": 0.24294,
-        "tp1": 0.27382,
-        "tp2": 0.28706,
-        "tp3": 0.30361,
-        "risk_pct": 4.34,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 3,
-        "wins": 1,
-        "losses": 2,
-        "win_rate_pct": 33.3,
-        "profit_factor": 1.17,
-        "total_return_pct": 0.77,
-        "max_drawdown_pct": 9.13,
-        "avg_trade_pct": 0.52
-      },
-      "news": [
-        {
-          "title": "Worldcoin Gains 3% as Bitcoin Wavers, but Futures-Driven Rally Faces $0.28 Test",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBCUHVocW96eFhxTEZ6VnBtU1lhN0xqMlh2XzdkLW9TU3hWR2NmelNfYVNycmNpbjZubG1MaVZSRXFGOU5pSDh5TmZGRVBNOUNwcThWTGlQd0V2V1A3VlVqVHF1SFh1aWhDWUI5aDRTTVdDU21mV3c?oc=5",
-          "published_utc": "2026-12-22 15:55 UTC",
-          "published_wib": "2026-12-22 22:55 WIB",
-          "published_ts": 1797954900
-        },
-        {
-          "title": "Worldcoin Rises 3% as Bitcoin Struggles: Can WLD Sustain Its Recovery?",
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWZ0aUh0OGpUaUJLcEEtM2pYdmMtTUJiSUVrM0pPS2E0bFhObklUSzBiOHJhNWYwTEc0WENZS2FIZHZ4RDFhdUxiX2Q1a1JNZE9SMUFfVE5CYzhIR3FhaG5xZTJqVFZEWWdQaHdEMGVrVjRxNDdwTTJzbExVRmRSNEJ4OFNvckhjSnRneURnWXFzQ2xTUFUtT2o5aw?oc=5",
-          "published_utc": "2026-12-22 15:14 UTC",
-          "published_wib": "2026-12-22 22:14 WIB",
-          "published_ts": 1797952443
-        },
-        {
-          "title": "Worldcoin support comes into focus: weekly analysis",
-          "source": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVZxVExOem5leUpfd1IyNGZ3b3RPSmtTZFJwY1lyX01lV1g5MGswRDM3UDI0a2xDdWktOEoyNHdVdUpsNGJrUDZiekhSTzZyV010Y3BweVZTOWE3MGR6c3Vnd0tQSk5pM0c1UVN5NFNBUmVVLURTR1FGRFdNaloxcTlqNTUwTGZpVTVCUjhVMllJMVcxUWxIeTBYRVoxS2d4ZDJv?oc=5",
-          "published_utc": "2026-12-22 13:36 UTC",
-          "published_wib": "2026-12-22 20:36 WIB",
-          "published_ts": 1797946591
-        },
-        {
-          "title": "Worldcoin price gains nearly 7% as short positions are liquidated",
-          "source": "PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0pWTFBtQVh1M3NKVFdoLTZVMDhJOENLdzVueHN1Z1ZKYzVtSS1YWF9PcHhwQ05oNm94V2NOcUlYbWxNdkVmaWxsRG1oMEc1M1dwUUVFalhlVmoxQ2VvWmdNNjc0bDlBWkQ1SG0yc2NPbDRNSFBxR2hsalp5OU9qa2cyUnpoLW53cUhZU2dEZ05YNmxSWGc?oc=5",
-          "published_utc": "2026-12-22 12:02 UTC",
-          "published_wib": "2026-12-22 19:02 WIB",
-          "published_ts": 1797940962
-        }
-      ]
-    },
-    {
-      "symbol": "VVV",
-      "pair": "VVV_USDT",
-      "price": 30.1,
-      "change_24h_pct": 2.42,
-      "quote_volume_24h": 3151912.9,
-      "market_cap_usd": 1492947373.0,
-      "spread_pct": 0.0631,
-      "score": 82.5,
-      "grade": "A",
+      "symbol": "MINIMAXG",
+      "pair": "MINIMAXG_USDT",
+      "price": 29.94,
+      "change_24h_pct": -4.35,
+      "quote_volume_24h": 1952378.75,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.1005,
+      "score": 78.5,
+      "grade": "B+",
       "pillars": {
         "trend": 18.0,
         "momentum": 23.0,
-        "volatility": 21.5,
-        "liquidity": 20.0
-      },
-      "structure": "RANGE_BOUND",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 29.464,
-        "ema50": 29.516,
-        "rsi14": 58.2,
-        "adx14": 21.3,
-        "macd_hist": 0.14819659,
-        "atr_pct": 2.3,
-        "bb_width_pct": 6.1,
-        "bb_squeeze": false,
-        "rvol": 2.18,
-        "vol_zscore": 1.59
-      },
-      "plan": {
-        "entry_low": 29.083,
-        "entry_high": 30.155,
-        "entry_mid": 29.619,
-        "stop_loss": 28.373,
-        "tp1": 31.862,
-        "tp2": 33.357,
-        "tp3": 35.226,
-        "risk_pct": 4.21,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 4,
-        "wins": 2,
-        "losses": 2,
-        "win_rate_pct": 50.0,
-        "profit_factor": 1.83,
-        "total_return_pct": 6.48,
-        "max_drawdown_pct": 8.34,
-        "avg_trade_pct": 1.76
-      },
-      "news": [
-        {
-          "title": "Venice Token topped a selected 2026 crypto rank...",
-          "source": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTBSN0Rma3lVcFJlQVM4X1BZLV9QSW9HcXdOaGlHQUVQRjVZNjd3bG5iTE1iOENud19tM1JTbjhDSVRxUnI0dDFCS0laN3ljWjktY0wxTXB0XzJuWldfOXhQOWdMQ29QNTZLRlNFcXVoYzU3YldZZW9uMFo4VmlaRA?oc=5",
-          "published_utc": "2026-12-22 21:06 UTC",
-          "published_wib": "2026-12-23 04:06 WIB",
-          "published_ts": 1797973581
-        },
-        {
-          "title": "10 Best-Performing Crypto of 2026: Venice, Hyperliquid and NEAR Beat Bitcoin",
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTNCU0RjTUhfa25xbGUzTlBUOS1iZXNPMzNWdVJTd25ZZEtUNXlfOXJLQS1uR096UEctcHZzcW9QdDc1T2d1YkJ4MVh0Z0t6ZGtFQWpmOTJNeElWYkRqNjdzU0pOMGtzaldENXBnQVdUWHlKdTl3Z0VReUQ4Uk5zSTdLWW4xWnBUNXRZeDF6Rm1WOVJLNTk5ZWtNeVo4UHFGeEtsZA?oc=5",
-          "published_utc": "2026-12-22 20:45 UTC",
-          "published_wib": "2026-12-23 03:45 WIB",
-          "published_ts": 1797972348
-        },
-        {
-          "title": "VVV: Private AI Is Priced at 16x Sales. Too Cheap? for BINGX:VVVUSDT by IvanLabrie",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWxNXzRVakZpQzN2R2lBQmNHSEFhWlR3bDBNbzhtSnNaUFhFUmxGYzZlc2FwbmR5OGc3NzRkRUxKOHdIbXZVQTRreGRScUo4T0xpU3N5SGluVzUzYTBjTFdzWklzTnNFRTl5NFZwODRuV2ZTR2tiVk5RQzQtWG52bzAycTMtckl4LVR0X2NtVmNYWlhWSDVsTHpZdlNFNDh6?oc=5",
-          "published_utc": "2026-12-22 18:28 UTC",
-          "published_wib": "2026-12-23 01:28 WIB",
-          "published_ts": 1797964119
-        },
-        {
-          "title": "The Best and Worst Cryptos of 2026: How $100 Investments Performed",
-          "source": "Coin Edition",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeERWOHU4TUo4ZkFOeFl2eHNHVnhhUXlJY1NTcDg2U1RhNU5SOERyUnJvUDNsTnNYenhOSEpqM1JxblZPRnFFVDh2Z3Z5b1NTenRNM1dXY0tkSENqaXFUNGdHN0FVNVRsM0JJWlE2RVhOTjJPcGJrVzZzeGllMm0tSnl6WFVpaFVoMlRsSmh3WWFUVEU?oc=5",
-          "published_utc": "2026-12-22 10:51 UTC",
-          "published_wib": "2026-12-22 17:51 WIB",
-          "published_ts": 1797936670
-        }
-      ]
-    },
-    {
-      "symbol": "USELESS",
-      "pair": "USELESS_USDT",
-      "price": 0.11679,
-      "change_24h_pct": -1.87,
-      "quote_volume_24h": 1769424.37,
-      "market_cap_usd": 116470684.0,
-      "spread_pct": 0.1198,
-      "score": 77.5,
-      "grade": "B+",
-      "pillars": {
-        "trend": 20.0,
-        "momentum": 23.0,
-        "volatility": 16.0,
+        "volatility": 19.0,
         "liquidity": 18.5
       },
-      "structure": "RANGE_BOUND",
+      "structure": "BREAKOUT_EXPANSION",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 0.11262,
-        "ema50": 0.11458,
-        "rsi14": 56.8,
-        "adx14": 36.82,
-        "macd_hist": 0.00143786,
-        "atr_pct": 3.41,
-        "bb_width_pct": 13.38,
-        "bb_squeeze": false,
-        "rvol": 2.93,
-        "vol_zscore": 3.76
+        "ema20": 29.127,
+        "ema50": 29.558,
+        "rsi14": 55.8,
+        "adx14": 18.49,
+        "macd_hist": 0.14908218,
+        "atr_pct": 2.72,
+        "bb_width_pct": 6.15,
+        "bb_squeeze": true,
+        "rvol": 4.18,
+        "vol_zscore": 1.38
       },
       "plan": {
-        "entry_low": 0.1146,
-        "entry_high": 0.11702,
-        "entry_mid": 0.11581,
-        "stop_loss": 0.10863,
-        "tp1": 0.12873,
-        "tp2": 0.13735,
-        "tp3": 0.14812,
-        "risk_pct": 6.2,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 4,
-        "wins": 2,
-        "losses": 2,
-        "win_rate_pct": 50.0,
-        "profit_factor": 1.25,
-        "total_return_pct": 2.13,
-        "max_drawdown_pct": 7.34,
-        "avg_trade_pct": 0.76
-      },
-      "news": [
-        {
-          "title": "USELESS to INR: Convert Useless Coin to Indian Rupee",
-          "source": "SunCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fNmNodlVWRmVHM2g4SE0teDNNTVlqcWdvOUpUWUhabEdNRktkYTlCcDlWQzMycDNxbHU0RUlTdlpSVTM2bWNRNHYtR01ZOXhNdndBc1JTelFJRW13WVE?oc=5",
-          "published_utc": "2026-12-22 03:34 UTC",
-          "published_wib": "2026-12-22 10:34 WIB",
-          "published_ts": 1797910493
-        },
-        {
-          "title": "The macro AI jobs debate is useless to CEOs. These are the internal mismatches that actually matter",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQzJBYlhvSDBEYUdtNV81b2tYREJSb3pLUUJzRkZVOXV6czZoVk16MllDS0xEeERjMUFlbGdkUC05LUZaSEJSbW1yN0VZTmFSeTRvUVlIdmh6UF9aeFpIN3NzbGZGVzU2eDNvWTR4YmE5UllWUTdyYWpEQWhxS1ZBZlJGbm9SRnBaQjlWQ3ZRa0E1Y3hrRlhN?oc=5",
-          "published_utc": "2026-12-21 22:00 UTC",
-          "published_wib": "2026-12-22 05:00 WIB",
-          "published_ts": 1797890400
-        },
-        {
-          "title": "USELESS to USD: Convert Useless Coin to US Dollar",
-          "source": "SunCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53VlhWa0RHbW1MVUtiekxWR2NHYl8wZWtyQlh3ZzE4TVRxb3NyUS1fSlM1cDhpU0JVVDFzcjBQRWxFbDQtaFlfTEN6dUtpV2dmMVBKaGhVMHBXNTI4SEE?oc=5",
-          "published_utc": "2026-12-21 15:30 UTC",
-          "published_wib": "2026-12-21 22:30 WIB",
-          "published_ts": 1797867043
-        },
-        {
-          "title": "Letters Dec. 21: Bloated health management; useless statistics",
-          "source": "Times Colonist",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZWlNQ1Y2QTJ6SlVZTDdZRkppUTFxX19hUGJrX1FtZW5GWHBCbmxvV3g1cnNZM0tYa2RfRlpIbUZwb1JCQkJmNFVQNlNpQ1dtVUo2RU4zcVR2VHR6WFN3Z1pOZVB2QkVQazRlMTY2eGtxT3hOUzZmMWhRbTk0SmVieDhxaUkzaDhnTUhiRS1aQThTZEhyTjBiNVhuYWd0ZVctSml4WTVCUDh2UQ?oc=5",
-          "published_utc": "2026-12-21 12:15 UTC",
-          "published_wib": "2026-12-21 19:15 WIB",
-          "published_ts": 1797855300
-        }
-      ]
-    },
-    {
-      "symbol": "INJ",
-      "pair": "INJ_USDT",
-      "price": 5.133,
-      "change_24h_pct": 4.45,
-      "quote_volume_24h": 4281635.69,
-      "market_cap_usd": 513987513.0,
-      "spread_pct": 0.0389,
-      "score": 76.0,
-      "grade": "B+",
-      "pillars": {
-        "trend": 21.0,
-        "momentum": 23.0,
-        "volatility": 12.0,
-        "liquidity": 20.0
-      },
-      "structure": "RANGE_BOUND",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 4.9406,
-        "ema50": 4.9387,
-        "rsi14": 65.6,
-        "adx14": 15.93,
-        "macd_hist": 0.02968198,
-        "atr_pct": 1.71,
-        "bb_width_pct": 8.32,
-        "bb_squeeze": false,
-        "rvol": 1.92,
-        "vol_zscore": 2.96
-      },
-      "plan": {
-        "entry_low": 5.0847,
-        "entry_high": 5.14,
-        "entry_mid": 5.1123,
-        "stop_loss": 4.9543,
-        "tp1": 5.3968,
-        "tp2": 5.5865,
-        "tp3": 5.8236,
-        "risk_pct": 3.09,
+        "entry_low": 28.679,
+        "entry_high": 30.0,
+        "entry_mid": 29.34,
+        "stop_loss": 27.873,
+        "tp1": 31.979,
+        "tp2": 33.739,
+        "tp3": 35.939,
+        "risk_pct": 5.0,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
@@ -522,138 +264,52 @@
         "wins": 1,
         "losses": 2,
         "win_rate_pct": 33.3,
-        "profit_factor": 1.1,
-        "total_return_pct": 0.28,
-        "max_drawdown_pct": 2.56,
-        "avg_trade_pct": 0.16
-      },
-      "news": [
-        {
-          "title": "AMD's TLX Enhances Performance on Instinct MI350 GPUs",
-          "source": "Blockchain News",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIckQxVE10ZG1lZ1FXY3J4TGJEMUpCU2FjX2ZxM3FIMFJUX0FsamlRd3Zkd1p6eWhYeTFvY3JETVV2N1RtVmlxbE1FRndnM09JYlFqWklzRWVCYmVUNXU5ZFdJWVl3VDFJYnp1NEgtcHI?oc=5",
-          "published_utc": "2026-12-22 18:24 UTC",
-          "published_wib": "2026-12-23 01:24 WIB",
-          "published_ts": 1797963840
-        },
-        {
-          "title": "Neuberger Securitize High Income Tokenized Fund Launches on Injective (INJ)",
-          "source": "Blockchain News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamFCWXZOSVZvVUpLYXljc2txdzBVcWpLVkJzdUlyWkxCUjB2OTVya2UzeEtJQzB4dERKLTRKSV9TaXVxR3lCdTM3UWo5b3BvM2lnOFFTYjNFWEluSGdfT05YZ09UNm5QVWgwSDJtRGtoTUFiVF9UWEFuUjhtclFpcERn?oc=5",
-          "published_utc": "2026-12-22 18:21 UTC",
-          "published_wib": "2026-12-23 01:21 WIB",
-          "published_ts": 1797963660
-        },
-        {
-          "title": "Injective: An All-in-One Blockchain for Finance",
-          "source": "Tiger Research Reports",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3EwcHQtZlJKdkJwSXlVYkd1VWxOcEJjQWFTS0puWHFXQ2QweDUxUEk4dXJ1QUlyZkxId3NXREpmeGUzbnpGT3NRQmRySS0tRk5ITGZJS05naXdfamxoaUROODBqQXVJM2hmN2lNZFctczFPQUxGVGZ2eFFjeVhLaA?oc=5",
-          "published_utc": "2026-12-22 13:02 UTC",
-          "published_wib": "2026-12-22 20:02 WIB",
-          "published_ts": 1797944575
-        },
-        {
-          "title": "Injective says it is bringing post-quantum cryptography to onchain assets",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPemdJVzBoUjZhNGZDTVdlSU5tS0x4aXR4RE9pWWJLRGFzZ21DZkNGZm80dlBHM3RUeFNNMHY2NVZad3RFN0dyc25yLTZIcV9xYXM3SUttem9yUVFxNkJ3NjU4V29rRlYxcjRsd3dnY29sV3Y0alNUUlJnQ0lCTEhsc2Q2Rnk?oc=5",
-          "published_utc": "2026-12-22 05:12 UTC",
-          "published_wib": "2026-12-22 12:12 WIB",
-          "published_ts": 1797916325
-        }
-      ]
-    },
-    {
-      "symbol": "METAG",
-      "pair": "METAG_USDT",
-      "price": 732.75,
-      "change_24h_pct": 1.34,
-      "quote_volume_24h": 1606131.9,
-      "market_cap_usd": 0.0,
-      "spread_pct": 0.0177,
-      "score": 75.5,
-      "grade": "B+",
-      "pillars": {
-        "trend": 25.0,
-        "momentum": 20.0,
-        "volatility": 12.0,
-        "liquidity": 18.5
-      },
-      "structure": "EMA_PULLBACK",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 729.824,
-        "ema50": 725.869,
-        "rsi14": 60.7,
-        "adx14": 33.0,
-        "macd_hist": 0.39362474,
-        "atr_pct": 0.46,
-        "bb_width_pct": 1.96,
-        "bb_squeeze": false,
-        "rvol": 1.56,
-        "vol_zscore": 2.06
-      },
-      "plan": {
-        "entry_low": 727.954,
-        "entry_high": 733.022,
-        "entry_mid": 730.488,
-        "stop_loss": 712.226,
-        "tp1": 763.36,
-        "tp2": 785.274,
-        "tp3": 812.667,
-        "risk_pct": 2.5,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 2,
-        "wins": 2,
-        "losses": 0,
-        "win_rate_pct": 100.0,
-        "profit_factor": 9.99,
-        "total_return_pct": 3.77,
-        "max_drawdown_pct": 0.0,
-        "avg_trade_pct": 1.88
+        "profit_factor": 1.38,
+        "total_return_pct": 2.08,
+        "max_drawdown_pct": 3.58,
+        "avg_trade_pct": 0.87
       },
       "news": []
     },
     {
-      "symbol": "ONDO",
-      "pair": "ONDO_USDT",
-      "price": 0.1595,
-      "change_24h_pct": 4.21,
-      "quote_volume_24h": 10071768.44,
-      "market_cap_usd": 780704508.0,
-      "spread_pct": 0.0188,
-      "score": 75.0,
+      "symbol": "BTC",
+      "pair": "BTC_USDT",
+      "price": 47123.6,
+      "change_24h_pct": 5.27,
+      "quote_volume_24h": 1033315873.54,
+      "market_cap_usd": 947486500333.0,
+      "spread_pct": 0.0002,
+      "score": 77.5,
       "grade": "B+",
       "pillars": {
-        "trend": 12.5,
-        "momentum": 23.0,
-        "volatility": 17.5,
-        "liquidity": 22.0
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 16.5
       },
-      "structure": "BREAKOUT_EXPANSION",
-      "tf4h_aligned": false,
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
       "metrics": {
-        "ema20": 0.15523,
-        "ema50": 0.16568,
-        "rsi14": 53.8,
-        "adx14": 40.24,
-        "macd_hist": 0.0018034,
-        "atr_pct": 3.24,
-        "bb_width_pct": 7.71,
+        "ema20": 46675.36,
+        "ema50": 46154.8,
+        "rsi14": 57.0,
+        "adx14": 29.89,
+        "macd_hist": 41.40777192,
+        "atr_pct": 1.29,
+        "bb_width_pct": 10.05,
         "bb_squeeze": false,
-        "rvol": 1.93,
-        "vol_zscore": 3.39
+        "rvol": 0.54,
+        "vol_zscore": -1.03
       },
       "plan": {
-        "entry_low": 0.15239,
-        "entry_high": 0.15982,
-        "entry_mid": 0.1561,
-        "stop_loss": 0.14681,
-        "tp1": 0.17284,
-        "tp2": 0.18399,
-        "tp3": 0.19793,
-        "risk_pct": 5.95,
+        "entry_low": 46340.09,
+        "entry_high": 47172.37,
+        "entry_mid": 46756.23,
+        "stop_loss": 45587.32,
+        "tp1": 48860.27,
+        "tp2": 50262.96,
+        "tp3": 52016.32,
+        "risk_pct": 2.5,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
@@ -661,184 +317,364 @@
         "wins": 1,
         "losses": 2,
         "win_rate_pct": 33.3,
-        "profit_factor": 1.07,
-        "total_return_pct": 0.13,
-        "max_drawdown_pct": 2.24,
-        "avg_trade_pct": 0.1
+        "profit_factor": 1.42,
+        "total_return_pct": 1.22,
+        "max_drawdown_pct": 2.25,
+        "avg_trade_pct": 0.45
       },
       "news": [
         {
-          "title": "ONDO Price Crash Continues: January Token Unlock Adds to Uncertainty Along With Succession Dispute",
-          "source": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DM3lrcFExMHpsLTMtUE8yX19DODA0a1UxV2hHSVNhenlTZDY3eXh3LU1fTG4zeFZadXp1UFZGZGc1TkFkZHhWcGk3N2toZFExTTVBU1JSSXd6VUU?oc=5",
-          "published_utc": "2026-12-22 21:13 UTC",
-          "published_wib": "2026-12-23 04:13 WIB",
-          "published_ts": 1797974023
+          "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+          "source": "CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
+          "published_utc": "2026-12-23 05:21 UTC",
+          "published_wib": "2026-12-23 12:21 WIB",
+          "published_ts": 1798003299
         },
         {
-          "title": "The $1.1 Billion Token Inheritance Battle: Delaware Court Backs 77-Year-Old Mother as Her Own Ondo CEO",
-          "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzSHAxczQwWnpHaU5VaUJSZ0FMMW50Y1dfQi1fN0NMQ09NdjRFbGFJM3l1V1daMjVsV19VSEI1WHFSci03cmhzY1ZhUUdZQU01WEJmcVlSVXk5LXI0RHdFQ2t5TWVYMkFscjVzajEwR3dQbE1EZGc?oc=5",
-          "published_utc": "2026-12-22 18:05 UTC",
-          "published_wib": "2026-12-23 01:05 WIB",
-          "published_ts": 1797962700
+          "title": "BTC price range on Dec 23, 2026 at 12am EST Crypto Prediction Market",
+          "source": "Robinhood",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVjRzRUpLYi1GbUhfcFZpaVF4M0RKQW9ETHFLT1NjdURQdkM5WTY4bjQzQy1aUVdYNmxIVERrenRLbkdDdV9JMFpoY0RpN080OE1wRjlyUER4Tks1Mkg4N3dFQVBKdlFLVk8xWGtqWjJnYnZ1MFlMUVZfc1lSVmE4UGhySDctR0FFS2F6aUN5Q2ZOWFZYV29abDY5cnluakJNaGJ1ckg2S1lKZEd1MFBYeEZYUW9Oa2s?oc=5",
+          "published_utc": "2026-12-23 04:04 UTC",
+          "published_wib": "2026-12-23 11:04 WIB",
+          "published_ts": 1797998669
         },
         {
-          "title": "Ondo\u2019s CEO battle isn\u2019t over as founder\u2019s mother plans a search",
-          "source": "Cryptopolitan",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PZVNPYnprM1VVV2tMYTNKaHc1c0pOc1U1RGZZSkJSUW1DTGJpTlA4WThnWmM4TkhKYXBkLUNGNXBIX3ZzbzZ1OTFrbUlER3NrNDdOQTNscHVKb0JlbGl2Z2drMExONkRKcW5zWkpUQ1RGZmtaajhtajZvZGRYR2s?oc=5",
-          "published_utc": "2026-12-22 16:30 UTC",
-          "published_wib": "2026-12-22 23:30 WIB",
-          "published_ts": 1797957021
+          "title": "Claude\u2019s Crypto Notes Send Bitcoin Past $48,000",
+          "source": "www.trendingtopics.eu",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EWnBiY01KcWN1eC1Hb196VGpRd3F5UnJaaWpoNVV2VGVlVklxakF5U0dfVmJrZm0wNjlvRnBDSVFaemxyT0NBay14YnNBaVBtZW01Z2J6UGV6ZVlabG5lTVFqUUNIM2xsN0g3S3Z5SVkzOEFuUXBLWEE2dVE?oc=5",
+          "published_utc": "2026-12-23 02:54 UTC",
+          "published_wib": "2026-12-23 09:54 WIB",
+          "published_ts": 1797994466
         },
         {
-          "title": "Ondo (ONDO) Is Now Just $193,000 Ahead of Securitize at $4.19 Billion",
-          "source": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuaS0xMzQwcFhyRzd1c3Rsb081Q1ZXZERUbnVnR2JuSTNOcWw4bFVtYkttRjROMWNyMC1mZGZVQmdQaU1zcXQ5SEdudm84TkRLbk5uWExINFZyWDMw?oc=5",
-          "published_utc": "2026-12-22 16:27 UTC",
-          "published_wib": "2026-12-22 23:27 WIB",
-          "published_ts": 1797956847
+          "title": "Bitcoin Price Jumps 10% After $600 Million Crypto Liquidation Wave",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdzh6TUxNQURDaEd1VW1KbUVYSGJDOUFDczZ2YVhnN1ZEa01vM25pUWJFQjc2Qjd6eWxHZEdtZ0hPM0xLUjFGT1cxeVVLTFpxWXducVJXSjBoZWhKNXZSalhZOGNXNGgyd3k4OTRNZGh0eTFwbG5WQUFqR3BtQjVCSDNpeXJTWGxpOHdhSDhvTVRWRERYM0E?oc=5",
+          "published_utc": "2026-12-22 23:55 UTC",
+          "published_wib": "2026-12-23 06:55 WIB",
+          "published_ts": 1797983703
         }
       ]
     },
     {
-      "symbol": "TAO",
-      "pair": "TAO_USDT",
-      "price": 170.8,
-      "change_24h_pct": 2.0,
-      "quote_volume_24h": 2803717.14,
-      "market_cap_usd": 2008966506.0,
-      "spread_pct": 0.0293,
-      "score": 75.0,
+      "symbol": "ETH",
+      "pair": "ETH_USDT",
+      "price": 1521.95,
+      "change_24h_pct": 4.32,
+      "quote_volume_24h": 319832862.12,
+      "market_cap_usd": 186016529575.0,
+      "spread_pct": 0.0007,
+      "score": 77.5,
       "grade": "B+",
       "pillars": {
-        "trend": 20.0,
-        "momentum": 23.0,
-        "volatility": 12.0,
-        "liquidity": 20.0
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 16.5
       },
-      "structure": "RANGE_BOUND",
+      "structure": "EMA_PULLBACK",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 166.408,
-        "ema50": 167.263,
-        "rsi14": 63.2,
-        "adx14": 28.65,
-        "macd_hist": 0.90359118,
-        "atr_pct": 1.39,
-        "bb_width_pct": 6.32,
+        "ema20": 1510.62,
+        "ema50": 1503.54,
+        "rsi14": 55.6,
+        "adx14": 25.29,
+        "macd_hist": 1.88080391,
+        "atr_pct": 1.27,
+        "bb_width_pct": 8.71,
         "bb_squeeze": false,
-        "rvol": 3.63,
-        "vol_zscore": 4.1
+        "rvol": 0.69,
+        "vol_zscore": -0.59
       },
       "plan": {
-        "entry_low": 165.104,
-        "entry_high": 170.99,
-        "entry_mid": 168.047,
-        "stop_loss": 163.78,
-        "tp1": 175.728,
-        "tp2": 180.848,
-        "tp3": 187.249,
-        "risk_pct": 2.54,
+        "entry_low": 1500.03,
+        "entry_high": 1523.49,
+        "entry_mid": 1511.76,
+        "stop_loss": 1473.97,
+        "tp1": 1579.78,
+        "tp2": 1625.13,
+        "tp3": 1681.81,
+        "risk_pct": 2.5,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
-        "trades": 2,
-        "wins": 1,
-        "losses": 1,
+        "trades": 4,
+        "wins": 2,
+        "losses": 2,
         "win_rate_pct": 50.0,
-        "profit_factor": 1.88,
-        "total_return_pct": 2.41,
-        "max_drawdown_pct": 2.93,
-        "avg_trade_pct": 1.28
+        "profit_factor": 1.1,
+        "total_return_pct": 0.31,
+        "max_drawdown_pct": 2.62,
+        "avg_trade_pct": 0.13
       },
       "news": [
         {
-          "title": "Bittensor Dropped -9.29% in Last Month and is Predicted to Drop to $125.83 By Dec 27, 2026",
-          "source": "CoinCodex",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZMEpLanNxcFI2d05TdU84X1NXYjBFczlfRDlhSjRnZ0wyWDFUcWpldlRRU0ZJVG5XUzN1RVQxekpLTkFfSDdZMUczZ0h0QUo1T0MxUUxnNG8yQ1U4RFcxNk9BdW9uOHdDSTNLZUE0TkUxRXFPaVVlcF9EdEFLNW8?oc=5",
-          "published_utc": "2026-12-22 22:05 UTC",
-          "published_wib": "2026-12-23 05:05 WIB",
-          "published_ts": 1797977100
+          "title": "ETH price range on Dec 23, 2026 at 1am EST Crypto Prediction Market",
+          "source": "Robinhood",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY3JBY21TWHlxaUgxUlIzU3BwYlVZaDNoSXI0OHUtemIxemhDZTAtcXJiNk13b2JmN0pQUnpuVzdkOFJNMmo1QnN3a0NFaFh0TmFiSTE3ZEZxOGlGWWNvaWdYTGNQM09meW5EbnR5VklrUWhTZkVpU2Izc2d4aTE0VmhUNDRpQVozM0NKRVpyQmJTVllHZzlJcUZES3JqcEFOV1p6NE9HRzFxOTVNTFVrOUNsX2M3dw?oc=5",
+          "published_utc": "2026-12-23 05:02 UTC",
+          "published_wib": "2026-12-23 12:02 WIB",
+          "published_ts": 1798002167
         },
         {
-          "title": "TAO Gains 13.4% in 7 Days, Bittensor Upgrades Quantum Security",
-          "source": "The Crypto Times",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDA3UmJ2aERQVjE2VDVGc2xjcS1HcV9ydjQxUWtndi1uaUlQazBqcmZkRlctZ2V6X0x6WkM5anlDN2Fpa0pFMjdNQjJycDdnOFFyczliSUxCb0JUYS1FVi01NFZjSnYwU0hkbE00ZWdobkFaMFJPSWNrdGFsUEk1Qi12cVZsaTUzN1hkMFEyY2c5T1ozcXFqcF9UbFpqMHVo?oc=5",
-          "published_utc": "2026-12-22 07:42 UTC",
-          "published_wib": "2026-12-22 14:42 WIB",
-          "published_ts": 1797925333
+          "title": "ETH price at 11 PM EST on Dec 22, 2026",
+          "source": "Robinhood",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR1ByNV9pczNXemNod0dnLUxmLUhJQTlEY3dxOUExZUFNMFJ0V3ZaazB1eC1vVk94cXBMc2p3QzctMk1CdGNzTGhiTV9BNHJzQzE5dEVVRlpXYU9HRDlSRVhvR2txQ052UE1Oa2lqRjdNVURUZE44THF1VTBUN2pHOVowSUFzT0oyTDJFVlVzNVZKajZQblRJZVBNMzhtVjNyOTc3TnBPNEpJNVo5VkcwVQ?oc=5",
+          "published_utc": "2026-12-23 03:05 UTC",
+          "published_wib": "2026-12-23 10:05 WIB",
+          "published_ts": 1797995149
         },
         {
-          "title": "1 TRX to WTAO - Tron to Wrapped TAO Live Exchange Rate",
-          "source": "Bleap",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92YW1fSnVJWDQ3bm50Smt1UEliRUlSOHl4NkFKcUtJOEdBT1NocWJFN2pnOG1RdUJPZ0NDalQyempHRzdWTzhVUVlUT1VYd0NlbVBKZF81bjhiTFU?oc=5",
-          "published_utc": "2026-12-22 01:32 UTC",
-          "published_wib": "2026-12-22 08:32 WIB",
-          "published_ts": 1797903156
+          "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects \u2018Brand New\u2019 Bull Market in 2027: Scaramucci Sa",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
+          "published_utc": "2026-12-23 02:03 UTC",
+          "published_wib": "2026-12-23 09:03 WIB",
+          "published_ts": 1797991419
         },
         {
-          "title": "TAO Price Is Up 10% This Week As Bittensor Activates Quantum-Resistant Blockchain Upgrade",
-          "source": "CoinCodex",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZHFJeU1rck11VzFqbnFDbVViY3dPRklVejdHR1UzLXAyUU9MS2V5bENkNm9GeC02QWw5Y1g4S0Qxbmc0NzE4UmpsUzVpaGhoVk42QU1CWi1KR1ZqRF9sUGtrNDZ2NXNsTkVwMTZ4emNfT2k2aTludHBOZEt5UzNVMFItOElLSFc2QWFwTVY2OGRTcnJ6WmRnc1NqV2J6WFJNcFpHU25NVno2OG53Vm5rMHRuZmxGTWRtOVFaU01XWGdBOUU?oc=5",
-          "published_utc": "2026-12-21 13:37 UTC",
-          "published_wib": "2026-12-21 20:37 WIB",
-          "published_ts": 1797860220
+          "title": "Crypto Market Live: Bitcoin Hits $49,000 as Zcash, Ethereum and Solana Rally",
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWFzajFNdlVITFZiYXlmT0JZRDgxWUsxcUNSU0ZfY2Z3ZUdPV09pZ0R2RjRTTEVQZXZqeHYwMldJRUREWXVKc2JBLXVOdW1ia190b19zdDA0U3UyNFJ1Um1oQ0tzc2VfQ2tVWUF3WHhyUzJjUnV0b1poYkVRNmlGc09kUG9Rb3U2YjAzeHFxZlVBR2Vhb2IwMWxaODdtZTktaDMydnF5UlhEVS1DZUdMRw?oc=5",
+          "published_utc": "2026-12-22 23:59 UTC",
+          "published_wib": "2026-12-23 06:59 WIB",
+          "published_ts": 1797983991
+        }
+      ]
+    },
+    {
+      "symbol": "POWER",
+      "pair": "POWER_USDT",
+      "price": 0.1539,
+      "change_24h_pct": 2.99,
+      "quote_volume_24h": 2248556.06,
+      "market_cap_usd": 0.0,
+      "spread_pct": 0.0584,
+      "score": 77.5,
+      "grade": "B+",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 16.0,
+        "volatility": 25.0,
+        "liquidity": 11.5
+      },
+      "structure": "SQUEEZE_CONSOLIDATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.151,
+        "ema50": 0.144,
+        "rsi14": 56.0,
+        "adx14": 34.03,
+        "macd_hist": -0.00049448,
+        "atr_pct": 4.55,
+        "bb_width_pct": 11.8,
+        "bb_squeeze": true,
+        "rvol": 0.33,
+        "vol_zscore": -0.56
+      },
+      "plan": {
+        "entry_low": 0.14715,
+        "entry_high": 0.15421,
+        "entry_mid": 0.15068,
+        "stop_loss": 0.13808,
+        "tp1": 0.17336,
+        "tp2": 0.18848,
+        "tp3": 0.20738,
+        "risk_pct": 8.36,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "win_rate_pct": 66.7,
+        "profit_factor": 2.05,
+        "total_return_pct": 7.17,
+        "max_drawdown_pct": 8.06,
+        "avg_trade_pct": 2.83
+      },
+      "news": [
+        {
+          "title": "Ion Exchange Secures \u20b9199.20 Crore Adani Power Order For 7 Projects",
+          "source": "Sahi",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGllWlZtQnBna29QdzAycUVrdm1uZ3FSZDR1a3VNSXFsUEtLZXM3MWRLSVN3WTd5QkFnS2c1dXhiQmYzNXR2ZGl4ckpOaWVDV3hWVnNQNm9jbkhoV2NhV1I2MDhUbkl0bEhreUt0UzlqeTRQZEw0SF9FaXZiM2MtelpoV2pEb2lmM0hBcUpzVV9Fb0xxb3lB?oc=5",
+          "published_utc": "2026-12-23 01:30 UTC",
+          "published_wib": "2026-12-23 08:30 WIB",
+          "published_ts": 1797989419
+        },
+        {
+          "title": "Monolithic Power Systems Tokenized Stock (Backpack Securities): Funding, Investors, Team and Key Events",
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ2p2OGNZVXRxNlNpUXUycDgwMjQteHpaYXl3VGF2NGZKTUpoM3VqdmxqQmJRVHJUZ0s1Y25QdTRfajlZOW96V0xLVlJZcUIta3hLRTNLMHZzVWRmV012b0RSNEJwekE1b0poOV8waUpSS3JXYjVBS3FGeTE3X2NZSENEM2FSU3pfblM3aDNjVmk0dw?oc=5",
+          "published_utc": "2026-12-23 00:03 UTC",
+          "published_wib": "2026-12-23 07:03 WIB",
+          "published_ts": 1797984187
+        },
+        {
+          "title": "Ion Exchange India bags \u20b9199 crore order from Adani Power",
+          "source": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVl5VlJfaGpkeUlFQ1RZMV9uY09SVGJfY3Jsb1FGM1NyaG9LN3BhU3ZxWERXNUM3dmNxSUZnTy1yakJqaWQ5SVBjdFlzTEg0UEhXanQ0V016YldiQ1paX0hTWVVORDFDa3V0UFdzbHhHM1dKLUlXQktvVUNtLXdhUGJ2Q1A3YlhOZDE2OTltblZZVFBqMks1TmxzV3BOOG9xVXZtRHpjbFdtWDZuVEEzZGNSMDcwQdIBuwFBVV95cUxNYklURUpFRDFaTThYb3lucFdhU2VOelB6dHliaFVYTm5KQXB1eUFaVDlJSXgxV281dTd6OVdDR3BYY2RVZ0UxNmlaRVhocThzQU5iaW5DTk1HMXpzd3g5c1ExcW82ZG1YMy1nWU1XYnR1Sm1Pd3FDMExzQjUyR1N0NzJvSkNmczVzV1NlSTVPamxNRWZLR3c2RTJtNFZNREktQjdXRnQzY1dlM29CSnlsaGhMeWcyenFXV1NB?oc=5",
+          "published_utc": "2026-12-22 17:55 UTC",
+          "published_wib": "2026-12-23 00:55 WIB",
+          "published_ts": 1797962125
+        },
+        {
+          "title": "Cedi drove 89% of January power tariff rise, PURC's Obutey says",
+          "source": "3News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGFZWWF3eUVyX3czOGFKdXdCTF8ySm5ub0xta29DbXJxaDhCU1hGY0M1YWl6aGlNVTVqakJNSy02ZWtiOG9TbEItS1BZZFFzQ1A3QnVES0lqWmNzdlRaNDhUekFzNXVnVnZtaERGMl9UaDhsUG5OZVVWQWFLZUpUX0JQSQ?oc=5",
+          "published_utc": "2026-12-22 17:27 UTC",
+          "published_wib": "2026-12-23 00:27 WIB",
+          "published_ts": 1797960443
+        }
+      ]
+    },
+    {
+      "symbol": "SKYAI",
+      "pair": "SKYAI_USDT",
+      "price": 0.12015,
+      "change_24h_pct": 49.53,
+      "quote_volume_24h": 25569692.52,
+      "market_cap_usd": 118223580.0,
+      "spread_pct": 0.0502,
+      "score": 77.0,
+      "grade": "B+",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 16.0,
+        "volatility": 21.0,
+        "liquidity": 15.0
+      },
+      "structure": "SQUEEZE_CONSOLIDATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.11736,
+        "ema50": 0.10264,
+        "rsi14": 55.9,
+        "adx14": 28.83,
+        "macd_hist": -0.00079886,
+        "atr_pct": 8.91,
+        "bb_width_pct": 37.38,
+        "bb_squeeze": true,
+        "rvol": 0.89,
+        "vol_zscore": -0.23
+      },
+      "plan": {
+        "entry_low": 0.11147,
+        "entry_high": 0.12039,
+        "entry_mid": 0.11593,
+        "stop_loss": 0.10202,
+        "tp1": 0.14097,
+        "tp2": 0.15766,
+        "tp3": 0.17853,
+        "risk_pct": 12.0,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 2,
+        "losses": 1,
+        "win_rate_pct": 66.7,
+        "profit_factor": 2.91,
+        "total_return_pct": 21.09,
+        "max_drawdown_pct": 12.2,
+        "avg_trade_pct": 7.76
+      },
+      "news": [
+        {
+          "title": "Leverage and Risk Limits in Futures Trading",
+          "source": "MEXC",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FaDBMYzFDSExkS2V0czhzRGo4MllVcThWZDQ0bnJzUVhLdUp0dEhlcjZDSmRKQ1Qzd3ZDZlFxSUhIXzM1V3pRR214WmZWWnlGTG4zbElIb3ljZVhwYzJNOFlvTmZfZEoxdDhVN2l3?oc=5",
+          "published_utc": "2026-12-23 05:48 UTC",
+          "published_wib": "2026-12-23 12:48 WIB",
+          "published_ts": 1798004908
+        },
+        {
+          "title": "Folio Price Today: Live FOLIO to USD Price Chart & Market Data",
+          "source": "MEXC",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmNTVwRHV2ZFNCdkJTbDVUM081UjUtZEZpYVVUNDlHU3pBUjQ3bzlfQmlHVHNLcm15VU9BSE9MN3YxWlo4SHVV?oc=5",
+          "published_utc": "2026-12-23 03:10 UTC",
+          "published_wib": "2026-12-23 10:10 WIB",
+          "published_ts": 1797995442
+        },
+        {
+          "title": "IREN xStock Price Today: Live IRENX to USD Price Chart & Market Data",
+          "source": "MEXC",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02d1Q5aTc4MUg2OFZyTlZxeW5rVnpSR2RWTnplNnFJa202TkdzWkpRLW95LVl2YjgyZ2FPOUZMRE45U0RteWpBVXVpS21MOWc?oc=5",
+          "published_utc": "2026-12-23 03:10 UTC",
+          "published_wib": "2026-12-23 10:10 WIB",
+          "published_ts": 1797995442
+        },
+        {
+          "title": "OWN Price Today: Live OWN to USD Price Chart & Market Data",
+          "source": "MEXC",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GN2RweVFjQ2pzcDk4QUdrNWdEdmN3MEtZdGVQaU1WZmRBTVFHRGpDQldVNU1vdjlNM2FGZXR5NmlEQTFf?oc=5",
+          "published_utc": "2026-12-23 03:09 UTC",
+          "published_wib": "2026-12-23 10:09 WIB",
+          "published_ts": 1797995359
         }
       ]
     },
     {
       "symbol": "ALGO",
       "pair": "ALGO_USDT",
-      "price": 0.10937,
-      "change_24h_pct": 11.03,
-      "quote_volume_24h": 2074920.76,
-      "market_cap_usd": 994013870.0,
-      "spread_pct": 0.0274,
-      "score": 74.0,
+      "price": 0.1092,
+      "change_24h_pct": 14.95,
+      "quote_volume_24h": 2308700.56,
+      "market_cap_usd": 992992056.0,
+      "spread_pct": 0.0457,
+      "score": 75.0,
       "grade": "B+",
       "pillars": {
         "trend": 25.0,
-        "momentum": 13.0,
-        "volatility": 16.0,
-        "liquidity": 20.0
+        "momentum": 17.0,
+        "volatility": 21.5,
+        "liquidity": 11.5
       },
-      "structure": "BREAKOUT_EXPANSION",
+      "structure": "TREND_CONTINUATION",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 0.10362,
-        "ema50": 0.1027,
-        "rsi14": 75.1,
-        "adx14": 37.75,
-        "macd_hist": 0.00088803,
-        "atr_pct": 2.3,
-        "bb_width_pct": 15.71,
+        "ema20": 0.10642,
+        "ema50": 0.10428,
+        "rsi14": 68.8,
+        "adx14": 40.22,
+        "macd_hist": 0.00016479,
+        "atr_pct": 2.18,
+        "bb_width_pct": 10.76,
         "bb_squeeze": false,
-        "rvol": 2.65,
-        "vol_zscore": 2.8
+        "rvol": 0.38,
+        "vol_zscore": -1.03
       },
       "plan": {
-        "entry_low": 0.10799,
-        "entry_high": 0.10957,
-        "entry_mid": 0.10878,
-        "stop_loss": 0.10425,
-        "tp1": 0.11693,
-        "tp2": 0.12237,
-        "tp3": 0.12917,
-        "risk_pct": 4.16,
+        "entry_low": 0.10511,
+        "entry_high": 0.10939,
+        "entry_mid": 0.10725,
+        "stop_loss": 0.10297,
+        "tp1": 0.11495,
+        "tp2": 0.12009,
+        "tp3": 0.12651,
+        "risk_pct": 3.99,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
-        "trades": 4,
-        "wins": 3,
-        "losses": 1,
-        "win_rate_pct": 75.0,
-        "profit_factor": 4.12,
-        "total_return_pct": 12.77,
-        "max_drawdown_pct": 4.03,
-        "avg_trade_pct": 3.15
+        "trades": 5,
+        "wins": 2,
+        "losses": 3,
+        "win_rate_pct": 40.0,
+        "profit_factor": 0.84,
+        "total_return_pct": -2.14,
+        "max_drawdown_pct": 6.89,
+        "avg_trade_pct": -0.34
       },
       "news": [
+        {
+          "title": "ALGO rallies almost 11% amid robust momentum and break above technical resistance",
+          "source": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPN0Y1Wnl6RFotVHFEdVNrclhUSS1SQjcwMVlRa2Q2Um5MYmZpVHg0LUJsdmRrSURyQmEyeHg0ZlZBMXFjQ1FVNjI2NlRnNFRqTzhfMEZEVGF6VUQySE5CRjRTUnZkRi0tREpDQmlIZXFQV1lrVTdwb2RVTlByMktjU0hIMUs0U2JQY0R6VVNvM3d6ZE5NZXVMZnUzVERQNTQ?oc=5",
+          "published_utc": "2026-12-22 22:58 UTC",
+          "published_wib": "2026-12-23 05:58 WIB",
+          "published_ts": 1797980314
+        },
         {
           "title": "Bitway Falls 33.77% to Lead Declines Among Major Crypto Assets",
           "source": "www.tokenpost.com",
@@ -862,400 +698,478 @@
           "published_utc": "2026-12-22 18:25 UTC",
           "published_wib": "2026-12-23 01:25 WIB",
           "published_ts": 1797963928
-        },
-        {
-          "title": "Key Questions to Assess Custodian Readiness for Quantum Risk",
-          "source": "Blockchain News",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0UEVHZXRSTmZBcHJlM1N4MGJyeVh2aVpUOUc1ZEZqVzV6N0twZjVYMG1oejBRbTZsRDdmbnU4OWRtNzFNd0c4bGdqb0V1UVRJTzlOcWMyR3FvYk1FUnBaR1FmMUNHWlJEREd2Yy1B?oc=5",
-          "published_utc": "2026-12-22 18:20 UTC",
-          "published_wib": "2026-12-23 01:20 WIB",
-          "published_ts": 1797963600
         }
       ]
     },
     {
-      "symbol": "AAVE",
-      "pair": "AAVE_USDT",
-      "price": 94.15,
-      "change_24h_pct": 2.79,
-      "quote_volume_24h": 7031968.86,
-      "market_cap_usd": 1452692034.0,
-      "spread_pct": 0.0531,
-      "score": 73.5,
+      "symbol": "VVV",
+      "pair": "VVV_USDT",
+      "price": 29.479,
+      "change_24h_pct": 0.55,
+      "quote_volume_24h": 3041322.79,
+      "market_cap_usd": 1467367147.0,
+      "spread_pct": 0.0509,
+      "score": 74.0,
       "grade": "B+",
       "pillars": {
-        "trend": 20.0,
+        "trend": 18.0,
         "momentum": 23.0,
-        "volatility": 12.0,
-        "liquidity": 18.5
+        "volatility": 21.5,
+        "liquidity": 11.5
       },
       "structure": "RANGE_BOUND",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 91.733,
-        "ema50": 92.347,
-        "rsi14": 64.4,
-        "adx14": 26.61,
-        "macd_hist": 0.41038536,
-        "atr_pct": 1.3,
-        "bb_width_pct": 5.81,
+        "ema20": 29.354,
+        "ema50": 29.447,
+        "rsi14": 51.3,
+        "adx14": 18.34,
+        "macd_hist": 0.02480779,
+        "atr_pct": 2.22,
+        "bb_width_pct": 6.12,
         "bb_squeeze": false,
-        "rvol": 1.39,
-        "vol_zscore": 1.95
+        "rvol": 0.5,
+        "vol_zscore": -0.74
       },
       "plan": {
-        "entry_low": 91.06,
-        "entry_high": 94.248,
-        "entry_mid": 92.654,
-        "stop_loss": 90.338,
-        "tp1": 96.823,
-        "tp2": 99.602,
-        "tp3": 103.076,
-        "risk_pct": 2.5,
+        "entry_low": 28.995,
+        "entry_high": 29.531,
+        "entry_mid": 29.263,
+        "stop_loss": 28.086,
+        "tp1": 31.382,
+        "tp2": 32.794,
+        "tp3": 34.559,
+        "risk_pct": 4.02,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
-        "trades": 2,
-        "wins": 1,
-        "losses": 1,
-        "win_rate_pct": 50.0,
-        "profit_factor": 1.92,
-        "total_return_pct": 2.25,
-        "max_drawdown_pct": 2.57,
-        "avg_trade_pct": 1.19
-      },
-      "news": [
-        {
-          "title": "Aave Faces $53M Exploit Bill. Is Its ETH Treasury at Risk?",
-          "source": "InvestingHaven",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWdtSGFJWXBBcVhrYWhqMGNPanREYjA3SjRkX3BPdjVJOGRjekZDUkRnUTJNMTlNRWlwU0oxWGZBTnJRVlZqVDRub0lrRUZvYVdEWldacllhWDhLcGthcEc2YndWMi04VGZCN3FpRUlqOXQtaGtaVlRydnhzc1cxVWppM2RMTUNheldaMTJfd2hSa2psWVFXUF96RTZmVEVuWXFKVHhUWkx1NHBBWExWbFo0VUxFUEt3RW1GS2pLZlYzbkJ2OG5F?oc=5",
-          "published_utc": "2026-12-22 17:00 UTC",
-          "published_wib": "2026-12-23 00:00 WIB",
-          "published_ts": 1797958826
-        },
-        {
-          "title": "Aave v3 and v4 hold about $10.3 billion in DeFi stablecoin deposits, Token Terminal data shows",
-          "source": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6SzdBWFZBSXZ2MTBsQXBGeDJublVMMXhXcDczWk5IYkVZSHhfaDVZTGhyQjh4MTA2MHQ4ZzU2MGtHVURYNXpKd1ZLekpRMGZLN2hueA?oc=5",
-          "published_utc": "2026-12-22 16:47 UTC",
-          "published_wib": "2026-12-22 23:47 WIB",
-          "published_ts": 1797958047
-        },
-        {
-          "title": "Aave V3 and V4 Hold $10.3 Billion in Stablecoin Deposits",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HeHRXdUF1ZUpYMGNQZ2cweExQaW5GM3ZTQUhuaEQzX3QwWnI3ektmNVlTTE1sbHZTckptTG5PMEFGazdidHd5ZUdHVzRhSnNZOHVrajhyVGpKZw?oc=5",
-          "published_utc": "2026-12-22 16:21 UTC",
-          "published_wib": "2026-12-22 23:21 WIB",
-          "published_ts": 1797956513
-        },
-        {
-          "title": "Aave V3 and V4 hold 53.5% of tokenized commodity DeFi TVL, Token Terminal data shows",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lMTdaM1BCcVE2RDZLNnpuSS1Pem9UemNhWFNMOFBEdkZkR21CeXhmY1VfWTIxMEllSWtibFRkVFJzeHZ3T29OWjFXSTJwSjRrU2JIR3BQMzFGazFjdjZEMk1TOW5US1V3R1dJNTRQWXlJXy14dHc?oc=5",
-          "published_utc": "2026-12-22 14:48 UTC",
-          "published_wib": "2026-12-22 21:48 WIB",
-          "published_ts": 1797950931
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "pair": "PUMP_USDT",
-      "price": 0.002682,
-      "change_24h_pct": 2.52,
-      "quote_volume_24h": 5989653.51,
-      "market_cap_usd": 931384507.0,
-      "spread_pct": 0.1119,
-      "score": 73.5,
-      "grade": "B+",
-      "pillars": {
-        "trend": 20.0,
-        "momentum": 23.0,
-        "volatility": 12.0,
-        "liquidity": 18.5
-      },
-      "structure": "BREAKOUT_EXPANSION",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 0.0025865,
-        "ema50": 0.00264,
-        "rsi14": 63.6,
-        "adx14": 42.29,
-        "macd_hist": 1.887e-05,
-        "atr_pct": 1.8,
-        "bb_width_pct": 8.72,
-        "bb_squeeze": false,
-        "rvol": 4.06,
-        "vol_zscore": 5.83
-      },
-      "plan": {
-        "entry_low": 0.0026554,
-        "entry_high": 0.0026859,
-        "entry_mid": 0.0026707,
-        "stop_loss": 0.0025836,
-        "tp1": 0.0028273,
-        "tp2": 0.0029318,
-        "tp3": 0.0030624,
-        "risk_pct": 3.26,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 1,
-        "wins": 1,
-        "losses": 0,
-        "win_rate_pct": 100.0,
-        "profit_factor": 9.99,
-        "total_return_pct": 5.61,
-        "max_drawdown_pct": 0.0,
-        "avg_trade_pct": 5.61
-      },
-      "news": [
-        {
-          "title": "1 PUMPC to USDT - Pump Classic to Tether Live Exchange Rate",
-          "source": "Bleap",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oeXF1al9GenhCSWlXYW1zRmlSMEVBUmR4QkdHZzY5bUhwbFd1QUt3YnpoVFJyRTJfZFEtX2ZabVc3UnlsV2EwdGk3ZkprcUNzb1FyajdBQ0xOaFZGZVE?oc=5",
-          "published_utc": "2026-12-22 20:34 UTC",
-          "published_wib": "2026-12-23 03:34 WIB",
-          "published_ts": 1797971682
-        },
-        {
-          "title": "1 PUMPC to BTC - Pump Classic to Bitcoin Live Exchange Rate",
-          "source": "Bleap",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FWk5SekVhck52bkFsd1lxWEY3MzZfTi1ObS13QXJWZW9VQkhnbzBTYVJ6QXFsTERpYmZYNkR4TzY4aVJzZkhmV2RFakVZQ0RiMUtPWTh1QTE2N1o5?oc=5",
-          "published_utc": "2026-12-22 20:34 UTC",
-          "published_wib": "2026-12-23 03:34 WIB",
-          "published_ts": 1797971681
-        },
-        {
-          "title": "1 BTC to PUMPC - Bitcoin to Pump Classic Live Exchange Rate",
-          "source": "Bleap",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1LTVBFdDVpeHZndXd0TFlSSUlhV3k5SEJzUTRfVDFRSTZ6bmFBNXNfazFfSlVXT3h1MFZNVjJXS3pPQnFpR1BhVWFfVUt1LXdSTHZQWkpPXzI0Yno5?oc=5",
-          "published_utc": "2026-12-22 20:10 UTC",
-          "published_wib": "2026-12-23 03:10 WIB",
-          "published_ts": 1797970244
-        },
-        {
-          "title": "What Is Pilly Crypto? Which PILLY Token Is Real?",
-          "source": "WEEX",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeVdCUHpoc2hZZ2NhYTlYZHVJMjZhM1Z2a0VRYmI3NEM0MUJoOFAzcFpFTlBrSVFoUDF4eGRuUDVZRmRfZjZBU2xBQUR5X0d1TGRjWG1lbjFUOFZFWWdZemxHTmVHYjFsb19aMGxlLWVTY2RZelF5WUpRMlNhZWpvVm96UUpfV3h1Rm1MYmRYcV9PWjdrTVJqcTE1aEZSUkptaGllWEduTQ?oc=5",
-          "published_utc": "2026-12-22 16:14 UTC",
-          "published_wib": "2026-12-22 23:14 WIB",
-          "published_ts": 1797956095
-        }
-      ]
-    },
-    {
-      "symbol": "DGAI",
-      "pair": "DGAI_USDT",
-      "price": 0.7481,
-      "change_24h_pct": 6.11,
-      "quote_volume_24h": 4674479.56,
-      "market_cap_usd": 124197022.0,
-      "spread_pct": 0.0267,
-      "score": 73.5,
-      "grade": "B+",
-      "pillars": {
-        "trend": 19.0,
-        "momentum": 25.0,
-        "volatility": 15.5,
-        "liquidity": 14.0
-      },
-      "structure": "TREND_CONTINUATION",
-      "tf4h_aligned": false,
-      "metrics": {
-        "ema20": 0.72866,
-        "ema50": 0.72552,
-        "rsi14": 65.6,
-        "adx14": 24.6,
-        "macd_hist": 0.00078021,
-        "atr_pct": 1.21,
-        "bb_width_pct": 3.79,
-        "bb_squeeze": false,
-        "rvol": 1.04,
-        "vol_zscore": 0.62
-      },
-      "plan": {
-        "entry_low": 0.72369,
-        "entry_high": 0.74882,
-        "entry_mid": 0.73626,
-        "stop_loss": 0.71785,
-        "tp1": 0.76938,
-        "tp2": 0.79147,
-        "tp3": 0.81908,
-        "risk_pct": 2.5,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 2,
-        "wins": 0,
-        "losses": 2,
-        "win_rate_pct": 0.0,
-        "profit_factor": 0.0,
-        "total_return_pct": -4.34,
-        "max_drawdown_pct": 4.34,
-        "avg_trade_pct": -2.19
-      },
-      "news": [
-        {
-          "title": "DGrid AI Price (DGAI/USD) Today | Live Price, Market Cap & Chart",
-          "source": "Binance",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DV0dlQjhtbHVYVUVWemJ4VExlZ0FXOWdHMXNfNVExY1FDTy1JWGtXdVpDUE10Yk5VSUtYYlI3ZGJlTzc5NUFIQ01KSzJhYXhycVRr?oc=5",
-          "published_utc": "2026-12-21 15:17 UTC",
-          "published_wib": "2026-12-21 22:17 WIB",
-          "published_ts": 1797866220
-        },
-        {
-          "title": "BVI-incorporated issuers hold $7.1 billion in tokenized US T-bills, Token Terminal data shows",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tbjgyRmZKU0M0VkhQWWFSdURTTWdiS3gzdnFJSjRZQjAwMzJvSmRsVjNUaFp3ekJNX0F0aDYwYkNDZnI1d3M2WTZ2cW1iZjV0eE1YRVJjZjFaUE50MDg1a2xYZ1NKdmpKcVFPZTJUVkRSVTE4QkE?oc=5",
-          "published_utc": "2026-12-19 14:18 UTC",
-          "published_wib": "2026-12-19 21:18 WIB",
-          "published_ts": 1797689936
-        },
-        {
-          "title": "a16z introduces Binary Jolt, a hash-based zkVM built for faster post-quantum proofs",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOURVS3Q1LTItcGVtOUV2WldoSFVUV3c3OF9saXFXX2otOUx6OC1UZWlpRS1vUndCbUdnZHJ4bWdoaGhQVldCbmQ4cVZjNXdtcHVMZ3MxdTB0VVRUOGhQeGcwVXdEMEdJc2pmSQ?oc=5",
-          "published_utc": "2026-12-19 14:18 UTC",
-          "published_wib": "2026-12-19 21:18 WIB",
-          "published_ts": 1797689924
-        },
-        {
-          "title": "Circle\u2019s USYC becomes largest tokenized T-bill product at $2.5 billion",
-          "source": "Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aaTNnOU01UzF5R0UwbTZWb1BoTWs1Yy1va1N0dkdNUnpOWE5zekphd2JQWnhaSjBvNVFONkxhYjBnR29VV1VWMjB1cFBVak13cDd0ZTFUZVU4V01LSXNIZF8xR0l0ZmJ6eHRjWHFhTE41X0dfb3FlWmNpdG9xTmc?oc=5",
-          "published_utc": "2026-12-19 14:10 UTC",
-          "published_wib": "2026-12-19 21:10 WIB",
-          "published_ts": 1797689456
-        }
-      ]
-    },
-    {
-      "symbol": "SKYAI",
-      "pair": "SKYAI_USDT",
-      "price": 0.12542,
-      "change_24h_pct": 130.33,
-      "quote_volume_24h": 30086631.49,
-      "market_cap_usd": 125130074.0,
-      "spread_pct": 0.0879,
-      "score": 73.0,
-      "grade": "B+",
-      "pillars": {
-        "trend": 25.0,
-        "momentum": 17.0,
-        "volatility": 17.5,
-        "liquidity": 13.5
-      },
-      "structure": "TREND_CONTINUATION",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 0.10704,
-        "ema50": 0.09453,
-        "rsi14": 67.1,
-        "adx14": 28.08,
-        "macd_hist": 0.00288773,
-        "atr_pct": 8.41,
-        "bb_width_pct": 65.59,
-        "bb_squeeze": false,
-        "rvol": 0.63,
-        "vol_zscore": -1.18
-      },
-      "plan": {
-        "entry_low": 0.11962,
-        "entry_high": 0.12567,
-        "entry_mid": 0.12265,
-        "stop_loss": 0.10793,
-        "tp1": 0.14913,
-        "tp2": 0.16679,
-        "tp3": 0.18886,
-        "risk_pct": 12.0,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 2,
+        "trades": 4,
         "wins": 2,
-        "losses": 0,
-        "win_rate_pct": 100.0,
-        "profit_factor": 9.99,
-        "total_return_pct": 38.04,
-        "max_drawdown_pct": 0.0,
-        "avg_trade_pct": 17.79
+        "losses": 2,
+        "win_rate_pct": 50.0,
+        "profit_factor": 2.05,
+        "total_return_pct": 8.33,
+        "max_drawdown_pct": 8.34,
+        "avg_trade_pct": 2.23
       },
       "news": [
         {
           "title": "10 Best-Performing Crypto of 2026: Venice, Hyperliquid and NEAR Beat Bitcoin",
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTNCU0RjTUhfa25xbGUzTlBUOS1iZXNPMzNWdVJTd25ZZEtUNXlfOXJLQS1uR096UEctcHZzcW9QdDc1T2d1YkJ4MVh0Z0t6ZGtFQWpmOTJNeElWYkRqNjdzU0pOMGtzaldENXBnQVdUWHlKdTl3Z0VReUQ4Uk5zSTdLWW4xWnBUNXRZeDF6Rm1WOVJLNTk5ZWtNeVo4UHFGeEtsZA?oc=5",
-          "published_utc": "2026-12-22 20:45 UTC",
-          "published_wib": "2026-12-23 03:45 WIB",
-          "published_ts": 1797972348
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0R0cUdqNFNHVEE1STNKZVFzNVNCNEg1ZnBwV3lwU1FXOGlfbnNFQS1vQWJyanhfS1c1aGtaaDlQSlRRQWNnWmRGZGsxWGtGaW1fTWFGMkk4NHRMeEtnNHQybHVLUnFPXzQwSUgtZk91UnlWNE9NMkhYMWdGS3M3RFVyNF8wQWRWd3Z3Vms0cGdkNTI1MWJOQmRsU3o3dmVlT2dRYk9DYlNMdGxMVGxEaE93?oc=5",
+          "published_utc": "2026-12-22 23:59 UTC",
+          "published_wib": "2026-12-23 06:59 WIB",
+          "published_ts": 1797983991
         },
         {
-          "title": "Trending now: USFF leads globally as BMT tops Korea's list",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BaVdCV0VqNU04SjFpWEVXV1ZHTnFTbjhMeDFXZTgzS0ZvRDhNc3R5emlfaldjVXIxZGdkeFBCM3FTWUFhSllSVE5RMlR2WTdodDc5VUREVVRsQQ?oc=5",
-          "published_utc": "2026-12-22 13:40 UTC",
-          "published_wib": "2026-12-22 20:40 WIB",
-          "published_ts": 1797946858
+          "title": "Venice Token topped a selected 2026 crypto rank...",
+          "source": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbTBSN0Rma3lVcFJlQVM4X1BZLV9QSW9HcXdOaGlHQUVQRjVZNjd3bG5iTE1iOENud19tM1JTbjhDSVRxUnI0dDFCS0laN3ljWjktY0wxTXB0XzJuWldfOXhQOWdMQ29QNTZLRlNFcXVoYzU3YldZZW9uMFo4VmlaRA?oc=5",
+          "published_utc": "2026-12-22 21:06 UTC",
+          "published_wib": "2026-12-23 04:06 WIB",
+          "published_ts": 1797973581
         },
         {
-          "title": "Adjustment to INITUSDT Funding Rate Settlement Frequency [Dec 22, 2026, 10:30 (UTC)]",
-          "source": "https://www.mexc.co/",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSHQ3bTN0MjMxZ2JTUzZPdlMzSWo3Z1N2V3dDcTIyTXdrVFlYX1UyV2d1ZVBBLXIzbXRDT3Q1ZFQxUC1xOW5RNnNMTUlvWnpGdWNwcTRrZmJjY3h6Umd2Z1J6UGM2bFhUa3B1bnU0cXI3ZXpjdjIzQ2V0NjJZNlpQNDRfNHhMMnlXMFV5RnM1MDJxLXVTYV9rU3RwSnBlRWh4ZnNtNVpPamtmSFlYcnNNVWxUejNqMlZyRlB3YU16TGY0ODNWbHFJY2FORkJZVjg?oc=5",
-          "published_utc": "2026-12-22 10:30 UTC",
-          "published_wib": "2026-12-22 17:30 WIB",
-          "published_ts": 1797935452
+          "title": "VVV: Private AI Is Priced at 16x Sales. Too Cheap? for BINGX:VVVUSDT by IvanLabrie",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLWxNXzRVakZpQzN2R2lBQmNHSEFhWlR3bDBNbzhtSnNaUFhFUmxGYzZlc2FwbmR5OGc3NzRkRUxKOHdIbXZVQTRreGRScUo4T0xpU3N5SGluVzUzYTBjTFdzWklzTnNFRTl5NFZwODRuV2ZTR2tiVk5RQzQtWG52bzAycTMtckl4LVR0X2NtVmNYWlhWSDVsTHpZdlNFNDh6?oc=5",
+          "published_utc": "2026-12-22 18:28 UTC",
+          "published_wib": "2026-12-23 01:28 WIB",
+          "published_ts": 1797964119
         },
         {
-          "title": "HTX Weekly Asset Review (Dec. 14-20): AI and DeFi Both Rally, 8 Assets Gain Over 40%",
-          "source": "\u6df1\u6f6eTechFlow",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS0lVcjFndHBRTTN5MjdjVkRxbF9URFFjYjNsczhkb0tUMDlYb2RTUHZVbTdZZlJNYTNYeGdrUmY2MHNWeW9lZlFFLXlYRDc0X1lvNVhWSlpIY0pLNkpIWFo3N1FwVUNubXFUNHNHbnlPdlBWeXVNYlQxLTdkc01uRkc0M1ZxbjE0b3NfSDhhdVdiR0Nh?oc=5",
-          "published_utc": "2026-12-22 04:10 UTC",
-          "published_wib": "2026-12-22 11:10 WIB",
-          "published_ts": 1797912642
+          "title": "The Best and Worst Cryptos of 2026: How $100 Investments Performed",
+          "source": "Coin Edition",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeERWOHU4TUo4ZkFOeFl2eHNHVnhhUXlJY1NTcDg2U1RhNU5SOERyUnJvUDNsTnNYenhOSEpqM1JxblZPRnFFVDh2Z3Z5b1NTenRNM1dXY0tkSENqaXFUNGdHN0FVNVRsM0JJWlE2RVhOTjJPcGJrVzZzeGllMm0tSnl6WFVpaFVoMlRsSmh3WWFUVEU?oc=5",
+          "published_utc": "2026-12-22 10:51 UTC",
+          "published_wib": "2026-12-22 17:51 WIB",
+          "published_ts": 1797936670
         }
       ]
     },
     {
-      "symbol": "LTC",
-      "pair": "LTC_USDT",
-      "price": 43.51,
-      "change_24h_pct": 4.56,
-      "quote_volume_24h": 6274047.92,
-      "market_cap_usd": 3391838437.0,
-      "spread_pct": 0.023,
+      "symbol": "PIEVERSE",
+      "pair": "PIEVERSE_USDT",
+      "price": 3.9604,
+      "change_24h_pct": 3.05,
+      "quote_volume_24h": 1316497.75,
+      "market_cap_usd": 1093320830.0,
+      "spread_pct": 0.0151,
       "score": 73.0,
       "grade": "B+",
       "pillars": {
-        "trend": 23.0,
+        "trend": 21.0,
         "momentum": 20.0,
-        "volatility": 10.0,
-        "liquidity": 20.0
+        "volatility": 16.0,
+        "liquidity": 16.0
       },
-      "structure": "BREAKOUT_EXPANSION",
-      "tf4h_aligned": true,
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": false,
       "metrics": {
-        "ema20": 42.203,
-        "ema50": 42.178,
-        "rsi14": 67.2,
-        "adx14": 20.13,
-        "macd_hist": 0.18965776,
-        "atr_pct": 1.31,
-        "bb_width_pct": 5.69,
+        "ema20": 3.8855,
+        "ema50": 3.8451,
+        "rsi14": 56.9,
+        "adx14": 26.23,
+        "macd_hist": 0.0074192,
+        "atr_pct": 2.83,
+        "bb_width_pct": 11.8,
         "bb_squeeze": false,
-        "rvol": 2.75,
-        "vol_zscore": 2.63
+        "rvol": 1.34,
+        "vol_zscore": 0.38
       },
       "plan": {
-        "entry_low": 43.197,
-        "entry_high": 43.556,
-        "entry_mid": 43.377,
-        "stop_loss": 42.292,
-        "tp1": 45.329,
-        "tp2": 46.63,
-        "tp3": 48.257,
+        "entry_low": 3.8238,
+        "entry_high": 3.9683,
+        "entry_mid": 3.896,
+        "stop_loss": 3.6941,
+        "tp1": 4.2596,
+        "tp2": 4.5019,
+        "tp3": 4.8048,
+        "risk_pct": 5.18,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 1,
+        "losses": 2,
+        "win_rate_pct": 33.3,
+        "profit_factor": 0.01,
+        "total_return_pct": -9.59,
+        "max_drawdown_pct": 9.72,
+        "avg_trade_pct": -3.27
+      },
+      "news": [
+        {
+          "title": "Pieverse Falls 12.06% to Lead Decliners in 89-Crypto Market Snapshot",
+          "source": "TOKENPOST",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMGItbkxEQTZMa0hvQWJjNEVjRXFrTTFndS03ZVJ6VWFEZnFPYU95RDEzYWlpNHJKc0FKOG1fTlN4QnBsNnZhNFFqUEdDYXA3SnlZSGFDVlRrUQ?oc=5",
+          "published_utc": "2026-12-20 00:10 UTC",
+          "published_wib": "2026-12-20 07:10 WIB",
+          "published_ts": 1797725400
+        },
+        {
+          "title": "PIEVERSE\u2019s Korean trading share is 36 times its global share",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pZWQzU2JNUk1ZVE5XamJXRzBqaTFldzNmVVNvSmt5alZRZHZkZC1vbkx2dk9mMTR2RGtEMGJ3amdodFhSeUVsSGZxeDRNOVc5WFpESlQ0REQ4Zw?oc=5",
+          "published_utc": "2026-12-19 13:02 UTC",
+          "published_wib": "2026-12-19 20:02 WIB",
+          "published_ts": 1797685342
+        },
+        {
+          "title": "PIEVERSE Moves -14.08% Against Bitcoin's Daily Direction in CMC Data",
+          "source": "CoinMarketCap",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjRUxuOUdHWm1yMlNZLWx1YWJib2xpQmROeXhXUmdUbnlGR0pwbmVrLTlnSnVWcllGS1g1Zy1QclVMVjhCVU1aT3E5Z016OG4za3ZvbE1zal9lUjhUN25JNzFscFR6bHpQaDJHSjB6aDM?oc=5",
+          "published_utc": "2026-12-19 12:03 UTC",
+          "published_wib": "2026-12-19 19:03 WIB",
+          "published_ts": 1797681780
+        },
+        {
+          "title": "Two New Wallets Withdraw 1.42 Million PIEVERSE From KuCoin",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tZzhtVjlfZmsxY3hQSW9laWN2OTJzUGFtRWJLS3BrUVhoOHg5bXByQlFfUWF6ZmlpbHZ6MnFDY0FiQ2laZkNrSklXRmNzTFhWMUowRFpjeUs1dw?oc=5",
+          "published_utc": "2026-12-19 01:40 UTC",
+          "published_wib": "2026-12-19 08:40 WIB",
+          "published_ts": 1797644400
+        }
+      ]
+    },
+    {
+      "symbol": "STRK",
+      "pair": "STRK_USDT",
+      "price": 0.05423,
+      "change_24h_pct": 9.65,
+      "quote_volume_24h": 7412616.46,
+      "market_cap_usd": 436238198.0,
+      "spread_pct": 0.0369,
+      "score": 72.5,
+      "grade": "B+",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 11.5
+      },
+      "structure": "TREND_CONTINUATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.05249,
+        "ema50": 0.05081,
+        "rsi14": 59.3,
+        "adx14": 31.2,
+        "macd_hist": 0.00022442,
+        "atr_pct": 3.51,
+        "bb_width_pct": 29.78,
+        "bb_squeeze": false,
+        "rvol": 0.48,
+        "vol_zscore": -1.15
+      },
+      "plan": {
+        "entry_low": 0.05318,
+        "entry_high": 0.05434,
+        "entry_mid": 0.05376,
+        "stop_loss": 0.05034,
+        "tp1": 0.05992,
+        "tp2": 0.06402,
+        "tp3": 0.06915,
+        "risk_pct": 6.36,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 5,
+        "wins": 1,
+        "losses": 4,
+        "win_rate_pct": 20.0,
+        "profit_factor": 0.58,
+        "total_return_pct": -8.71,
+        "max_drawdown_pct": 17.75,
+        "avg_trade_pct": -1.61
+      },
+      "news": [
+        {
+          "title": "Euro - Starknet (EUR - STRK) price chart",
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMjFxaHpvcTJHMk1VM3diNzRtQmw1T3ZxUFMxOWVTTno4N3BueTZNRWRoRklMaHFqZ3hIYU9PVjFHNkdLTU9zellQakZnUkxXNnJVdEREZWxaQTdzek82Znp0ZUVoUQ?oc=5",
+          "published_utc": "2026-12-23 00:50 UTC",
+          "published_wib": "2026-12-23 07:50 WIB",
+          "published_ts": 1797987057
+        },
+        {
+          "title": "Starknet outlined a proposed Bitcoin merge-mine...",
+          "source": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeGwzYkJwR25rTE9MZWRYRWh2SEl1clMyZUt4aVJTWDVUVmZCZzFFeWQyaFZjaFl5WjRRdFpVUFAwcC1NMkJjZWE5T1lDdXduM1Jxd2JXaHBlSjdDWXJ6MktxVGN6cHcycWd0NmQwMFUyakQ3Y1ktV2FrVXZUTV9Ja2pJaWVQcXE2ZjlaQ3BDTW5KY3RpSXBj?oc=5",
+          "published_utc": "2026-12-22 23:58 UTC",
+          "published_wib": "2026-12-23 06:58 WIB",
+          "published_ts": 1797983928
+        },
+        {
+          "title": "Bitcoin climbs 10%, Zcash surges nearly 20% on day Anthropic publishes crypto security research",
+          "source": "Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaTERXRzVtWWlHNmNRczZ3T0NsUGhKWnF5ZnY2WHhvd3dyblVnb1hrZnpOQzJFRnY3ckZOOXVMVURIQ29VNmpaZUlBeEdGb2haN0JQNUdkQi1BeEFadmlnZG9jT2JCeXRlRURLQUw2VHNhSkdqMmxsU1dfWjNDQQ?oc=5",
+          "published_utc": "2026-12-22 22:54 UTC",
+          "published_wib": "2026-12-23 05:54 WIB",
+          "published_ts": 1797980080
+        },
+        {
+          "title": "STRK rose 10.06% in one hour to $0.05319, exten...",
+          "source": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNejRTc2Y4b3FSYnNkbk10a2dFZ0tuMjRlVGxwLS15TVNsRXNFc09zd2ZVMjRyX0xGcktLM1RSUE5xc2tqLXRYNjM5Z2dFQzY5d1RTVTVodGtYbkwtU2FIT0thalBFSjdreHNXbzgyOFB5WFNpbUZEb0czblFhNkNWNUVB?oc=5",
+          "published_utc": "2026-12-22 21:27 UTC",
+          "published_wib": "2026-12-23 04:27 WIB",
+          "published_ts": 1797974874
+        }
+      ]
+    },
+    {
+      "symbol": "XRP",
+      "pair": "XRP_USDT",
+      "price": 0.7648,
+      "change_24h_pct": 3.18,
+      "quote_volume_24h": 39041046.16,
+      "market_cap_usd": 48704510170.0,
+      "spread_pct": 0.0392,
+      "score": 72.0,
+      "grade": "B+",
+      "pillars": {
+        "trend": 21.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 15.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 0.76159,
+        "ema50": 0.76046,
+        "rsi14": 53.5,
+        "adx14": 29.4,
+        "macd_hist": 0.00076918,
+        "atr_pct": 1.18,
+        "bb_width_pct": 8.57,
+        "bb_squeeze": false,
+        "rvol": 0.34,
+        "vol_zscore": -1.13
+      },
+      "plan": {
+        "entry_low": 0.75665,
+        "entry_high": 0.76552,
+        "entry_mid": 0.76109,
+        "stop_loss": 0.74206,
+        "tp1": 0.79533,
+        "tp2": 0.81816,
+        "tp3": 0.8467,
         "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 0,
+        "losses": 3,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -5.03,
+        "max_drawdown_pct": 5.03,
+        "avg_trade_pct": -1.7
+      },
+      "news": [
+        {
+          "title": "Ripple vs. Ethereum: Can XRP Ledger Capture a Larger Share of the Tokenization Market?",
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTk5lOHEzQ0k1VTlpTExKblB6TnBmOThHRU0weXFfQkdIM2paenlULTlJR0FxaGVCdGk0STk0NHkzRTRoazZXY0UxTFFLWmZMejFyZnV5N3VsdzBtVG9jRVhZR0tvdVpTZ082dlNXZkFlRkNKUVdSUUQwaEltRGRqMUQ5UTJ3c09Ebi0xRHFaQjlhQkZCaEw0RG1JZmJ4TnpMTG1uYVJzdWNneTNIcjRRWTNFZ085MDVNT1o0bzlqS2c?oc=5",
+          "published_utc": "2026-12-23 03:53 UTC",
+          "published_wib": "2026-12-23 10:53 WIB",
+          "published_ts": 1797998028
+        },
+        {
+          "title": "XRP price at Dec 22, 2026 at 11pm EST Crypto Prediction Market",
+          "source": "Robinhood",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnR0cGJUa29oZUpmSUs0SU5lckIweVJwLWFJMVhTVTMwYkR4dE52d2tDZkRZbkNkbHlYNndFQ0ZXTEt5S0ljUGdramk2M1Uta0swQjlVLXlscUlhZmNadmtoQ0tYbWRMTVJFcWttTVEyYWRHTFpUUWNabDVaZ0FaVFE5Y3NOc3cwMlZ6V1dNTHU1N1BkWXJrcFJ3MmZlZFBxOGVxbWx5X0VJX1g0cHFV?oc=5",
+          "published_utc": "2026-12-23 03:05 UTC",
+          "published_wib": "2026-12-23 10:05 WIB",
+          "published_ts": 1797995151
+        },
+        {
+          "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects \u2018Brand New\u2019 Bull Market in 2027: Scaramucci Sa",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
+          "published_utc": "2026-12-23 02:03 UTC",
+          "published_wib": "2026-12-23 09:03 WIB",
+          "published_ts": 1797991419
+        },
+        {
+          "title": "XRP Wallets Hit a Record High. So Why Is the Price Down 60%?",
+          "source": "BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLbGZOdVpkOHdEdkpZYTBiS1d4Nm1oUHNOZm1JeEVKSXdrTGxJdFMyUzZIQ182Yk05anVremh3VG9kOUFrTmc3YmE4N3Rmb25WbGRZZ1hNWlplci1jM0pXdmpiU3BnN2NTX0c3LW13?oc=5",
+          "published_utc": "2026-12-22 23:55 UTC",
+          "published_wib": "2026-12-23 06:55 WIB",
+          "published_ts": 1797983703
+        }
+      ]
+    },
+    {
+      "symbol": "ZEC",
+      "pair": "ZEC_USDT",
+      "price": 710.26,
+      "change_24h_pct": 18.35,
+      "quote_volume_24h": 34828146.65,
+      "market_cap_usd": 12182987831.0,
+      "spread_pct": 0.0014,
+      "score": 72.0,
+      "grade": "B+",
+      "pillars": {
+        "trend": 21.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 15.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": false,
+      "metrics": {
+        "ema20": 697.02,
+        "ema50": 667.792,
+        "rsi14": 56.2,
+        "adx14": 35.17,
+        "macd_hist": 1.60403722,
+        "atr_pct": 3.54,
+        "bb_width_pct": 43.11,
+        "bb_squeeze": false,
+        "rvol": 0.61,
+        "vol_zscore": -0.33
+      },
+      "plan": {
+        "entry_low": 683.192,
+        "entry_high": 711.681,
+        "entry_mid": 697.437,
+        "stop_loss": 652.181,
+        "tp1": 778.896,
+        "tp2": 833.203,
+        "tp3": 901.086,
+        "risk_pct": 6.49,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 4,
+        "wins": 1,
+        "losses": 3,
+        "win_rate_pct": 25.0,
+        "profit_factor": 0.5,
+        "total_return_pct": -6.7,
+        "max_drawdown_pct": 9.21,
+        "avg_trade_pct": -1.6
+      },
+      "news": [
+        {
+          "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+          "source": "CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRmRIUENnaU5WOVY5RHQ3TDl5YVV2RHZYWm5fMmdnZXlwSHBmTWpqZGhBZlpCNTFCZWs3eUlURlk1X19LZUNWLUdZSUFSTWZ5ZERyOU15Qm9MSnh3Tm4xakQ2UFBNOUwxNjMteW8yYm5kVWxRaGQzSnBjUnZDNS1DajBiY0tpSjZrV2RfTUxDU3h5Z2tVMC00RHJXMVM2UlZRRF9tbG1weXhkRkFuZzFoUWlmYnRxLUpFRFlNclk1dWQ?oc=5",
+          "published_utc": "2026-12-23 05:21 UTC",
+          "published_wib": "2026-12-23 12:21 WIB",
+          "published_ts": 1798003299
+        },
+        {
+          "title": "Zcash jumps over 20% as Anthropic posts 223 Claude cryptography notes",
+          "source": "MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzZPdEc5TVp4Tk5IUVlpVmJPNHJyZF9BeHFEMVlEcGJGdnlFV2k4Q1RIZ1RpSWpzX2cyU0JEVWhValllWXF0R2lWVmJmb2s2YjR0REh2U0EyV2Rfa3Zpb29LUGtMVk9udk1KUXJrVDUweksyd0FhalNHc0wweWlJQ05pNVpYQ0tmLVdiUGhIV1lWM1k?oc=5",
+          "published_utc": "2026-12-23 05:03 UTC",
+          "published_wib": "2026-12-23 12:03 WIB",
+          "published_ts": 1798002225
+        },
+        {
+          "title": "ZEC Leads Crypto Rally After Anthropic\u2019s New Research On Quantum Security \u2013 Claude Calls Zcash\u2019s Cryptography \u2018Most Sophisticated\u2019",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQnd0dXF1S1pLd0FMQlhHT0pjcXA5Smc5MG1LTzVRQUZRZzJjYktFRWUxRmhyOHJnamNTTFFQUGRfNHF3SV9ESFNSZ21vU2VpZUNueUo4QWVCcTJBUmhqU0YxU0hlRHZwTGlGY3pwbWlsVnJkX1N3TkJkRk1Za3VTZWx5dnpUQTFEdHhvQ2czZXM1NlFCeERiSGZmQjBoUQ?oc=5",
+          "published_utc": "2026-12-23 04:45 UTC",
+          "published_wib": "2026-12-23 11:45 WIB",
+          "published_ts": 1798001100
+        },
+        {
+          "title": "Zcash Retreats to $717 After Climbing to $806 on Tuesday",
+          "source": "TOKENPOST",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YOWlNYWlBNWYwSkgyelpzaVhFTWMzWVkwX2ZuN3R6Qmc3ZFpLWk53TkRRR1JubjF3MW92ZllOSmktaHJqRTUzalNyVjJyR1RfZFliWGNUdEtZUQ?oc=5",
+          "published_utc": "2026-12-23 03:57 UTC",
+          "published_wib": "2026-12-23 10:57 WIB",
+          "published_ts": 1797998220
+        }
+      ]
+    },
+    {
+      "symbol": "INJ",
+      "pair": "INJ_USDT",
+      "price": 4.942,
+      "change_24h_pct": 0.93,
+      "quote_volume_24h": 4979315.81,
+      "market_cap_usd": 493829530.0,
+      "spread_pct": 0.0405,
+      "score": 71.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 21.0,
+        "momentum": 16.0,
+        "volatility": 16.0,
+        "liquidity": 18.5
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 4.9406,
+        "ema50": 4.9397,
+        "rsi14": 50.3,
+        "adx14": 13.4,
+        "macd_hist": -0.0024555,
+        "atr_pct": 1.81,
+        "bb_width_pct": 7.98,
+        "bb_squeeze": false,
+        "rvol": 1.62,
+        "vol_zscore": 1.99
+      },
+      "plan": {
+        "entry_low": 4.8913,
+        "entry_high": 4.9492,
+        "entry_mid": 4.9203,
+        "stop_loss": 4.7589,
+        "tp1": 5.2107,
+        "tp2": 5.4043,
+        "tp3": 5.6463,
+        "risk_pct": 3.28,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
@@ -1264,223 +1178,309 @@
         "losses": 3,
         "win_rate_pct": 25.0,
         "profit_factor": 0.69,
-        "total_return_pct": -2.53,
-        "max_drawdown_pct": 4.39,
-        "avg_trade_pct": -0.58
+        "total_return_pct": -2.65,
+        "max_drawdown_pct": 5.41,
+        "avg_trade_pct": -0.61
       },
       "news": [
         {
-          "title": "Litecoin Ranks 24th Among Crypto Assets by Market Capitalization",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CM216LWp4a3B4OERyU3YyM0YzT0Q2RllZZ3hhdFlHZFZvaEdibEdzZDhYNVJHMkUyZ1NuUnE0TjgwemROa3E2SHFMZEEzMFB4V2VoNmR1ZHRFQQ?oc=5",
-          "published_utc": "2026-12-22 20:52 UTC",
-          "published_wib": "2026-12-23 03:52 WIB",
-          "published_ts": 1797972765
+          "title": "Tiger Research Says Injective Can Serve as Asset Tokenization Infrastructure for Financial Institutions",
+          "source": "bloomingbit",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1obDJqVU90dFl6SHlQNmNVTjlRZlJWVWVRMmxhQXhwdno2aWRJdGhKVzhvU1I4Smw3amxEN1J1ajlLNk15VDZsbWNoM1FPMVBuMDNlNA?oc=5",
+          "published_utc": "2026-12-23 02:48 UTC",
+          "published_wib": "2026-12-23 09:48 WIB",
+          "published_ts": 1797994089
         },
         {
-          "title": "HyperScale signs $1.5M deal to acquire 1,000 Dogecoin and Litecoin mining rigs",
-          "source": "Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EMFBiU25OYl94M1NwQTZaa3N2Q005ZnJ2bjJYanVjVzB3Skg4UU5WYm1DcDdjSG1VeGZwcVI1RFFQcHF6WDExX1FCNXRNY05XVko3Mm9kdmZoRk8zRWxuSVhrVC1BcWFiaGtTa1BCUnNVSUh6WVlzLQ?oc=5",
-          "published_utc": "2026-12-22 11:32 UTC",
-          "published_wib": "2026-12-22 18:32 WIB",
-          "published_ts": 1797939138
+          "title": "AMD's TLX Enhances Performance on Instinct MI350 GPUs",
+          "source": "Blockchain News",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIckQxVE10ZG1lZ1FXY3J4TGJEMUpCU2FjX2ZxM3FIMFJUX0FsamlRd3Zkd1p6eWhYeTFvY3JETVV2N1RtVmlxbE1FRndnM09JYlFqWklzRWVCYmVUNXU5ZFdJWVl3VDFJYnp1NEgtcHI?oc=5",
+          "published_utc": "2026-12-22 18:24 UTC",
+          "published_wib": "2026-12-23 01:24 WIB",
+          "published_ts": 1797963840
         },
         {
-          "title": "Litecoin began a separate blockchain in 2011, w...",
-          "source": "Pluang",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTTNSd3RJSnIzelFTUFRzZ2pPaTNlaVFkSXVuQXVBSS1rcjdjUHVWMnA0cmIwc3RFYWZQQUFBZTJGTUJXdy04TjBucE15c3RKWnBrTkw2WG53WHY2bnZSV19RaEpzZ3dHOVRuUml6Wk9sMEhTYnFUa25RSnVuUEJHLWpkM1M4bnc?oc=5",
-          "published_utc": "2026-12-22 11:31 UTC",
-          "published_wib": "2026-12-22 18:31 WIB",
-          "published_ts": 1797939066
+          "title": "Neuberger Securitize High Income Tokenized Fund Launches on Injective (INJ)",
+          "source": "Blockchain News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOamFCWXZOSVZvVUpLYXljc2txdzBVcWpLVkJzdUlyWkxCUjB2OTVya2UzeEtJQzB4dERKLTRKSV9TaXVxR3lCdTM3UWo5b3BvM2lnOFFTYjNFWEluSGdfT05YZ09UNm5QVWgwSDJtRGtoTUFiVF9UWEFuUjhtclFpcERn?oc=5",
+          "published_utc": "2026-12-22 18:21 UTC",
+          "published_wib": "2026-12-23 01:21 WIB",
+          "published_ts": 1797963660
         },
         {
-          "title": "What Litecoin and Bitcoin Cash Inherited From Bitcoin",
-          "source": "Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTnJLUl84aUJ5SGJhSndfdkJDS1hQTVVCS1JRcm8xZ1lIdHlaZzlxSVhCMnVzNDF0RWFkWUhTN2dlQ2R4MkRuN1FBcmViSko4VVhCeWR2Z0JFN0s1MmJKU0R5ZHExUERPenJtQXI2T1RmSkZjV2lhNDNRNloxU09NWTVreE8xRVo5?oc=5",
-          "published_utc": "2026-12-22 11:10 UTC",
-          "published_wib": "2026-12-22 18:10 WIB",
-          "published_ts": 1797937837
+          "title": "Injective: An All-in-One Blockchain for Finance",
+          "source": "Tiger Research Reports",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPR3EwcHQtZlJKdkJwSXlVYkd1VWxOcEJjQWFTS0puWHFXQ2QweDUxUEk4dXJ1QUlyZkxId3NXREpmeGUzbnpGT3NRQmRySS0tRk5ITGZJS05naXdfamxoaUROODBqQXVJM2hmN2lNZFctczFPQUxGVGZ2eFFjeVhLaA?oc=5",
+          "published_utc": "2026-12-22 13:02 UTC",
+          "published_wib": "2026-12-22 20:02 WIB",
+          "published_ts": 1797944575
         }
       ]
     },
     {
-      "symbol": "GOOGLG",
-      "pair": "GOOGLG_USDT",
-      "price": 291.79,
-      "change_24h_pct": 0.32,
-      "quote_volume_24h": 2066393.91,
+      "symbol": "AMZNG",
+      "pair": "AMZNG_USDT",
+      "price": 272.98,
+      "change_24h_pct": 0.98,
+      "quote_volume_24h": 3150669.91,
       "market_cap_usd": 0.0,
-      "spread_pct": 0.0171,
-      "score": 73.0,
-      "grade": "B+",
+      "spread_pct": 0.0586,
+      "score": 71.5,
+      "grade": "B",
       "pillars": {
-        "trend": 21.0,
-        "momentum": 23.0,
-        "volatility": 17.5,
-        "liquidity": 11.5
+        "trend": 25.0,
+        "momentum": 16.0,
+        "volatility": 12.0,
+        "liquidity": 18.5
+      },
+      "structure": "TREND_CONTINUATION",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 272.01,
+        "ema50": 270.295,
+        "rsi14": 63.8,
+        "adx14": 30.59,
+        "macd_hist": -0.0422905,
+        "atr_pct": 0.34,
+        "bb_width_pct": 2.09,
+        "bb_squeeze": false,
+        "rvol": 1.41,
+        "vol_zscore": 1.42
+      },
+      "plan": {
+        "entry_low": 271.498,
+        "entry_high": 273.054,
+        "entry_mid": 272.276,
+        "stop_loss": 265.469,
+        "tp1": 284.529,
+        "tp2": 292.697,
+        "tp3": 302.907,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 2,
+        "wins": 2,
+        "losses": 0,
+        "win_rate_pct": 100.0,
+        "profit_factor": 9.99,
+        "total_return_pct": 5.05,
+        "max_drawdown_pct": 0.0,
+        "avg_trade_pct": 2.49
+      },
+      "news": []
+    },
+    {
+      "symbol": "OKB",
+      "pair": "OKB_USDT",
+      "price": 81.05,
+      "change_24h_pct": 3.33,
+      "quote_volume_24h": 2344161.45,
+      "market_cap_usd": 1700081500.0,
+      "spread_pct": 0.0863,
+      "score": 71.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 14.0,
+        "liquidity": 12.5
       },
       "structure": "EMA_PULLBACK",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 289.935,
-        "ema50": 289.439,
-        "rsi14": 59.7,
-        "adx14": 15.39,
-        "macd_hist": 0.32560724,
-        "atr_pct": 0.52,
-        "bb_width_pct": 2.03,
+        "ema20": 80.673,
+        "ema50": 80.063,
+        "rsi14": 57.7,
+        "adx14": 35.24,
+        "macd_hist": 0.02660131,
+        "atr_pct": 0.98,
+        "bb_width_pct": 6.15,
         "bb_squeeze": false,
-        "rvol": 0.7,
-        "vol_zscore": -0.96
+        "rvol": 1.05,
+        "vol_zscore": 0.06
       },
       "plan": {
-        "entry_low": 289.095,
-        "entry_high": 291.912,
-        "entry_mid": 290.504,
-        "stop_loss": 283.241,
-        "tp1": 303.576,
-        "tp2": 312.291,
-        "tp3": 323.185,
+        "entry_low": 80.235,
+        "entry_high": 81.114,
+        "entry_mid": 80.674,
+        "stop_loss": 78.658,
+        "tp1": 84.304,
+        "tp2": 86.724,
+        "tp3": 89.749,
         "risk_pct": 2.5,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
         "trades": 3,
-        "wins": 3,
-        "losses": 0,
-        "win_rate_pct": 100.0,
-        "profit_factor": 9.99,
-        "total_return_pct": 6.77,
-        "max_drawdown_pct": 0.0,
-        "avg_trade_pct": 2.21
-      },
-      "news": []
-    },
-    {
-      "symbol": "GEN",
-      "pair": "GEN_USDT",
-      "price": 0.0352,
-      "change_24h_pct": 19.28,
-      "quote_volume_24h": 6667550.13,
-      "market_cap_usd": 0.0,
-      "spread_pct": 0.2846,
-      "score": 72.5,
-      "grade": "B+",
-      "pillars": {
-        "trend": 21.0,
-        "momentum": 23.0,
-        "volatility": 17.5,
-        "liquidity": 11.0
-      },
-      "structure": "TREND_CONTINUATION",
-      "tf4h_aligned": false,
-      "metrics": {
-        "ema20": 0.03292,
-        "ema50": 0.03067,
-        "rsi14": 60.2,
-        "adx14": 43.29,
-        "macd_hist": 0.00014701,
-        "atr_pct": 8.19,
-        "bb_width_pct": 22.22,
-        "bb_squeeze": false,
-        "rvol": 0.9,
-        "vol_zscore": -0.25
-      },
-      "plan": {
-        "entry_low": 0.03361,
-        "entry_high": 0.03527,
-        "entry_mid": 0.03444,
-        "stop_loss": 0.03031,
-        "tp1": 0.04187,
-        "tp2": 0.04683,
-        "tp3": 0.05302,
-        "risk_pct": 11.99,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 4,
-        "wins": 2,
-        "losses": 2,
-        "win_rate_pct": 50.0,
-        "profit_factor": 1.1,
-        "total_return_pct": -1.19,
-        "max_drawdown_pct": 12.2,
-        "avg_trade_pct": 0.52
+        "wins": 0,
+        "losses": 3,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -4.38,
+        "max_drawdown_pct": 4.38,
+        "avg_trade_pct": -1.48
       },
       "news": [
         {
-          "title": "Gen Z is 'remarkably disciplined' when it comes to saving, says Wealthfront's David Fortunato",
-          "source": "CNBC",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTE15b3RXZXlFa0dHVVExZHJiN2daU1JTVXVxMmJZbWhnWEhaZWhaaUtDYWktRUh2RTNJbXNJQ3B0TTRFOHNmS3ExZEI4ZWdJVW4yV085RFFFOVhJdVBEZEVESFc1bzREckU3YnVCN3VpNjl0YmROMEp0dTNpbVVISnE2cmFUWTVmcFNPazZ1U0ZkTFItZU5fLUNzOVRZU2QxWmRWTWNaQnl3Z3NLYlowcHdyckJBUVRxaUozd2FtRTZleU1VT3R6Yjl5ZU8?oc=5",
-          "published_utc": "2026-12-22 19:01 UTC",
-          "published_wib": "2026-12-23 02:01 WIB",
-          "published_ts": 1797966066
+          "title": "OKB at $82.37 Crosses an Arithmetic Price Level in the Latest Snapshot",
+          "source": "CoinMarketCap",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YTUltNlB2am55SXBZaEJ5b3QxS2hDTnIwdXQycFNlelNSWEJKRUw5cW9NOTlFNXdPSi0weUk4dGg2bGc3QTVGSTNPTUxSM2F4MlZIRjM3NUgzc3NrLXFFdFNTUWc0VGFQZFVXQlpyUmE?oc=5",
+          "published_utc": "2026-12-22 22:33 UTC",
+          "published_wib": "2026-12-23 05:33 WIB",
+          "published_ts": 1797978780
         },
         {
-          "title": "Divinity: Original Sin 2 Cross-Gen: 2 Pairings, 4 Players",
-          "source": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdjk0VG11T2k1UWh0SW03M1VYSEhQV2lGSWJmZ2ExVFpIRzFRMFVxdVV5VlBiejhwTkJpeUY3dm5vSnN3ZHQxdFpzNWhNUDBZUXoyZFJNajN1ZkZlaExQc2dSMkdUb09YX1hrRXd6aDB6ankxZ25pUWhqZnI0emprZHFVWHRVSEw1MmhtNV9ZRG9SYXdDdmU4ZnVJNVVUM3g4Ym1YUldfelV1SjJzWmxZ?oc=5",
-          "published_utc": "2026-12-22 13:58 UTC",
-          "published_wib": "2026-12-22 20:58 WIB",
-          "published_ts": 1797947893
+          "title": "Bitway Falls 33.77% to Lead Declines Among Major Crypto Assets",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16TGxoUkMxTEhVMk5qVlp0V3YtV3ltU3lJTHFheGs0WG15cng2TG83QkJiS204eUdWazl2TTFZUDJNNnV4OEJZVE0yN09CZ0ZsT2pUODVkRmJVdw?oc=5",
+          "published_utc": "2026-12-22 20:06 UTC",
+          "published_wib": "2026-12-23 03:06 WIB",
+          "published_ts": 1797970016
         },
         {
-          "title": "The holiday guilt tax: 38% of Gen Z buy gifts for people they don\u2019t like",
-          "source": "The Riverdale Press",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcmRMU3NFUDI3WWdJME5fZDBqY3NhZXpoS2d6d09vQWtKWl9NbkRNZ2FTX2VKdlpyaGFRWHU5NFQwM01QOEU5TmdPZUpKRmszd3FiS25ncDhYeEZVMlV0dG9ZSE91dE12VnQ1YUdlOEFiV1hNVHF4Q3lNS2t3UWJwbW5BdERvbkdocGpGTk1RSGdpRlFUajBDRWVTcjQyVGl6ZFQ4Tmg2SEUxdHZ5Um5Db2ZfMkZkYllnY2ZKeU1PUTZTMFlFZlFsMEtGcUQ?oc=5",
-          "published_utc": "2026-12-22 05:36 UTC",
-          "published_wib": "2026-12-22 12:36 WIB",
-          "published_ts": 1797917808
+          "title": "OKX\u2019s 50th Reserve Snapshot Shows Bitcoin Holdings Up 13.48%",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zbzBqVnNMZzlES0VFQ1k2Y3Y5Y3ZUM2s2cDZPZGZNRUdzTnJJQzI5Z0RKRlJQRWRna196b015T18xLTNYZUxOWDBEWHBzUW5fd041bDJMNXk?oc=5",
+          "published_utc": "2026-12-22 02:09 UTC",
+          "published_wib": "2026-12-22 09:09 WIB",
+          "published_ts": 1797905340
         },
         {
-          "title": "Anthropic strengthens Claude safeguards amid growing AI agent risks",
-          "source": "ET CIO SEA",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUnFUMDlqd19vejlKNm4ySzk3UWlwVk1nYjE2UjlBakkyQjZ1TjBzOFJGdkNhV21pTko0V1c2RldfRjgxaFNUck92TTBYRW9CbmVOV2RZOHVOVGhaRzZXejJUbW81ZUItWEdjRmFUeFg2Yk1OZWxjTFhQdWQ0SG1oMTZ5TlVFVlZmQi01djdramgtQkVTQl8zOWl1eGNpTE1TbEMwSFNkaXlydFI2WlBTRFVNTWRrYlltZW8xeEVUUnNwNGdwa1RocXZkUWVjemlpQl9QQmpmVHhuTnViczJPdzJn?oc=5",
-          "published_utc": "2026-12-22 05:26 UTC",
-          "published_wib": "2026-12-22 12:26 WIB",
-          "published_ts": 1797917190
+          "title": "ICE and OKX Launch Crypto Joint Venture 'OKXICE' \u2014 OKB Surges 6%",
+          "source": "finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nMFUzVXZOUDlnWGZ2cXZzWlpHYWlZS0hHWldKR0g2aGFJc2hTTlBFQkNkQUxWcVVPM1pFelpwa0o2Y0JueGRBbFBGV1lwR2ZKUUpyMzVxbmY3aGtBTnY5dS1sMEZyRFJxM05velRMc0JLUS1fU3c?oc=5",
+          "published_utc": "2026-12-20 04:17 UTC",
+          "published_wib": "2026-12-20 11:17 WIB",
+          "published_ts": 1797740262
         }
       ]
     },
     {
-      "symbol": "POWER",
-      "pair": "POWER_USDT",
-      "price": 0.15115,
-      "change_24h_pct": 18.97,
-      "quote_volume_24h": 2578455.87,
-      "market_cap_usd": 0.0,
-      "spread_pct": 0.1655,
+      "symbol": "DOGE",
+      "pair": "DOGE_USDT",
+      "price": 0.04938,
+      "change_24h_pct": 4.82,
+      "quote_volume_24h": 19459593.12,
+      "market_cap_usd": 7761502287.0,
+      "spread_pct": 0.0203,
       "score": 70.5,
       "grade": "B",
       "pillars": {
         "trend": 25.0,
         "momentum": 16.0,
-        "volatility": 19.5,
-        "liquidity": 10.0
+        "volatility": 16.0,
+        "liquidity": 13.5
       },
       "structure": "EMA_PULLBACK",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 0.14873,
-        "ema50": 0.14105,
-        "rsi14": 54.5,
-        "adx14": 30.09,
-        "macd_hist": -0.00031521,
-        "atr_pct": 6.3,
-        "bb_width_pct": 13.79,
+        "ema20": 0.04921,
+        "ema50": 0.04868,
+        "rsi14": 53.7,
+        "adx14": 29.88,
+        "macd_hist": -1.177e-05,
+        "atr_pct": 1.47,
+        "bb_width_pct": 12.01,
         "bb_squeeze": false,
-        "rvol": 0.26,
-        "vol_zscore": -0.82
+        "rvol": 0.51,
+        "vol_zscore": -0.92
       },
       "plan": {
-        "entry_low": 0.14349,
-        "entry_high": 0.15145,
-        "entry_mid": 0.14747,
-        "stop_loss": 0.13032,
-        "tp1": 0.17834,
-        "tp2": 0.19892,
-        "tp3": 0.22464,
-        "risk_pct": 11.63,
+        "entry_low": 0.04881,
+        "entry_high": 0.04944,
+        "entry_mid": 0.04913,
+        "stop_loss": 0.04782,
+        "tp1": 0.05147,
+        "tp2": 0.05304,
+        "tp3": 0.055,
+        "risk_pct": 2.66,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 5,
+        "wins": 1,
+        "losses": 4,
+        "win_rate_pct": 20.0,
+        "profit_factor": 0.55,
+        "total_return_pct": -3.77,
+        "max_drawdown_pct": 5.8,
+        "avg_trade_pct": -0.73
+      },
+      "news": [
+        {
+          "title": "Dogecoin Price Forecast: DOGE struggles for gains despite steady Korean demand",
+          "source": "www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaElsdjhSOEJlU1BpOVpacWtBYy1PbjF1Z0tBMTRmX0o3MDBqUngxdzM3bTJOZUxpTUczN3lYbHdlcHZBallNZDVQZUtHQUQ0b1ExTVY3Y1pkU2dLcHF6Zi1iMUxmajZaU0szd0hWTm1vWnV2c0ZwRjhYMjdpMG80MXdHXzl2UVhNQUhpSW5EbVlWZ09UejdpV1ZKbk9qVTVrUjVJV0NDcjdWQU1seG1kcnJhVDBoRi1nX0RVbjdXVy04Zmp5bkxFNHBWNmFqUWc?oc=5",
+          "published_utc": "2026-12-23 05:01 UTC",
+          "published_wib": "2026-12-23 12:01 WIB",
+          "published_ts": 1798002104
+        },
+        {
+          "title": "Will Dogecoin rally on persistent South Korean demand?",
+          "source": "FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMEtJc29kTUtPa3NVcnJOUlNtc2w2bC1VeEpBRXoxOF9jQmVrS283VzJoRXdHT2FBdTU0ZjZmNlA1NFh0T1F6cnM0akN5SThpVlNjS2tRQU0yNUZFVjBaQWMzWW5pTXRtVU8yX1Zya3lsQV9GZ3RuVzdoWTdKUVpkZWJOeU40eFlSTkZacXpOVkp0M1d4RVAzUXdvSDJ3ajQzRzFOd2w5Q1luVzVQVzB3OG1YVDNFMWRySEI5UU8xZUFhckxOT3c?oc=5",
+          "published_utc": "2026-12-23 04:55 UTC",
+          "published_wib": "2026-12-23 11:55 WIB",
+          "published_ts": 1798001756
+        },
+        {
+          "title": "Bitcoin, Ethereum, XRP, Dogecoin Rally as Analyst Projects \u2018Brand New\u2019 Bull Market in 2027: Scaramucci Sa",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUlNXLTlnM1JBbmlnTXQwb1hVZGVJaVhJamFRQ0NJUGhKa2N4Zk5hX3FLdHhxT1NCVEprTEJINDYwNjMzd3YyY1c5VU95QTVzLXppZU9raU54Um5ILUpyWUU5dnNGdmJvS0cxcmZkN3VPYmg2dnlRcXppcUFsNms3OEE0d3RSdG5MWUVoWlg0SnJlaU1Rb2tiazJHY0pyd044eE5DcHRKVmh2MHh2?oc=5",
+          "published_utc": "2026-12-23 02:03 UTC",
+          "published_wib": "2026-12-23 09:03 WIB",
+          "published_ts": 1797991419
+        },
+        {
+          "title": "Dogecoin led five crypto perpetual-futures mark...",
+          "source": "Pluang",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnRpbjZZYXVOLVEwWlBKQXRvaVViclo3YXZIdmpZbEpyaXZ5N0E4akVNaFhJNHZ4aTBlQW9Fb0kzLV9DQ19JeUc2OXpxODNSTjh2QnpPaDVtZl9udUU0dUk0MXZOQi1rMmR6ZDJkNW9TR2N3ZWVPTEczTldsSTJJeTlCZ3RyNDFpZUtNUzd3?oc=5",
+          "published_utc": "2026-12-22 23:58 UTC",
+          "published_wib": "2026-12-23 06:58 WIB",
+          "published_ts": 1797983929
+        }
+      ]
+    },
+    {
+      "symbol": "GT",
+      "pair": "GT_USDT",
+      "price": 6.28,
+      "change_24h_pct": 2.6,
+      "quote_volume_24h": 1515902.85,
+      "market_cap_usd": 736232627.0,
+      "spread_pct": 0.3175,
+      "score": 69.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 25.0,
+        "momentum": 20.0,
+        "volatility": 16.0,
+        "liquidity": 8.5
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 6.2629,
+        "ema50": 6.2504,
+        "rsi14": 54.2,
+        "adx14": 51.32,
+        "macd_hist": 0.00444605,
+        "atr_pct": 1.06,
+        "bb_width_pct": 5.23,
+        "bb_squeeze": false,
+        "rvol": 0.41,
+        "vol_zscore": -0.59
+      },
+      "plan": {
+        "entry_low": 6.2264,
+        "entry_high": 6.2853,
+        "entry_mid": 6.2559,
+        "stop_loss": 6.0995,
+        "tp1": 6.5373,
+        "tp2": 6.7249,
+        "tp3": 6.9594,
+        "risk_pct": 2.5,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
@@ -1488,257 +1488,85 @@
         "wins": 1,
         "losses": 2,
         "win_rate_pct": 33.3,
-        "profit_factor": 1.68,
-        "total_return_pct": 5.25,
-        "max_drawdown_pct": 8.06,
-        "avg_trade_pct": 2.24
+        "profit_factor": 1.4,
+        "total_return_pct": 1.0,
+        "max_drawdown_pct": 1.7,
+        "avg_trade_pct": 0.36
       },
       "news": [
         {
-          "title": "Ion Exchange India bags \u20b9199 crore order from Adani Power",
-          "source": "CNBC TV18",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQLVl5VlJfaGpkeUlFQ1RZMV9uY09SVGJfY3Jsb1FGM1NyaG9LN3BhU3ZxWERXNUM3dmNxSUZnTy1yakJqaWQ5SVBjdFlzTEg0UEhXanQ0V016YldiQ1paX0hTWVVORDFDa3V0UFdzbHhHM1dKLUlXQktvVUNtLXdhUGJ2Q1A3YlhOZDE2OTltblZZVFBqMks1TmxzV3BOOG9xVXZtRHpjbFdtWDZuVEEzZGNSMDcwQdIBuwFBVV95cUxNYklURUpFRDFaTThYb3lucFdhU2VOelB6dHliaFVYTm5KQXB1eUFaVDlJSXgxV281dTd6OVdDR3BYY2RVZ0UxNmlaRVhocThzQU5iaW5DTk1HMXpzd3g5c1ExcW82ZG1YMy1nWU1XYnR1Sm1Pd3FDMExzQjUyR1N0NzJvSkNmczVzV1NlSTVPamxNRWZLR3c2RTJtNFZNREktQjdXRnQzY1dlM29CSnlsaGhMeWcyenFXV1NB?oc=5",
-          "published_utc": "2026-12-22 17:55 UTC",
-          "published_wib": "2026-12-23 00:55 WIB",
-          "published_ts": 1797962125
+          "title": "HD Hyundai Seeks Confirmed Ship Orders from India ahead of $4 Billion Shipyard Decision",
+          "source": "India Shipping News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2JlU0dJaXoxWHdOOGxmWWJQc0VidGl2dmItaFR6VHh6ZHAtRDNtaW5kNGZuT2tGSlYzSWhCREVENVNydUltUWFjaHlqNkxvS3pDVktaY1VqVzlBdkRha3QxVGFSelQzOXZzeDhhSjdldDMtYXp1UmMtNDJ6Uzl3QXBaSF85N2txTkNjaWMtNDNSWE53bklhLUd3WWg4TXBZckJPVWFCOU9nLXp6N2VLM1NOZF9ZSTA1bGNobFRXRWNwc2p3?oc=5",
+          "published_utc": "2026-12-23 03:41 UTC",
+          "published_wib": "2026-12-23 10:41 WIB",
+          "published_ts": 1797997319
         },
         {
-          "title": "Cedi drove 89% of January power tariff rise, PURC's Obutey says",
-          "source": "3News",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObGFZWWF3eUVyX3czOGFKdXdCTF8ySm5ub0xta29DbXJxaDhCU1hGY0M1YWl6aGlNVTVqakJNSy02ZWtiOG9TbEItS1BZZFFzQ1A3QnVES0lqWmNzdlRaNDhUekFzNXVnVnZtaERGMl9UaDhsUG5OZVVWQWFLZUpUX0JQSQ?oc=5",
-          "published_utc": "2026-12-22 17:27 UTC",
-          "published_wib": "2026-12-23 00:27 WIB",
-          "published_ts": 1797960443
+          "title": "12 scams of Christmas: How to protect yourself this holiday season",
+          "source": "KMVT",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU3RIR2ctdjdTaHE5MEt2d1NrVUJ5ZVd2dEdmckcwd1pORnRGMFFtWjMzZTJDdVhoaXRfSDRrd2ZYdEd0R1dBVV9qWm5XcWl0Y2ptenpXRnBnNTRxcmxfZDZpTnlpX0NIZXV2dmRxektwcThmcThPek5OcnFRcU9kRExHcXpENGFaYVFFejBfejZvWVdmYzVjZ0hkUkhZZw?oc=5",
+          "published_utc": "2026-12-22 19:32 UTC",
+          "published_wib": "2026-12-23 02:32 WIB",
+          "published_ts": 1797967950
         },
         {
-          "title": "Cardano founding entity exits voting role, putting nearly 554 million ADA in voting power in play",
-          "source": "CryptoSlate",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRlhseFZkRXczMUo4SC1FVkQ1ZVJOV0x6UTU2cE02YldTRlUtQWgxdGM4VGlKZmhyNmNqejBIMDZOZFpZbmVodGMwdm5qR3JNeWcyaGsxOFJzUUR4R3pZLVlRQ194Y3hGVF9sWU5FMUFwZmdjczUtanp0LWlOS0pzbE1XVGU3dFhpMGhSMHJoRW5FbDJCaV9nTGRKc1kxY2tTU3hVZWlQMTlyNFhuZlRnWkJqNnB6bG5CVE9aRDBn?oc=5",
-          "published_utc": "2026-12-22 17:00 UTC",
-          "published_wib": "2026-12-23 00:00 WIB",
-          "published_ts": 1797958844
+          "title": "Realme's flagship phone 'GT Neo 2' in the Nepali market, what will be the price?",
+          "source": "TechPana",
+          "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObm5TSGxkRkVZRE5Kd1c4cHhDb0gzYmpnX0g1WGdqcnlBWDQxYTgtTnc4T2tvSk02dEpwVTVMLVhDTXBpZlBqem4yZTJjQUFJWTdLTktVQ2hmZmw5Q3FhbWhPRXJQbW0wb0ZGQ0lqeDBPNjIwNnVIemN0c2d3dUZ5d21jRU11cmRMX0YxeEgwZ1I0Zi0xNnZpTi1Rdi12bVpYUXNuV2k5dUFNeThVWWVUZnhsWGVlNnZhTnY3WWp5Qmp2WXpxV0lpc2pjREMwOVA1S0RuQ0ViM1F4V2t3OEMtZlFuYVFabFB4TEkzbGp4cl9KQXdEczItYXdfTlI3c2lXdF9pUUZ3UWlPbmJpX2JQZ2p6RVFGSUlhWno5aFFjV2ZQVl9SYUZHWDBSNHIzaldWWWxiNVJ3OXVBVzRr?oc=5",
+          "published_utc": "2026-12-22 18:56 UTC",
+          "published_wib": "2026-12-23 01:56 WIB",
+          "published_ts": 1797965804
         },
         {
-          "title": "Does Bitcoin\u2019s Next Halving Still Have the Power to Drive a Bull Market?",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRXh6RzhqdjVka3BVQXZ0Y2FSSTJ6Y0RObkRERUhDMHdjNHE2cVhjR0UzWkZfTW90QnFMRUN5WGNQQzBQc2gzdHpIMk9zQ2VoMUFCUDhLM21hc2VIeFFYYzRienZFYTJZZk1rZ2lnWlVUbTBjZ01tQ1k5eGhTWkdLZHhtbkx3b3V3VU1NbkFPUDM4RHZaTUNXNHpsYWk2WTlfZ2NFNFpBNVFXdXI1TXFDVHBGcmxCMkIwcUZCMUlzY2lCdU1ucnoyNw?oc=5",
-          "published_utc": "2026-12-22 15:47 UTC",
-          "published_wib": "2026-12-22 22:47 WIB",
-          "published_ts": 1797954420
+          "title": "LATEST MOBILE PHONES",
+          "source": "ABP Live English",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZ1F6dkZDNF8zSGxLQ3lrM3FHaDRnNEI3N0p1RU4wZTljQ2hST1k1VzhEeUlJTi1FYTN6ZzEwYXRWWEdKd0o3R2R2LTlQUmI5X21GYzNjLTlneGpXNHdnOXR0ZVVGTTlvejIwVDdUU0o1RXh3YWdRTlJSbzhWTFkxeA?oc=5",
+          "published_utc": "2026-12-22 17:23 UTC",
+          "published_wib": "2026-12-23 00:23 WIB",
+          "published_ts": 1797960190
         }
       ]
     },
     {
-      "symbol": "LINK",
-      "pair": "LINK_USDT",
-      "price": 8.008,
-      "change_24h_pct": 4.22,
-      "quote_volume_24h": 4256109.62,
-      "market_cap_usd": 6224748658.0,
-      "spread_pct": 0.0624,
-      "score": 70.0,
+      "symbol": "ENA",
+      "pair": "ENA_USDT",
+      "price": 0.12028,
+      "change_24h_pct": 2.08,
+      "quote_volume_24h": 4167796.89,
+      "market_cap_usd": 1628678035.0,
+      "spread_pct": 0.0083,
+      "score": 68.5,
       "grade": "B",
       "pillars": {
-        "trend": 20.0,
-        "momentum": 20.0,
-        "volatility": 10.0,
-        "liquidity": 20.0
+        "trend": 18.0,
+        "momentum": 23.0,
+        "volatility": 16.0,
+        "liquidity": 11.5
       },
-      "structure": "BREAKOUT_EXPANSION",
+      "structure": "RANGE_BOUND",
       "tf4h_aligned": true,
       "metrics": {
-        "ema20": 7.6887,
-        "ema50": 7.7035,
-        "rsi14": 71.5,
-        "adx14": 28.63,
-        "macd_hist": 0.05186371,
-        "atr_pct": 1.26,
-        "bb_width_pct": 7.09,
+        "ema20": 0.11949,
+        "ema50": 0.12039,
+        "rsi14": 52.2,
+        "adx14": 21.19,
+        "macd_hist": 0.00026846,
+        "atr_pct": 1.93,
+        "bb_width_pct": 8.32,
         "bb_squeeze": false,
-        "rvol": 2.32,
-        "vol_zscore": 3.57
+        "rvol": 0.87,
+        "vol_zscore": -0.21
       },
       "plan": {
-        "entry_low": 7.9527,
-        "entry_high": 8.016,
-        "entry_mid": 7.9844,
-        "stop_loss": 7.7847,
-        "tp1": 8.3437,
-        "tp2": 8.5833,
-        "tp3": 8.8828,
-        "risk_pct": 2.5,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 1,
-        "wins": 0,
-        "losses": 1,
-        "win_rate_pct": 0.0,
-        "profit_factor": 0.0,
-        "total_return_pct": -2.56,
-        "max_drawdown_pct": 2.56,
-        "avg_trade_pct": -2.56
-      },
-      "news": [
-        {
-          "title": "Chainlink Ranks 16th Among Crypto Assets by Market Value",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hYVJVald4MHZZQ0J3SDlYUl9IU2J1V21UQTh5Y0lodEJwdXpKT0pBZHBiZC1nVmstM3ZHN1RaSTJub2RnQ0NwaWtnRWJfSWVtZWVmQklTQ1NfQQ?oc=5",
-          "published_utc": "2026-12-22 21:42 UTC",
-          "published_wib": "2026-12-23 04:42 WIB",
-          "published_ts": 1797975739
-        },
-        {
-          "title": "ApeChain opens Chainlink CCIP migration as apeETH route pauses",
-          "source": "Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OS1RWOWd6T2Y2NGplTmZfWHYtWWpZRUg3bW5obXdiZ1p5bm9GZVZrWmtoMTRwY2d1M29VbUxldUlJOUZBc2xPSUl3ZEtVamFZMi1XeEhTWW9lajREMVBYempjM2tEM2xKUEE?oc=5",
-          "published_utc": "2026-12-22 18:33 UTC",
-          "published_wib": "2026-12-23 01:33 WIB",
-          "published_ts": 1797964439
-        },
-        {
-          "title": "Hedera vs. Stellar: Which Benefits More From Institutional Adoption?",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSjdxX1d3MnRtbk5PQUhkZk5CejRVOG01QVZhS1JucHAwX29TZ0xNSGdCQ0JJN3NqeWpYWTllT3FOVXdRNW1oQXU5cEN4R2pzVm84RFp1UkY0TTZJcE0xUnJsalgyYmdib0o0ZGd6NThzUm5MaDNXSFhlWVJPREtlRl8tTlFSZTZfc0xmTXNPN3c0WjBOTE41ck1KaUNJUG5SMWVXb3JlZXRCUTU5LThiQm1EOFAzQ2g1TENCSjZ6OFZyTlI1cE5GdjU0Sl9BX2VPblVrendONHgyNndtX3Jjb25sdU5YMHA4ekhuNWxVSXo?oc=5",
-          "published_utc": "2026-12-22 18:31 UTC",
-          "published_wib": "2026-12-23 01:31 WIB",
-          "published_ts": 1797964260
-        },
-        {
-          "title": "XRP vs. Chainlink: Which Benefits More From Wall Street\u2019s Adoption of Crypto?",
-          "source": "The Globe and Mail",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM3hXNjQ2UG01Nkp0UkZBWDdPekxrcHhFaVl6R0RMZ2pJV0tnbDBWVHpYQ0RNMGZnVVExUlZpVlN6WEFKVmpNamRyN0laWDRaRW1LQ0M5V1J5Q3U3STM4UmRXQkdDdGNpeDlsMWtoOTBaamN2OXgteEQ5b3BFYlVHNzdqV2dQTFZrQmJkenJ4R1lWcVV3cXMySGc5V0lJOEQ2NmE0SEpnanpMdUVPajBtZTFoSl9ad2ExMVdKZnhuLXlCWXd4OGZGQ3ZoLW9nSGNGTFV1QjQwc3RtZlZMRXU4MkNKbzgzbXNaUXFDbWJQYw?oc=5",
-          "published_utc": "2026-12-22 18:27 UTC",
-          "published_wib": "2026-12-23 01:27 WIB",
-          "published_ts": 1797964052
-        }
-      ]
-    },
-    {
-      "symbol": "AVAX",
-      "pair": "AVAX_USDT",
-      "price": 5.916,
-      "change_24h_pct": 2.95,
-      "quote_volume_24h": 4100745.22,
-      "market_cap_usd": 2639661876.0,
-      "spread_pct": 0.0507,
-      "score": 70.0,
-      "grade": "B",
-      "pillars": {
-        "trend": 20.0,
-        "momentum": 20.0,
-        "volatility": 10.0,
-        "liquidity": 20.0
-      },
-      "structure": "BREAKOUT_EXPANSION",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 5.7031,
-        "ema50": 5.765,
-        "rsi14": 69.4,
-        "adx14": 40.22,
-        "macd_hist": 0.03568088,
-        "atr_pct": 1.15,
-        "bb_width_pct": 6.24,
-        "bb_squeeze": false,
-        "rvol": 2.78,
-        "vol_zscore": 2.34
-      },
-      "plan": {
-        "entry_low": 5.8787,
-        "entry_high": 5.9214,
-        "entry_mid": 5.9001,
-        "stop_loss": 5.7525,
-        "tp1": 6.1656,
-        "tp2": 6.3427,
-        "tp3": 6.564,
-        "risk_pct": 2.5,
-        "rr_tp1": 1.8
-      },
-      "backtest_1h": {
-        "trades": 1,
-        "wins": 0,
-        "losses": 1,
-        "win_rate_pct": 0.0,
-        "profit_factor": 0.0,
-        "total_return_pct": -2.06,
-        "max_drawdown_pct": 2.06,
-        "avg_trade_pct": -2.06
-      },
-      "news": [
-        {
-          "title": "Large cryptocurrencies mixed as Avalanche falls",
-          "source": "MarketWatch",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX3QyUXMwWnV3NWVZbVROek5jNHFoOGRNQTY3ZERyc0Q3cm9tU0FrNXBtQXpsTlh1cmQzdzRRYkxSZV80QWdaNTFycm1uYzFCMXFUZ2ZSU1JIc0dnbXVwLXVzOC1DQ0RfNENndFkxMnlkXzdPMk1nWkl1UkNjLTVzQThQcENuTTMzVjE0OEw3RElaZWFVbUJpal9GdzRyRUotRUpraEYtNnNPNEU?oc=5",
-          "published_utc": "2026-12-22 15:00 UTC",
-          "published_wib": "2026-12-22 22:00 WIB",
-          "published_ts": 1797951600
-        },
-        {
-          "title": "Aave and Avalanche Could See a $257 Million Increase in Stablecoin Supply Caps",
-          "source": "Kriptofoni",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjBBMVpPdU1Td1dVeHdweTlaNVMxYlp4cHpaaWItT3BBR2VyRl9MY2o4N285REhqVjNiLXZHZ29MdFRHU3FkLWp2eUNxcW1NaFRMejhZWGJjN21xRFc4Q0dOWWM1LWhGLUNCeFlmR0xxT1locGt2akVoaHpYdjNXY0RWNERxVnlx?oc=5",
-          "published_utc": "2026-12-22 12:55 UTC",
-          "published_wib": "2026-12-22 19:55 WIB",
-          "published_ts": 1797944100
-        },
-        {
-          "title": "Avalanche Rebound Approaches $5.73 Hourly Level as Daily Trend Stays Bearish",
-          "source": "www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kVFVpSnRhaThFeHZJR3hjbkFDTkQxeXZvY1pYTGt3X0s1N1I4NG9zR0F1dVhlcmc0cXIwUkdoRENPU0tIakZyR0VTMnFiTTR1ZjAydmxodVdLQQ?oc=5",
-          "published_utc": "2026-12-22 09:25 UTC",
-          "published_wib": "2026-12-22 16:25 WIB",
-          "published_ts": 1797931532
-        },
-        {
-          "title": "PrimeXBT Insights: Chainlink, Avalanche, NEAR and Hyperliquid \u2013 4 Altcoins to Watch Heading Into 2027",
-          "source": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdkNWY1ZMV1g5b2Z4c3BKX0pScWdkVEdBajlXZXFSOUVGbEtQWUtGVHUtaTQ0a3dxWkR0ZUFYLS1pcE56OVRNZ1dsMjBUdENkMkgzMUQxNHA3ZE9LTlFMS3ZtTDFBN05tYkNFTF84MHhmalhmZXc5TnpFc3o1eFotdzBRTEY4UE5SREJ3YjJVLUJvaDNWVUJ3U051eWFLdjYzd3pWWFRhWVh0VHdKRUZEWVdubUZpV0RPSjdqUHQxYWk5eFdUQkZMTHBUejBNejRhN2dxZ1pUYw?oc=5",
-          "published_utc": "2026-12-22 09:23 UTC",
-          "published_wib": "2026-12-22 16:23 WIB",
-          "published_ts": 1797931381
-        }
-      ]
-    },
-    {
-      "symbol": "SUI",
-      "pair": "SUI_USDT",
-      "price": 0.5886,
-      "change_24h_pct": 4.39,
-      "quote_volume_24h": 3977521.22,
-      "market_cap_usd": 2445091429.0,
-      "spread_pct": 0.017,
-      "score": 70.0,
-      "grade": "B",
-      "pillars": {
-        "trend": 20.0,
-        "momentum": 20.0,
-        "volatility": 10.0,
-        "liquidity": 20.0
-      },
-      "structure": "BREAKOUT_EXPANSION",
-      "tf4h_aligned": true,
-      "metrics": {
-        "ema20": 0.56191,
-        "ema50": 0.56675,
-        "rsi14": 71.1,
-        "adx14": 30.48,
-        "macd_hist": 0.00430351,
-        "atr_pct": 1.36,
-        "bb_width_pct": 7.37,
-        "bb_squeeze": false,
-        "rvol": 4.37,
-        "vol_zscore": 3.42
-      },
-      "plan": {
-        "entry_low": 0.58421,
-        "entry_high": 0.58924,
-        "entry_mid": 0.58672,
-        "stop_loss": 0.57206,
-        "tp1": 0.61312,
-        "tp2": 0.63072,
-        "tp3": 0.65272,
-        "risk_pct": 2.5,
+        "entry_low": 0.11821,
+        "entry_high": 0.12047,
+        "entry_mid": 0.11934,
+        "stop_loss": 0.11516,
+        "tp1": 0.12686,
+        "tp2": 0.13188,
+        "tp3": 0.13815,
+        "risk_pct": 3.5,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
@@ -1746,85 +1574,171 @@
         "wins": 1,
         "losses": 1,
         "win_rate_pct": 50.0,
-        "profit_factor": 2.01,
-        "total_return_pct": 2.4,
-        "max_drawdown_pct": 2.51,
-        "avg_trade_pct": 1.26
+        "profit_factor": 1.42,
+        "total_return_pct": 1.54,
+        "max_drawdown_pct": 4.34,
+        "avg_trade_pct": 0.9
       },
       "news": [
         {
-          "title": "Will Sui Network\u2019s post-quantum tech be enough to hold $0.498 price level?",
-          "source": "AMBCrypto",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1BIUUo0SC1Ed0FrU09HeUVtcTJpaVlMUjRmNzNyb1V5NmVpM2NEWmxrZUgybE9GdHZxQnotU1E2ZXRiaFA0SFp0X3cwdGJRakZYSUphUy1fZ2txV1dGSW82NDZIX2V6LVhjQVdBUnlBYUlLVk9SXzFZbGxfVkotb05lcU5DckJHNS1ZaUVLSG84X0Rad0RWcnhR?oc=5",
-          "published_utc": "2026-12-22 21:00 UTC",
-          "published_wib": "2026-12-23 04:00 WIB",
-          "published_ts": 1797973235
+          "title": "United States dollar - Ethena (USD - ENA) price chart",
+          "source": "Business Insider",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DaHBWY2RORVpEZjkzM2EzOGpyVnNQM2JLOGx6UHEzOFp5MThWU3Z5dl95M2FkWHJWcm1OekRWaG1oZE44VG1aMTNSMnVvUDZBOG85bUhyTVZTYi1vR0lsdEkxbzk?oc=5",
+          "published_utc": "2026-12-23 01:50 UTC",
+          "published_wib": "2026-12-23 08:50 WIB",
+          "published_ts": 1797990620
         },
         {
-          "title": "Sui (SUI) Block Time Hits a Record 62ms, Twice as Fast as January",
+          "title": "ENA at $0.12 Crosses an Arithmetic Price Level in the Latest Snapshot",
+          "source": "CoinMarketCap",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUaU5XNlJfWjR2Z0FFS3RkTTRObEs2a25zR2pjWmNObGRLX1lYS0kwdFhYbWI4cm51Tk1uZDA2dlBCU1ZqdDRxWEVzeEZLR1FMaGp3MXRXREtsUm5wYzV3VXZleXZCS01KTHFZRzA0eWs?oc=5",
+          "published_utc": "2026-12-22 18:33 UTC",
+          "published_wib": "2026-12-23 01:33 WIB",
+          "published_ts": 1797964380
+        },
+        {
+          "title": "Ethena (ENA) Price Jumps 37% in a Week: Can the Rally Continue Without Buybacks?",
           "source": "Cryptonews.net",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nMzY0NG1DcHFlNFFFUVFNaFVkLVQwdTktS2pkc28zQ2diR0d5eG12UDk2MXRFRDRvYzZHZ0hNeXp5eXhEZGFKaFJBSXBVaEZDZFRkanZrS3d5Zw?oc=5",
-          "published_utc": "2026-12-22 13:37 UTC",
-          "published_wib": "2026-12-22 20:37 WIB",
-          "published_ts": 1797946662
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tMW9kdVNVbFRJakFyczVvc0pERXZkelBtMk5EaV9idFY0TG5zYXFXLTdqRWFHTUZ0ZzMxVmdBRWFDaTRzNTRhdnZHb3EzZHIwWGw4azJlZUt0dDg?oc=5",
+          "published_utc": "2026-12-21 22:06 UTC",
+          "published_wib": "2026-12-22 05:06 WIB",
+          "published_ts": 1797890804
         },
         {
-          "title": "Dow Protocol Volo Sui Vault Settles $2.96M With Zero Defaults",
-          "source": "CoinGabbar",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DV0h5NTZUdWpSWDFidVdfNFVvLXN4ckJpTmt2YmltQ1ZWS2tMSEViWkJnOU41dUZkRXNVcGFIU2ViWFJ0UEsxTXFOdVdUNWY3aXp6UXpScVY0eExIUlh1d3JweUdzcFdCYXkySUR5QjRpRGg2aWZV?oc=5",
-          "published_utc": "2026-12-22 12:30 UTC",
-          "published_wib": "2026-12-22 19:30 WIB",
-          "published_ts": 1797942600
-        },
-        {
-          "title": "Sui Price Short-term Rebound Faces Bearish Daily Trend",
-          "source": "The Cryptonomist",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVW4ySHhYWjVEcHdFXzg1RUE5TDZldDZhcEp1bVVCTDNtNHUwc1dYNWFkdnBUQkROQ25majlacXV2R0dISkxabjNvSUxmTGlmcWMtYzRfM0g0RkpZZXlkUVRrTGVpOV9obEt6MDJCczhNSmN0MjhWenNfYXBWODRGUGVuaXVUNllUaVRoeFdIRHJ3eGJwSU4ySWdR?oc=5",
-          "published_utc": "2026-12-22 09:16 UTC",
-          "published_wib": "2026-12-22 16:16 WIB",
-          "published_ts": 1797930968
+          "title": "24-hour fund flows: ETH and ENA see net outflows as USDT attracts inflows",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zemFadGJCSHZodW9XRldXV0p1bE5mY3JrV053eU9oWFY4aTZXZUdwbUdJbU1RSlZ1U014cGt3UU5vNXgtVEpwV0NlQ2tGUDJxVm8wWTMxbzluZw?oc=5",
+          "published_utc": "2026-12-21 12:40 UTC",
+          "published_wib": "2026-12-21 19:40 WIB",
+          "published_ts": 1797856831
         }
       ]
     },
     {
-      "symbol": "ADA",
-      "pair": "ADA_USDT",
-      "price": 0.13215,
-      "change_24h_pct": 4.72,
-      "quote_volume_24h": 3537662.38,
-      "market_cap_usd": 4965262460.0,
-      "spread_pct": 0.0076,
-      "score": 70.0,
+      "symbol": "BSV",
+      "pair": "BSV_USDT",
+      "price": 13.82,
+      "change_24h_pct": 2.75,
+      "quote_volume_24h": 1731610.89,
+      "market_cap_usd": 277586378.0,
+      "spread_pct": 0.0724,
+      "score": 68.5,
       "grade": "B",
       "pillars": {
-        "trend": 20.0,
+        "trend": 21.0,
         "momentum": 20.0,
-        "volatility": 10.0,
-        "liquidity": 20.0
+        "volatility": 16.0,
+        "liquidity": 11.5
       },
-      "structure": "BREAKOUT_EXPANSION",
-      "tf4h_aligned": true,
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": false,
       "metrics": {
-        "ema20": 0.1259,
-        "ema50": 0.12683,
-        "rsi14": 71.8,
-        "adx14": 32.73,
-        "macd_hist": 0.00101468,
-        "atr_pct": 1.36,
-        "bb_width_pct": 8.01,
+        "ema20": 13.72,
+        "ema50": 13.676,
+        "rsi14": 57.0,
+        "adx14": 35.3,
+        "macd_hist": 0.02918016,
+        "atr_pct": 1.56,
+        "bb_width_pct": 7.09,
         "bb_squeeze": false,
-        "rvol": 5.96,
-        "vol_zscore": 4.16
+        "rvol": 0.38,
+        "vol_zscore": -0.4
       },
       "plan": {
-        "entry_low": 0.13116,
-        "entry_high": 0.13229,
-        "entry_mid": 0.13172,
-        "stop_loss": 0.12843,
-        "tp1": 0.13766,
-        "tp2": 0.14161,
-        "tp3": 0.14655,
-        "risk_pct": 2.5,
+        "entry_low": 13.602,
+        "entry_high": 13.837,
+        "entry_mid": 13.72,
+        "stop_loss": 13.332,
+        "tp1": 14.417,
+        "tp2": 14.882,
+        "tp3": 15.463,
+        "risk_pct": 2.82,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 3,
+        "wins": 0,
+        "losses": 3,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -4.13,
+        "max_drawdown_pct": 4.13,
+        "avg_trade_pct": -1.39
+      },
+      "news": [
+        {
+          "title": "Bitcoin SV: Project plans to release an open-source post-quantum wallet - By 31 Mar 2027",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVTh3M2YySy1JRXFYdjVRWHNqdEFqd0dGcW1tOU9HblNQNy01SWMzZGtEZklRQW5IdlY4ZlIybHdjWUJsbE1KUWFDdXp3ZmhJOFEtVThYSk5zWFFrU0xYcmR4UTVYRzhGaDd2Yk1xNXBJVU0xeFBCSlpYZFJJdUhHQUxPd3VmZXo0Y1QxNU9JOTJTcUVWcnhEWVpZQ2lPMnVVVnBVWFMxWi0xbEFHRWJqX2pFTkN2OS1qNlRNSHQ5T2hGMzJSUktPNmRYX3hnM0VjWVJCQk13MnpwQVRNWXM2cTN3dw?oc=5",
+          "published_utc": "2026-12-22 18:00 UTC",
+          "published_wib": "2026-12-23 01:00 WIB",
+          "published_ts": 1797962450
+        },
+        {
+          "title": "Craig Wright will teach you business, Bitcoin courses for $27K",
+          "source": "CryptoRank",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmhiVWxGMEJmcWo2N3lfT0NIY2pLZUZQcnVWX0JqdFJIUlZOQjZNaW5GcTl6SEE4di14cHRqazVKQXNMcG9qUEQ3X2l3TXRwUHVQWGVjUFgwUUswc2F4NTR1QmFCWEY4WXJTMHlQZDQydEdTdkZoWDczTU1VYTc5MFZPN1NOQW9PcEdQV0xpSGpPdDdYMER0Wl9CX0NSWVU?oc=5",
+          "published_utc": "2026-12-22 16:01 UTC",
+          "published_wib": "2026-12-22 23:01 WIB",
+          "published_ts": 1797955263
+        },
+        {
+          "title": "Craig Wright Offers Business Courses for $6,791 for First Term",
+          "source": "www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HMXo5NWtBSGp3Y1l3QUNIVVFpLWhBeXRQOXpLemJfdnRzQkdpLWZ2bllCVDF0cngxMjZ5dnpCV24wUmlQVzlXWWRCdVg3ZksxYlBaUl9TYVk?oc=5",
+          "published_utc": "2026-12-22 16:00 UTC",
+          "published_wib": "2026-12-22 23:00 WIB",
+          "published_ts": 1797955204
+        },
+        {
+          "title": "Cafe Casino Review 2026 \u2013 Is It Legit? Pros, Cons, & More",
+          "source": "New Game Network",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90dW93LXV6T3ozYVVkZ2FjWDFqQ0h3TWRGbDNLenBMM0o1aGlsMUozQnhiQkI4eWs3akZucHRScE1ILVRYV295dGE5XzVPTnpPazJ4Zm44OVVMSTZZUFlqWXM5WW1WT1RaRTRn?oc=5",
+          "published_utc": "2026-12-22 14:13 UTC",
+          "published_wib": "2026-12-22 21:13 WIB",
+          "published_ts": 1797948808
+        }
+      ]
+    },
+    {
+      "symbol": "WLD",
+      "pair": "WLD_USDT",
+      "price": 0.24436,
+      "change_24h_pct": 1.81,
+      "quote_volume_24h": 9902690.33,
+      "market_cap_usd": 935836015.0,
+      "spread_pct": 0.1024,
+      "score": 68.0,
+      "grade": "B",
+      "pillars": {
+        "trend": 23.0,
+        "momentum": 19.0,
+        "volatility": 16.0,
+        "liquidity": 10.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 0.24362,
+        "ema50": 0.24281,
+        "rsi14": 51.2,
+        "adx14": 20.85,
+        "macd_hist": -0.00029871,
+        "atr_pct": 2.45,
+        "bb_width_pct": 11.34,
+        "bb_squeeze": false,
+        "rvol": 0.48,
+        "vol_zscore": -0.92
+      },
+      "plan": {
+        "entry_low": 0.24033,
+        "entry_high": 0.24484,
+        "entry_mid": 0.24258,
+        "stop_loss": 0.23179,
+        "tp1": 0.26202,
+        "tp2": 0.27497,
+        "tp3": 0.29116,
+        "risk_pct": 4.45,
         "rr_tp1": 1.8
       },
       "backtest_1h": {
@@ -1832,43 +1746,96 @@
         "wins": 1,
         "losses": 3,
         "win_rate_pct": 25.0,
-        "profit_factor": 0.8,
-        "total_return_pct": -1.39,
-        "max_drawdown_pct": 3.52,
-        "avg_trade_pct": -0.31
+        "profit_factor": 0.78,
+        "total_return_pct": -3.81,
+        "max_drawdown_pct": 13.25,
+        "avg_trade_pct": -0.75
+      },
+      "news": []
+    },
+    {
+      "symbol": "USDY",
+      "pair": "USDY_USDT",
+      "price": 1.1588,
+      "change_24h_pct": 0.0,
+      "quote_volume_24h": 2619656.28,
+      "market_cap_usd": 2378874338.0,
+      "spread_pct": 0.0173,
+      "score": 66.5,
+      "grade": "B",
+      "pillars": {
+        "trend": 18.5,
+        "momentum": 16.0,
+        "volatility": 12.0,
+        "liquidity": 20.0
+      },
+      "structure": "EMA_PULLBACK",
+      "tf4h_aligned": true,
+      "metrics": {
+        "ema20": 1.1588,
+        "ema50": 1.1587,
+        "rsi14": 50.1,
+        "adx14": 25.11,
+        "macd_hist": -3.26e-06,
+        "atr_pct": 0.02,
+        "bb_width_pct": 0.05,
+        "bb_squeeze": false,
+        "rvol": 2.01,
+        "vol_zscore": 1.43
+      },
+      "plan": {
+        "entry_low": 1.1586,
+        "entry_high": 1.1588,
+        "entry_mid": 1.1587,
+        "stop_loss": 1.1297,
+        "tp1": 1.2109,
+        "tp2": 1.2457,
+        "tp3": 1.2892,
+        "risk_pct": 2.5,
+        "rr_tp1": 1.8
+      },
+      "backtest_1h": {
+        "trades": 1,
+        "wins": 0,
+        "losses": 1,
+        "win_rate_pct": 0.0,
+        "profit_factor": 0.0,
+        "total_return_pct": -0.19,
+        "max_drawdown_pct": 0.19,
+        "avg_trade_pct": -0.19
       },
       "news": [
         {
-          "title": "Cardano\u2019s Leios Upgrade Moves Closer to Hard Fork After Record Development Run",
-          "source": "CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNElzaTh4RnVFNmxUaXpuUVdOa25mdnh0bThIeURCdVBWTTNGNFpTQml2NVlNQTBRNlZPT0RVNTJyTU1iUkVWdDRlbGF2Tk1jU1IwUGl2LUZrNjY2NmVmZkx6M1B2ekstSDgwRHJOQ1pMWWJ2YUhFLWF5SU5PNGtTTGQ2RWVpX01YeUJEQkwtckI3VGxyTmFibjQzdlY4TlBlRGo0cjdlZ1k2YWFsdDJfSW1ZUEgtUQ?oc=5",
-          "published_utc": "2026-12-22 20:06 UTC",
-          "published_wib": "2026-12-23 03:06 WIB",
-          "published_ts": 1797969993
+          "title": "Convert 1 IDR (Indonesian Rupiah) to USDY (Ondo U.S. Dollar Yield)",
+          "source": "Bybit",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CTGhqSU5rOFFxZGpxNFVxNmxWMWlhNHoteWgyeHFrY215UG44aUI3SXJua3lhSTMyZWJHQXVnakFxbXpJUGFjcDBiTERlWTUzWi13Y0Q4bEg?oc=5",
+          "published_utc": "2026-12-21 16:04 UTC",
+          "published_wib": "2026-12-21 23:04 WIB",
+          "published_ts": 1797869071
         },
         {
-          "title": "3 Cryptocurrencies That Could Rally 10x Without Reaching Their All-Time Highs",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkU5eGNET3h3dXRnUzZicHpES1hHd0ktYUt6VXZiU0ctWlFIclRHQzVBa242Tng1UWtQaUxWaVpVQkhPeVE2UXc0eUdvMVhRWnVHdzVZMkVDNElnX0l5U0Y4ZTJPV01XX3JlVmhyRmgxZEVvbE5lMGJJQkpfVjVlc2FNendGVDNaYk9MOENqRml6NGVFczZvYklDM3g1MjZOMEUzWi1lODFxeUlDV2QyTTU2d1B4MFBZclM1bEVFWWtvU1AzMERPWUdiLUFpQWhOb1E?oc=5",
-          "published_utc": "2026-12-22 19:07 UTC",
-          "published_wib": "2026-12-23 02:07 WIB",
-          "published_ts": 1797966420
+          "title": "Convert 1 USDY (Ondo U.S. Dollar Yield) to JPY (Japanese Yen)",
+          "source": "Bybit",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uVUs4N25OU0hhcmlnT3MzdFpOYWhoTkYwYk9EaVBjbVBDN3lpaWtPNVRVeVhLd2RJbFVibVMwX1RxelJwQ21TYkhzc21hd3ZZVTliaXdRcTllSU0?oc=5",
+          "published_utc": "2026-12-21 00:00 UTC",
+          "published_wib": "2026-12-21 07:00 WIB",
+          "published_ts": 1797811200
         },
         {
-          "title": "EMURGO and Yoroi exit Cardano, putting ADA rewards on hold",
-          "source": "Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UaHc0bWpSdm9ZUzNITDMwTENCNnl5Qm91NzRnSVd4dXRqcHVHakV3NXQtU1N1TjlWS1JUQlk0eVd5WWNBay0wekpZNVVvT1JaYlJra01qOENSRW0wR3c5ejVzUDJCWDZReWs5RTA1VnpCNGJz?oc=5",
-          "published_utc": "2026-12-22 18:53 UTC",
-          "published_wib": "2026-12-23 01:53 WIB",
-          "published_ts": 1797965586
+          "title": "Convert 1 SEK (Krona) to USDY (Ondo U.S. Dollar Yield)",
+          "source": "Bybit",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZTlgwSzhteGJsVG1BdTNvWkYySFpmZ29GY1VyTVhoVURhZU9TaThZaDc5Z3RDQmoxRzQxdWZEVnlXRm0zX0NqU3dyY0hhWnZfYmNaaUxRUEJxdXZKSDI4?oc=5",
+          "published_utc": "2026-12-21 00:00 UTC",
+          "published_wib": "2026-12-21 07:00 WIB",
+          "published_ts": 1797811200
         },
         {
-          "title": "EMURGO and Yoroi retire as Cardano voting delegates that held 553.6 million ADA",
-          "source": "PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbjU1MVZNNDlRbnZjbkliUmF4bXZXV3hOMGJWQzRRaExUaHRQbEI1VlRsb2RVaDJwc3JIUURiQl9fMXR0Y0RaTnFMZ3RacnY5MmFEblY4ZVJkZHpBb2c0Tmp3WGZQV2w1c1M3ZTZQaW5TdkxrTmgzZmV3dGtwaWE3b1RROTdlQ1lIY3lNUTliZGp1VkFsZTRueU4xQURNMFpIYVNQQUlOMF9pZw?oc=5",
-          "published_utc": "2026-12-22 18:02 UTC",
-          "published_wib": "2026-12-23 01:02 WIB",
-          "published_ts": 1797962539
+          "title": "Convert 1 NGN (Nigerian Naira) to USDY (Ondo U.S. Dollar Yield)",
+          "source": "Bybit",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zdjRvVjN2S1N1andRQVBUZk16TWprVVBHR2RBLW5kV3VWRnNLdFp6aEpuQ250RmdLb3I0cjNUMWRZZlg3MTZ1X1J5bE9TQWwzalpXQVJjR3I?oc=5",
+          "published_utc": "2026-12-20 23:31 UTC",
+          "published_wib": "2026-12-21 06:31 WIB",
+          "published_ts": 1797809496
         }
       ]
     }
